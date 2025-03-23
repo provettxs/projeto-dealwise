@@ -1,27 +1,27 @@
-# Título do Projeto
+Deal Wise
 
-`CURSO`
+Análise e Desenvolvimento de Sistemas - PUC Minas
 
-`DISCIPLINA`
+1º semestre/2025
 
-`SEMESTRE`
+Nosso objetivo é criar uma aplicação web para garantir compras online seguras e acessíveis, conectando consumidores às melhores ofertas disponíveis.
 
-Descrever resumidamente, em um ou dois parágrafos, o projeto desenvolvido.
 
-## Integrantes
+Integrantes
 
-* Nome completo do aluno 1
-* Nome completo do aluno 2
-* Nome completo do aluno 3
-* Nome completo do aluno 4
-* Nome completo do aluno 5
-* Nome completo do aluno 6
+ ● Diogo Henrique da Costa Ribeiro
+ ● Enzo Moreira Provetti
+ ● Gabriel Domingues Monteiro
+ ● Leandro Amélio da Silva  
+ ● Paulo Cezar Paz Rocha 
+ ● Tayná Letícia de Castro Santos 
 
-## Orientador
 
-* Nome completo do professor
+Orientador
 
-# Documentação
+ ● Edwaldo Soares Rodrigues  
+
+Documentação
 
 <ol>
 <li><a href="documentos/01-Documentação de Contexto.md"> Documentação de Contexto</a></li>
