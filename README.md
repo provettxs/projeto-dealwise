@@ -10,12 +10,16 @@ Nosso objetivo é criar uma aplicação web para garantir compras online seguras
 Integrantes
 
  ● Diogo Henrique da Costa Ribeiro
- ● Enzo Moreira Provetti
- ● Gabriel Domingues Monteiro
- ● Leandro Amélio da Silva  
- ● Paulo Cezar Paz Rocha 
- ● Tayná Letícia de Castro Santos 
 
+ ● Enzo Moreira Provetti
+
+ ● Gabriel Domingues Monteiro
+
+ ● Leandro Amélio da Silva  
+
+ ● Paulo Cezar Paz Rocha 
+
+ ● Tayná Letícia de Castro Santos 
 
 Orientador
 
