@@ -1,43 +1,32 @@
-Deal Wise
+# Deal Wise
 
-Análise e Desenvolvimento de Sistemas - PUC Minas
+## Análise e Desenvolvimento de Sistemas - PUC Minas
+### 1º semestre/2025
 
-1º semestre/2025
+O objetivo do nosso projeto é criar uma aplicação web que garanta compras online seguras e acessíveis, conectando consumidores às melhores ofertas disponíveis em sites credibilizados.
 
-Nosso objetivo é criar uma aplicação web para garantir compras online seguras e acessíveis, conectando consumidores às melhores ofertas disponíveis.
+## Integrantes da equipe:
+- Diogo Henrique da Costa Ribeiro  
+- Enzo Moreira Provetti  
+- Gabriel Domingues Monteiro  
+- Leandro Amélio da Silva  
+- Paulo Cezar Paz Rocha  
+- Tayná Letícia de Castro Santos  
 
+## Orientador do projeto:
+- Edwaldo Soares Rodrigues  
 
-Integrantes
+## Documentação
 
- ● Diogo Henrique da Costa Ribeiro
-
- ● Enzo Moreira Provetti
-
- ● Gabriel Domingues Monteiro
-
- ● Leandro Amélio da Silva  
-
- ● Paulo Cezar Paz Rocha 
-
- ● Tayná Letícia de Castro Santos 
-
-Orientador
-
- ● Edwaldo Soares Rodrigues  
-
-Documentação
-
-<ol>
-<li><a href="documentos/01-Documentação de Contexto.md"> Documentação de Contexto</a></li>
-<li><a href="documentos/02-Especificação do Projeto.md"> Especificação do Projeto</a></li>
-<li><a href="documentos/03-Metodologia.md"> Metodologia</a></li>
-<li><a href="documentos/04-Projeto de Interface.md"> Projeto de Interface</a></li>
-<li><a href="documentos/05-Template padrão da Aplicação.md"> Template padrão da Aplicação</a></li>
-<li><a href="documentos/06-Programação de Funcionalidades.md"> Programação de Funcionalidades</a></li>
-<li><a href="documentos/07-Plano de Testes de Software.md"> Plano de Testes de Software</a></li>
-<li><a href="documentos/08-Registro de Testes de Software.md"> Registro de Testes de Software</a></li>
-<li><a href="documentos/09-Referências.md"> Referências Bibliográficas</a></li>
-</ol>
+1. [Documentação de Contexto](documentos/01-Documentação%20de%20Contexto.md)  
+2. [Especificação do Projeto](documentos/02-Especificação%20do%20Projeto.md)  
+3. [Metodologia](documentos/03-Metodologia.md)  
+4. [Projeto de Interface](documentos/04-Projeto%20de%20Interface.md)  
+5. [Template padrão da Aplicação](documentos/05-Template%20padrão%20da%20Aplicação.md)  
+6. [Programação de Funcionalidades](documentos/06-Programação%20de%20Funcionalidades.md)  
+7. [Plano de Testes de Software](documentos/07-Plano%20de%20Testes%20de%20Software.md)  
+8. [Registro de Testes de Software](documentos/08-Registro%20de%20Testes%20de%20Software.md)  
+9. [Referências Bibliográficas](documentos/09-Referências.md)  
 
 # Hospedagem
 
