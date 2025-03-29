@@ -15,7 +15,7 @@ Desta forma, a equipe está dividida da seguinte maneira:
 - Scrum Master: Tayna Santos
 - Product Owner: Gabriel Domingues Monteiro
 - Equipe de Desenvolvimento: Diogo Ribeiro, Enzo Provetti, Gabriel Monteiro, Leandro Silva, Paulo Rocha, Tayna Santos
-- Equipe de Design: Enzo Provetti
+- Equipe de Design: Enzo Provetti, Paulo Rocha
 
 
 ### Processo
