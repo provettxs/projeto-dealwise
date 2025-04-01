@@ -6,10 +6,11 @@ Esta seção descreve a organização da equipe para a execução das tarefas do
 
 ## Gerenciamento de Projeto
 As metodologias ágeis constituem uma classe de metodologias de desenvolvimento de software criada para atender à crescente pressão do mercado por processos mais ágeis e leves, com ciclos de desenvolvimento cada vez mais curtos. 
-Essa metodologia surgiu em meados dos anos 1990, fortemente influenciada pelas melhores
-práticas da indústria japonesa, particularmente pelos princípios da manufatura enxuta implementados pelas companhias Honda e Toyota e pelas estratégias de gestão do conhecimento de Takeuchi e Nonaka (2004) e Senge (1990).
-Nesse contexto, destaca-se o Scrum, uma abordagem enxuta de gerenciamento de projetos
-de desenvolvimento de produtos. Este processo foi desenvolvido por Jeff Sutherland em 1993, juntamente com Mike Beedle e Ken Schwaber, baseado num artigode Takeuchi e Nonaka (1986) sobre as vantagens dos pequenos times no desenvolvimento de produtos.
+
+Essa metodologia surgiu em meados dos anos 1990, fortemente influenciada pelas melhores práticas da indústria japonesa, particularmente pelos princípios da manufatura enxuta implementados pelas companhias Honda e Toyota e pelas estratégias de gestão do conhecimento de Takeuchi e Nonaka (2004) e Senge (1990).
+
+Nesse contexto, destaca-se o Scrum, uma abordagem enxuta de gerenciamento de projetos de desenvolvimento de produtos. Este processo foi desenvolvido por Jeff Sutherland em 1993, juntamente com Mike Beedle e Ken Schwaber, baseado num artigode Takeuchi e Nonaka (1986) sobre as vantagens dos pequenos times no desenvolvimento de produtos.
+
 Carvalho, Abrantes e Cameira (2011) falam que o ágil scrum focam nos indivíduos e na interação entre eles, no funcionamento do software, na colaboração com o cliente e na resposta rápida às mudanças. Por esse motivos escolhemos o ágil scrum como metodologia para desenvolvimento desse projeto. 
 
 
