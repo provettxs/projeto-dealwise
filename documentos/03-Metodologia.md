@@ -5,15 +5,19 @@ Esta seção descreve a organização da equipe para a execução das tarefas do
 
 
 ## Gerenciamento de Projeto
-A metodologia ágil escolhida para o desenvolvimento deste projeto foi o SCRUM, pois como citam Amaral, Fleury e Isoni (2019, p. 68), seus benefícios são a
-“visão clara dos resultados a entregar; ritmo e disciplina necessários à execução; definição de papéis e responsabilidades dos integrantes do projeto (Scrum Owner, Scrum Master e Team); empoderamento dos membros da equipe de projetos para atingir o desafio; conhecimento distribuído e compartilhado de forma colaborativa; ambiência favorável para crítica às ideias e não às pessoas.”
+As metodologias ágeis constituem uma classe de metodologias de desenvolvimento de software criada para atender à crescente pressão do mercado por processos mais ágeis e leves, com ciclos de desenvolvimento cada vez mais curtos. 
+Essa metodologia surgiu em meados dos anos 1990, fortemente influenciada pelas melhores
+práticas da indústria japonesa, particularmente pelos princípios da manufatura enxuta implementados pelas companhias Honda e Toyota e pelas estratégias de gestão do conhecimento de Takeuchi e Nonaka (2004) e Senge (1990).
+Nesse contexto, destaca-se o Scrum, uma abordagem enxuta de gerenciamento de projetos
+de desenvolvimento de produtos. Este processo foi desenvolvido por Jeff Sutherland em 1993, juntamente com Mike Beedle e Ken Schwaber, baseado num artigode Takeuchi e Nonaka (1986) sobre as vantagens dos pequenos times no desenvolvimento de produtos.
+Carvalho, Abrantes e Cameira (2011) falam que o ágil scrum focam nos indivíduos e na interação entre eles, no funcionamento do software, na colaboração com o cliente e na resposta rápida às mudanças. Por esse motivos escolhemos o ágil scrum como metodologia para desenvolvimento desse projeto. 
 
 
 ### Divisão de Papéis
 
 Desta forma, a equipe está dividida da seguinte maneira:
 - Scrum Master: Tayna Santos
-- Product Owner: Gabriel Domingues Monteiro
+- Product Owner: Gabriel Monteiro
 - Equipe de Desenvolvimento: Diogo Ribeiro, Enzo Provetti, Gabriel Monteiro, Leandro Silva, Paulo Rocha, Tayna Santos
 - Equipe de Design: Enzo Provetti
 
