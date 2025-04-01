@@ -19,7 +19,7 @@ Desta forma, a equipe está dividida da seguinte maneira:
 - Scrum Master: Tayna Santos
 - Product Owner: Gabriel Monteiro
 - Equipe de Desenvolvimento: Diogo Ribeiro, Enzo Provetti, Gabriel Monteiro, Leandro Silva, Paulo Rocha, Tayna Santos
-- Equipe de Design: Enzo Provetti
+- Equipe de Design: Enzo Provetti, Paulo Rocha
 
 
 ### Processo
@@ -57,8 +57,8 @@ Os artefatos do projeto são desenvolvidos a partir de diversas plataformas e a 
 | AMBIENTE                            | PLATAFORMA                         | LINK DE ACESSO                         |
 |-------------------------------------|------------------------------------|----------------------------------------|
 | Repositório de código fonte         | GitHub                             | http://....                            |
-| Documentos do projeto               | GitHub                             | http://....                            |
-| Projeto de Interface                | Figma                              | http://....                            |
+| Documentos do projeto               | GitHub                             | http://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/tree/main
+| Projeto de Interface                | Figma                              | http://www.figma.com/design/5aTrMihkwyyavdFZNXqTpM/Untitled?node-id=0-1&t=pJeWe9EqeV87QDOA-1                            |
 | Gerenciamento do Projeto            | GitHub Projects                    | http://....                            |
 | Hospedagem                          | GitHub Pages                       | http://....                            |
 
