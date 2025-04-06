@@ -34,7 +34,8 @@ A tela de cadastro apresenta os seguintes campos para a inserção das informaç
 A tela de Perfil apresenta sua conta logada, a carteira com seu saldo, a área de notificação de preços baixos, a área de favoritos, a de pedidos salvos, e a opção de "Logout"  
 ![Perfil] 
 
-##Tela do Anunciante
+## Tela do Anunciante
+
 A tela do anunciante apresenta os campos para login de e-mail corporativo e para cadastrar uma empresa no site  
-<img src="/documentos/img/loginanunciante.png" widht="300">
+<img src="/documentos/img/loginanunciante.png" widht="300" heigth=500>
 
