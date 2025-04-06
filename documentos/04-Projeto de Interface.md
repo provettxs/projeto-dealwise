@@ -17,18 +17,22 @@ Desenvolver um protótipo emerge como uma das maneiras mais ágeis e econômicas
 
 ### Protótipo de baixa fidelidade
 
-A tela de Home Page apresenta uma barra de pesquisa para busca de produtos, os principais itens em promoção, além das seções de cadastro e de informações adicionais sobre o site  
-![Home Page] <img src="/documentos/img/homepage.png">
+A tela de Home Page apresenta uma barra de pesquisa para busca de produtos, os principais itens em promoção, além das seções de cadastro e de informações adicionais sobre o site.  
+<img src="/documentos/img/homepage.png">
 
-A tela de Login apresenta campos para a inserção do e-mail e da senha, e a funcionalidade de manter-se logado  
-![Login](login.png)
+A tela de Login apresenta campos para a inserção do e-mail e da senha, e a funcionalidade de manter-se logado.  
+<img src="/documentos/img/login.png">
 
 A tela de cadastro apresenta os seguintes campos para a inserção das informações pessoais do usuário: Nome Completo, número de telefone, e-mail, Senha e confirmação de senha  
 ![Cadastro] 
+A tela de cadastro apresenta os seguintes campos para a inserção das informações pessoais do usuário: nome Completo, número de telefone, e-mail, senha e confirmação de senha.
+<img src="https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/cadastro.png">
+  <figcaption>Figura 3 - Tela de Cadastro</figcaption>
+  </figure>
 
 A tela de Perfil apresenta sua conta logada, a carteira com seu saldo, a área de notificação de preços baixos, a área de favoritos, a de pedidos salvos, e a opção de "Logout"  
 ![Perfil] 
 
 A tela do anunciante apresenta os campos para login de e-mail corporativo e para cadastrar uma empresa no site  
-![Anunciante](loginanunciante.png)
+<img src="/documentos/img/loginanunciante.png">
 
