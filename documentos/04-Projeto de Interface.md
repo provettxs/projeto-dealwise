@@ -37,5 +37,5 @@ A tela de Perfil apresenta sua conta logada, a carteira com seu saldo, a área d
 ## Tela do Anunciante
 
 A tela do anunciante apresenta os campos para login de e-mail corporativo e para cadastrar uma empresa no site  
-<img src="/documentos/img/loginanunciante.png" width="800" height=600>
+<img src="/documentos/img/loginanunciante.png" width="400" height=600>
 
