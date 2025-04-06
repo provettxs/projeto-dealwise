@@ -22,10 +22,10 @@ A tela de Home Page apresenta uma barra de pesquisa para busca de produtos, os p
 <img src="/documentos/img/homepage.png" width="300" height="650">
 
 A tela de Login apresenta campos para a inserção do e-mail e da senha, e a funcionalidade de manter-se logado.  
-<img src="/documentos/img/login.png">
-
-A tela de cadastro apresenta os seguintes campos para a inserção das informações pessoais do usuário: Nome Completo, número de telefone, e-mail, Senha e confirmação de senha  
-![Cadastro] 
+<h2>Tela- Login</h2>
+A tela de Login apresenta campos para a inserção do e-mail e da senha, e a funcionalidade de manter-se logado.  
+<img src="/documentos/img/login.png" width="400" height="500">
+ 
 A tela de cadastro apresenta os seguintes campos para a inserção das informações pessoais do usuário: nome Completo, número de telefone, e-mail, senha e confirmação de senha.
 <img src="https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/cadastro.png">
   <figcaption>Figura 3 - Tela de Cadastro</figcaption>
@@ -36,6 +36,6 @@ A tela de Perfil apresenta sua conta logada, a carteira com seu saldo, a área d
 
 ## Tela do Anunciante
 
-A tela do anunciante apresenta os campos para login de e-mail corporativo e para cadastrar uma empresa no site  
+A tela do anunciante apresenta os campos para login de e-mail corporativo e para cadastrar uma empresa no site.
 <img src="/documentos/img/loginanunciante.png" width="400" height=700>
 
