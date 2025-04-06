@@ -1,4 +1,3 @@
-
 # Projeto de Interface
 
 ## User Flow
@@ -18,18 +17,19 @@ Desenvolver um protótipo emerge como uma das maneiras mais ágeis e econômicas
 
 ### Protótipo de baixa fidelidade
 
-Protótipos de baixa fidelidade apresentam de forma simplificada o design da interface e o relacionamento entre suas páginas, permitindo evolução da proposta da solução. Neste projeto, os utilizaremos para apoiar a validação dos requisitos e efetuar mudanças dos mesmos, caso seja necessário, para menor impacto na codificação da aplicação.
+A tela de Home Page apresenta uma barra de pesquisa para busca de produtos, os principais itens em promoção, além das seções de cadastro e de informações adicionais sobre o site  
+![Home Page](homepage.png)
 
-[Elabore as principais interfaces gráficas da aplicação de modo que os requisitos funcionais sejam contemplados nas telas propostas.]
+A tela de Login apresenta campos para a inserção do e-mail e da senha, e a funcionalidade de manter-se logado  
+![Login](login.png)
 
-[Adicione aqui as telas da sua aplicação com seus devidos títulos.] 
- 
-> **Links Úteis**:
-> - [Protótipos vs Wireframes](https://www.nngroup.com/videos/prototypes-vs-wireframes-ux-projects/)
->- Ferramentas:
->> - [Pencil](https://pencil.evolus.vn/)
->> - [MarvelApp](https://marvelapp.com/)
->> - [Figma](https://www.figma.com/)
+A tela de cadastro apresenta os seguintes campos para a inserção das informações pessoais do usuário: Nome Completo, número de telefone, e-mail, Senha e confirmação de senha  
+![Cadastro](cadastro.png)
 
+A tela de Perfil apresenta sua conta logada, a carteira com seu saldo, a área de notificação de preços baixos, a área de favoritos, a de pedidos salvos, e a opção de "Logout"  
+![Perfil](useropcoes.png)
+
+A tela do anunciante apresenta os campos para login de e-mail corporativo e para cadastrar uma empresa no site  
+![Anunciante](loginanunciante.png)
 
 
