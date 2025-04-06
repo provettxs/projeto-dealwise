@@ -18,10 +18,10 @@ Desenvolver um protótipo emerge como uma das maneiras mais ágeis e econômicas
 ### Protótipo de baixa fidelidade
 
 A tela de Home Page apresenta uma barra de pesquisa para busca de produtos, os principais itens em promoção, além das seções de cadastro e de informações adicionais sobre o site  
-![Home Page] <img src="/documentos/img/homepage.jpg">
+![Home Page] <img src="/documentos/img/homepage.png">
 
 A tela de Login apresenta campos para a inserção do e-mail e da senha, e a funcionalidade de manter-se logado  
-![Login] 
+![Login](login.png)
 
 A tela de cadastro apresenta os seguintes campos para a inserção das informações pessoais do usuário: Nome Completo, número de telefone, e-mail, Senha e confirmação de senha  
 ![Cadastro] 
