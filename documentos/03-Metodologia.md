@@ -34,10 +34,10 @@ Para organização e distribuição das tarefas do projeto, a equipe está utili
 O quadro kanban do grupo no GitHub está disponível no link https://github.com/orgs/ICEI-PUC-Minas-PMV-ADS/projects/1953/views/2 e é apresentado, no estado atual, na figura abaixo:
 
 <figure>
-  <img src="c:\Users\marin\OneDrive\Imagens\Board do projeto.png"
-     <figcaption>Figura 2 - Tela do kanban no GitHub utilizada pelo grupo<figcaption>
+  <img src="https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/Board%20do%20projeto.png"
+    <figcaption>Figura 1 - Tela do kanban no GitHub utilizada pelo grupo</figcaption>
+  </figure>
  
-
 ### Etiquetas
 <p>As tarefas são, ainda, etiquetadas em função da natureza da atividade e seguem o seguinte esquema de cores/categorias:</p>
 
@@ -52,7 +52,7 @@ O quadro kanban do grupo no GitHub está disponível no link https://github.com/
 
 <figure> 
   <img src="https://user-images.githubusercontent.com/100447878/164068979-9eed46e1-9b44-461e-ab88-c2388e6767a1.png"
-    <figcaption>Figura 3 - Tela do esquema de cores e categorias</figcaption>
+    <figcaption>Figura 2 - Tela do esquema de cores e categorias</figcaption>
 </figure> 
   
 ### Ferramentas
