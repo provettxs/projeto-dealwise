@@ -16,25 +16,22 @@ Fluxo de usuário (User Flow) é uma técnica que permite ao desenvolvedor mapea
 Desenvolver um protótipo emerge como uma das maneiras mais ágeis e econômicas de validar uma ideia, conceito ou funcionalidade. Isso permite a interação, avaliação, modificação e aprovação das principais características de uma interface antes de entrar na fase de desenvolvimento. Leia o artigo [Protótipos: baixa, média ou alta fidelidade?](https://medium.com/ladies-that-ux-br/prot%C3%B3tipos-baixa-m%C3%A9dia-ou-alta-fidelidade-71d897559135).
 
 ### Protótipo de baixa fidelidade
-<h2>Tela- Homepage</h2>
-A tela de Home Page apresenta uma barra de pesquisa para busca de produtos, os principais itens em promoção, além das seções de cadastro e de informações adicionais sobre o site.
-<img src="/documentos/img/homepage.png" width="300" height="650">
 
-  
-<h2>Tela- Login</h2>
+A tela de Home Page apresenta uma barra de pesquisa para busca de produtos, os principais itens em promoção, além das seções de cadastro e de informações adicionais sobre o site.  
+<img src="/documentos/img/homepage.png">
+
 A tela de Login apresenta campos para a inserção do e-mail e da senha, e a funcionalidade de manter-se logado.  
-<img src="/documentos/img/login.png" width="400" height="500">
- 
+<img src="/documentos/img/login.png">
+
+
 A tela de cadastro apresenta os seguintes campos para a inserção das informações pessoais do usuário: nome Completo, número de telefone, e-mail, senha e confirmação de senha.
-<img src="https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/cadastro.png">
+<img src="https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/cadastro.png" width="300" height="700">
   <figcaption>Figura 3 - Tela de Cadastro</figcaption>
   </figure>
 
 A tela de Perfil apresenta sua conta logada, a carteira com seu saldo, a área de notificação de preços baixos, a área de favoritos, a de pedidos salvos, e a opção de "Logout"  
-![Perfil] 
+![Perfil](useropcoes.png)
 
-## Tela do Anunciante
-
-A tela do anunciante apresenta os campos para login de e-mail corporativo e para cadastrar uma empresa no site.
-<img src="/documentos/img/loginanunciante.png" width="400" height=700>
+A tela do anunciante apresenta os campos para login de e-mail corporativo e para cadastrar uma empresa no site  
+<img src="/documentos/img/loginanunciante.png">
 
