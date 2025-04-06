@@ -30,5 +30,5 @@ A tela de Perfil apresenta sua conta logada, a carteira com seu saldo, a área d
 ![Perfil](useropcoes.png)
 
 A tela do anunciante apresenta os campos para login de e-mail corporativo e para cadastrar uma empresa no site  
-<img src="/documentos/img/loginanunciante.png)
+<img src="/documentos/img/loginanunciante.png">
 
