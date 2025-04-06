@@ -26,7 +26,7 @@ A tela de Login apresenta campos para a inserção do e-mail e da senha, e a fun
 
 A tela de cadastro apresenta os seguintes campos para a inserção das informações pessoais do usuário: nome Completo, número de telefone, e-mail, senha e confirmação de senha.
 
-<img src="https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/cadastro.png" width="300" height="700">
+<img src="https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/cadastro.png" width="400" height="600">
   <figcaption>Figura 3 - Tela de Cadastro</figcaption>
   </figure>
 
@@ -35,5 +35,5 @@ A tela de Perfil apresenta sua conta logada, a carteira com seu saldo, a área d
 ![Perfil](useropcoes.png)
 
 A tela do anunciante apresenta os campos para login de e-mail corporativo e para cadastrar uma empresa no site  
-<img src="/documentos/img/loginanunciante.png">
+<img src="/documentos/img/loginanunciante.png" width="400" height="700">
 
