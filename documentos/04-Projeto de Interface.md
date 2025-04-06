@@ -21,13 +21,13 @@ A tela de Home Page apresenta uma barra de pesquisa para busca de produtos, os p
 ![Home Page] <img src="/documentos/img/homepage.png">
 
 A tela de Login apresenta campos para a inserção do e-mail e da senha, e a funcionalidade de manter-se logado  
-![Login](login.png)
+![Login] 
 
 A tela de cadastro apresenta os seguintes campos para a inserção das informações pessoais do usuário: Nome Completo, número de telefone, e-mail, Senha e confirmação de senha  
-![Cadastro](cadastro.png)
+![Cadastro] 
 
 A tela de Perfil apresenta sua conta logada, a carteira com seu saldo, a área de notificação de preços baixos, a área de favoritos, a de pedidos salvos, e a opção de "Logout"  
-![Perfil](useropcoes.png)
+![Perfil] 
 
 A tela do anunciante apresenta os campos para login de e-mail corporativo e para cadastrar uma empresa no site  
 ![Anunciante](loginanunciante.png)
