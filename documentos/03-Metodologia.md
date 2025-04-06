@@ -31,6 +31,12 @@ Para organização e distribuição das tarefas do projeto, a equipe está utili
 - Doing: Quando uma tarefa tiver sido iniciada, ela é movida para cá. 
 - Done: nesta lista são colocadas as tarefas que passaram pelos testes e controle de qualidade e estão prontos para ser entregues ao usuário. Não há mais edições ou revisões necessárias, ele está agendado e pronto para a ação.
 
+O quadro kanban do grupo no GitHub está disponível no link https://github.com/orgs/ICEI-PUC-Minas-PMV-ADS/projects/1953/views/2 e é apresentado, no estado atual, na figura abaixo:
+
+<figure>
+  <img src="c:\Users\marin\OneDrive\Imagens\Board do projeto.png"
+     <figcaption>Figura 2 - Tela do kanban no GitHub utilizada pelo grupo<figcaption>
+ 
 
 ### Etiquetas
 <p>As tarefas são, ainda, etiquetadas em função da natureza da atividade e seguem o seguinte esquema de cores/categorias:</p>
