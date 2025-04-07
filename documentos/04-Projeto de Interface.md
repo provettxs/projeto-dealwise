@@ -33,22 +33,21 @@ Figura 4 - Tela Login
 
 <h2>Tela - Cadastro</h2>
 A tela de cadastro apresenta os seguintes campos para a inserção das informações pessoais do usuário: nome Completo, número de telefone, e-mail, senha e confirmação de senha.
-
 <img src="https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/cadastro.png" width="400" height="600">
   <figcaption>Figura 5 - Tela de Cadastro</figcaption>
   </figure>
   
 <h2>Tela - Perfil</h2>
 A tela de Perfil apresenta sua conta logada, a carteira com seu saldo, a área de notificação de preços baixos, a área de favoritos, a de pedidos salvos, e a opção de "Logout".
-
 <img src="/documentos/img/useropcoes.png" width="300" height="500">
-Figura 6 - Tela Login Perfil
+<figcaption>Figura 6 - Tela Login Perfil</figcaption>
+</figure>
 
 
 <h2>Tela - Anunciante</h2>
 A tela do anunciante apresenta os campos para login de e-mail corporativo e para cadastrar uma empresa no site.
-
-<img src="/documentos/img/loginanunciante.png" width="400" height="700">
-Figura 7 - Tela Login do Anunciante
+<img src="/documentos/img/loginanunciante.png" width="400" height="800">
+<figcaption>Figura 7 - Tela Login do Anunciante</figcaption>
+</figure>
 
 
