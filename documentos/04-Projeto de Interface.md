@@ -2,28 +2,18 @@
 
 ## User Flow
 
-O fluxograma apresentado na figura 1 mostra o fluxo de interação do usuário pelas telas do sistema. Cada uma das telas deste fluxo é detalhada na seção de Protótipo de baixa fidelidade que se segue. Para visualizar o protótipo interativo, acesse o https://marvelapp.com/prototype/34185hig/screen/96997589.
+O fluxograma apresentado na figura 1 mostra o fluxo de interação do usuário pelas telas do sistema. Cada uma das telas deste fluxo é detalhada na seção de Protótipo de baixa fidelidade que se segue. Para visualizar o protótipo interativo, acesse o seguinte link:https://marvelapp.com/prototype/34185hig/screen/96997589.
 
 <img src="https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/flow.png">
 Figura 1 - Fluxo do Usuário
-
-## Protótipo
-
-Desenvolver um protótipo emerge como uma das maneiras mais ágeis e econômicas de validar uma ideia, conceito ou funcionalidade. Isso permite a interação, avaliação, modificação e aprovação das principais características de uma interface antes de entrar na fase de desenvolvimento.
 
 ### Protótipo de baixa fidelidade
 
 As telas do sistema apresentam uma estrutura comum que é apresentada na figura 2. Nesta estrutura existem 3 grandes blocos, descritos a seguir. São eles:
 <Ul>
-  <li>Cabeçalho - Tela Homepage, login, cadastro, perfil, anunciante.</li>
-  <li>Conteúdo - A tela inicial (Home Page) mostra uma barra de pesquisa, promoções e seções de cadastro e informações sobre o site. </li>
-  <li>Rodapé - No rodapé, você pode incluir:
-
-Destaques de Produtos: Veja nossas ofertas e promoções.<br>
-Privacidade e Segurança: Seus dados estão seguros conosco.<br>
-Área do Anunciante: Acesse e cadastre sua empresa.<br>
-Fale conosco: Fale com a gente para tirar dúvidas!</li>
-</Ul>
+  <li>Cabeçalho - Local onde estão dispostas a tela homepage, login, cadastro, perfil e anunciante.</li>
+  <li>Conteúdo - Apresenta o conteúdo da barra de pesquisa, promoções,seções de cadastro e informações sobre o site. </li>
+  <li>Rodapé - Apresenta as informações sobre destaque de produtos, privacidade e segurança, área do anunciante e fale conosco. </li>
 
 <figura>
 
