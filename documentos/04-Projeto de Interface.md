@@ -4,10 +4,8 @@
 
 O fluxograma apresentado na figura 1 mostra o fluxo de interação do usuário pelas telas do sistema. Cada uma das telas deste fluxo é detalhada na seção de Protótipo de baixa fidelidade que se segue. Para visualizar o protótipo interativo, acesse o 
 
-
-[Adicione aqui o diagrama de fluxo de usuário da sua aplicação.] 
-
-
+<img src="https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/flow.png">
+Figura 1 - Fluxo do Usuário
 
 ## Protótipo
 
