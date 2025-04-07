@@ -22,7 +22,7 @@ A tela de Home Page apresenta uma barra de pesquisa para busca de produtos, os p
 <h2>Tela - Homepage</h2>
 A tela de Home Page apresenta uma barra de pesquisa para busca de produtos, os principais itens em promoção, além das seções de cadastro e de informações adicionais sobre o site.
 <img src="/documentos/img/homepage.png" width="300" height="650">
-Figura  - Tela Homepage
+Figura 3  - Tela Homepage
 
 
 <h2>Tela - Login</h2>
@@ -35,11 +35,9 @@ Figura 4 - Tela Login
 A tela de cadastro apresenta os seguintes campos para a inserção das informações pessoais do usuário: nome Completo, número de telefone, e-mail, senha e confirmação de senha.
 
 <img src="https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/cadastro.png" width="400" height="600">
-  <figcaption>Figura 3 - Tela de Cadastro</figcaption>
+  <figcaption>Figura 5 - Tela de Cadastro</figcaption>
   </figure>
-  Figura 5 - Tela de Cadastro
-
-
+  
 <h2>Tela - Perfil</h2>
 A tela de Perfil apresenta sua conta logada, a carteira com seu saldo, a área de notificação de preços baixos, a área de favoritos, a de pedidos salvos, e a opção de "Logout".
 
