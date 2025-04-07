@@ -21,7 +21,7 @@ A tela de Home Page apresenta uma barra de pesquisa para busca de produtos, os p
 
 <h2>Tela - Homepage</h2>
 A tela de Home Page apresenta uma barra de pesquisa para busca de produtos, os principais itens em promoção, além das seções de cadastro e de informações adicionais sobre o site.
-<img src="/documentos/img/homepage.png" width="300" height="650">
+<img src="/documentos/img/homepage.png" width="300" height="800">
 Figura 3  - Tela Homepage
 
 
