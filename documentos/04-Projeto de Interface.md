@@ -9,9 +9,26 @@ Figura 1 - Fluxo do Usuário
 
 ## Protótipo
 
-Desenvolver um protótipo emerge como uma das maneiras mais ágeis e econômicas de validar uma ideia, conceito ou funcionalidade. Isso permite a interação, avaliação, modificação e aprovação das principais características de uma interface antes de entrar na fase de desenvolvimento. Leia o artigo [Protótipos: baixa, média ou alta fidelidade?](https://medium.com/ladies-that-ux-br/prot%C3%B3tipos-baixa-m%C3%A9dia-ou-alta-fidelidade-71d897559135).
+Desenvolver um protótipo emerge como uma das maneiras mais ágeis e econômicas de validar uma ideia, conceito ou funcionalidade. Isso permite a interação, avaliação, modificação e aprovação das principais características de uma interface antes de entrar na fase de desenvolvimento.
 
 ### Protótipo de baixa fidelidade
+
+As telas do sistema apresentam uma estrutura comum que é apresentada na figura 2. Nesta estrutura existem 3 grandes blocos, descritos a seguir. São eles:
+<Ul>
+  <li>Cabeçalho - local onde estão dispostos o nome da aplicação web e navegação principal do site (menu da aplicação); </li>
+  <li>Conteúdo - apresenta o conteúdo da tela em questão; </li>
+  <li>Rodapé - apresenta informações sobre os direitos autorais.</li>
+  <li>Cabeçalho - Tela Homepage, login, cadastro, perfil, anunciante.</li>
+  <li>Conteúdo -A tela inicial (Home Page) mostra uma barra de pesquisa, promoções e seções de cadastro e informações sobre o site. </li>
+  <li>Rodapé - No rodapé, você pode incluir:
+
+Destaques de Produtos: Veja nossas ofertas e promoções.<br>
+Privacidade e Segurança: Seus dados estão seguros conosco.<br>
+Área do Anunciante: Acesse e cadastre sua empresa.<br>
+Fale conosco: Fale com a gente para tirar dúvidas!</li>
+</Ul>
+
+<figura>
 
 <h2>Tela - Homepage</h2>
 A tela de Home Page apresenta uma barra de pesquisa para busca de produtos, os principais itens em promoção, além das seções de cadastro e de informações adicionais sobre o site.
