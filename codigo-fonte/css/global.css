@@ -1,0 +1,54 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+
+:root {
+    --default-purple: #7E00FF;
+    --light-purple: #A357F0;
+    --dark-grey: #1E1E1E;
+    --default-grey: #1A1A1B;
+    --light-grey: #575757;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    border: 0;
+}
+
+body {
+    font-family: "Outfit", sans-serif;
+    background-color: var(--default-grey);
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header a {
+    color: var(--white);
+    text-decoration: none;
+}
+
+header .fi {
+    color: var(--white);
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero .text {
+    color: var(--white);
+}
+
+.hero .text h1 {
+    font-weight: 400;
+    margin-bottom: 3vh;
+}
+
+.hero .text p {
+    font-weight: 200;
+}
