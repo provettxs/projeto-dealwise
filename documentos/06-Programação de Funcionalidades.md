@@ -31,9 +31,30 @@ Implementação da aplicação descritas por meio dos requisitos codificados.
 
 #### Responsável
 
-[Adicione nome do responsável pelo desenvolvimento da funcionalidade]
+### Tela de Login (RF-002)
+
+Responsável: Leandro
+
+O acesso a tela de login poderá ser feito através do botão "Já possui uma conta?". As estruturas de dados foram criadas apartir do HTML,CSS e JavaScript.
+
+Exemplo da tela de Login:
+
+![Captura de tela 2025-04-22 221333](https://github.com/user-attachments/assets/47ecf69d-2a58-408a-ba6f-88d3c4372fd8)
 
 
+#### Requisito atendido
+RF-002: O site deverá permitir que seus usuários acessem contas previamente cadastradas.
+
+#### Artefatos da funcionalidade
+
+- login.html
+- style-login.css
+- script-login.js
+
+#### Instruções de acesso
+
+1. Abra um navegador de internet e informe a seguinte URL:
+2.  Ao clicar em "Já possui uma conta?" no canto esquerdo logo abaixo do botão "Reralizar Cadastro", levara até a página de login.
 
 
 > **Links Úteis**:
