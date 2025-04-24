@@ -59,7 +59,7 @@ O quadro kanban do grupo no GitHub está disponível no link https://github.com/
 
 As ferramentas empregadas no projeto são:
 
-- VScode
+- Visual Studio Code
 - WhatsApp , Microsoft Teams
 - Figma
 
