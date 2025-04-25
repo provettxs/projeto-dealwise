@@ -3,13 +3,18 @@ header {
     gap: 4rem;
 }
 
+header img {
+    width: 4rem;
+    height: auto;
+}
+
 header a {
     font-size: 1.5rem;
 }
 
 .hero {
-    margin: 4rem;
-    gap: 3rem;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
 }
 
 .hero .text h1 {
@@ -20,6 +25,11 @@ header a {
     font-size: 2rem;
 }
 
+.hero .text a {
+    border-width: 2px;
+    font-size: 2rem;
+}
+
 .hero .image img {
-    width: 35vw;
+    width: 100%;
 }

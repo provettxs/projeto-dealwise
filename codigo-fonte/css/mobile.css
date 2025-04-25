@@ -4,13 +4,18 @@ header {
     gap: 2.5rem;
 }
 
-header a {
-    font-size: 1rem;
+header img {
+    width: 3.5rem;
+    height: auto;
+}
+
+.tab {
+    display: none;
 }
 
 .hero {
     margin: 2rem;
-    gap: 2rem;
+    gap: 1rem;
 }
 
 .hero .text h1 {
@@ -21,6 +26,11 @@ header a {
     font-size: 1.5rem;
 }
 
-.hero .image img {
-    width: 35vw;
+.hero .text a {
+    border-width: 1px;
+    font-size: 1.5rem;
+}
+
+.hero .image {
+    display: none;
 }

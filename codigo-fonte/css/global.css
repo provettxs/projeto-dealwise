@@ -1,6 +1,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
 
 :root {
+    --dark-purple: #6f00dd;
     --default-purple: #7E00FF;
     --light-purple: #A357F0;
     --dark-grey: #1E1E1E;
@@ -11,12 +12,13 @@
 
 * {
     margin: 0;
-    border: 0;
+    padding: 0;
 }
 
 body {
     font-family: "Outfit", sans-serif;
     background-color: var(--default-grey);
+    overflow-x: hidden;
 }
 
 header {
@@ -35,9 +37,12 @@ header .fi {
 }
 
 .hero {
-    display: flex;
-    justify-content: space-between;
+    display: grid;
+    justify-content: center;
     align-items: center;
+    justify-items: center;
+    padding: 2rem 0 0 2rem;
+    margin-bottom: 20vh;
 }
 
 .hero .text {
@@ -46,9 +51,71 @@ header .fi {
 
 .hero .text h1 {
     font-weight: 400;
-    margin-bottom: 3vh;
 }
 
 .hero .text p {
+    margin-top: 1rem;
     font-weight: 200;
+}
+
+.hero .text a {
+    margin-top: 1rem;
+    padding: 0.5rem 1.5rem;
+    text-decoration: none;
+    font-weight: 300;
+    display: inline-block;
+    background-color: var(--default-purple);
+    border-style: solid;
+    border-color: var(--default-purple);
+    border-radius: 999px;
+    color: var(--white);
+}
+
+.circle-bg {
+    position: absolute;
+    top: 150px;
+    right: -250px;
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    background: radial-gradient(circle, var(--dark-purple));
+    z-index: -1;
+    filter: blur(600px);
+}
+
+.hero .text a:hover {
+    background-color: var(--dark-purple);
+}
+
+.search {
+    padding: 20vh 0;
+    display: grid;
+    justify-content: center;
+    justify-items: center;
+    background-color: var(--dark-grey);
+}
+
+.search h1 {
+    color: var(--white);
+    text-align: center;
+    font-size: 4rem;
+    max-width: 70%;
+    font-weight: 400;
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--default-grey);
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: var(--default-purple);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: var(--dark-purple);
 }
