@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index-login.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600&display=swap" rel="stylesheet">
+    <title>Login</title>
+</head>
+<body>
+        <header class="Cabecalho">
+            <img class="Logo"src="./img/logo-1.png" alt="logo-1">
+        </header>
+        <main class="container">
+            <form onsubmit="return validarFormulario()">
+                <a class="facebook" href="https://www.facebook.com/v18.0/dialog/oauth?client_id=SEU_CLIENT_ID&redirect_uri=SEU_REDIRECT_URI&scope=email,public_profile">              
+                    <img class="facebook-1" src="./img/facebook-1.png">
+                    <span class="continuar-com-facebook">Continuar com Facebook</span>
+                </a>
+                <a class="google" href="https://accounts.google.com/o/oauth2/auth?client_id=SEU_CLIENT_ID&redirect_uri=SEU_REDIRECT_URI&response_type=code&scope=email profile"> 
+                    <img class="google-1" src="./img/google-1.png">
+                    <span class="continuar-com-google">Continuar com google</span>
+                </a>
+                <div class="email">  
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" placeholder="Digite seu e-mail" required> 
+                </div>
+                <div class="senha">
+                    <label for="password">Senha</label>
+                    <input type="password" name="email" id="password" minlength="8" required>
+                </div>
+                <div class="remember">
+                    <label>               
+                        <input type="checkbox" name="lembrar-senha">
+                            Lembrar minha senha
+                    </label>
+                    <a href="#">Esqueci minha senha</a>
+                </div>
+                <div class="button">
+                    <button type="submit">Entrar</button>
+                </div>
+            </form>
+        </main>
+        
+        <script>
+        function validarFormulario() {
+            let email = document.getElementById("email").value;
+            let senha = document.getElementById("password").value;
+            let regexEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        
+            if (!regexEmail.test(email)) {
+                alert("Por favor, insira um e-mail válido!");
+                return false;
+            }
+            
+            if (senha.length < 8) {
+                alert("A senha deve ter pelo menos 8 caracteres!");
+                return false;
+            }
+        
+            return true;
+        }
+        </script>
+
+        <footer>
+           <p>&copy; todos os direitos reservados.</p> 
+        </footer>
+    </body>
+</html>
