@@ -1,0 +1,15 @@
+
+@media screen and (min-width:900px) {
+    header{
+        display: inline-block;
+        float: left;
+        width: 300px;
+
+    }
+
+    main{
+        display: flexbox;
+        width: 500px;
+        margin: auto;
+    }
+}
