@@ -1,121 +1,153 @@
+/* importação da fonte "Outfit" */
 @import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
 
+/* declaração das variáveis do css */
 :root {
-    --dark-purple: #6f00dd;
-    --default-purple: #7E00FF;
-    --light-purple: #A357F0;
-    --dark-grey: #1E1E1E;
-    --default-grey: #1A1A1B;
-    --light-grey: #575757;
-    --white: #ffffff;
+    --black: #000000; /* preto */
+    --dark-purple: #6800CF; /* roxo escuro */
+    --default-purple: #7E00FF; /* roxo padrão */
+    --light-purple: #A357F0; /* roxo claro */
+    --dark-grey: #1E1E1E; /* cinza escuro */
+    --default-grey: #1A1A1B; /* cinza padrão */
+    --light-grey: #575757; /* cinza claro */
+    --white: #FFFFFF; /* branco */
 }
 
+/* declaração da animação de entrada fadeIn */
+@keyframes fadeIn {
+    0% {
+        opacity: 0; /* define a opacidade como 0, tornando o elemento invisível */
+        transform: translateY(-20px); /* desloca o elemento ligeramente para cima */
+    }
+    100% {
+        opacity: 1; /* define a opacidade como 100, deixando o elemento visível */
+        transform: translateY(0); /* desloca o elemento para a posição original */
+    }
+}
+
+/* declaração da animação de flutuação float */
+@keyframes float {
+    0% {
+        transform: translateY(0); /* define a posição inicial do elemento */
+    }
+    50% {
+        transform: translateY(-10px); /* desloca o elemento levemente para cima */
+    }
+    100% {
+        transform: translateY(0); /* desloca o elemento para a posição inicial */
+    }
+}
+
+/* remoção de border, margin e padding padrão dos elementos */
 * {
-    margin: 0;
-    padding: 0;
+    border: 0; /* remove borda */
+    margin: 0; /* remove margem */
+    padding: 0; /* remove espaçamento interno */
 }
 
+/* personalização do body */
 body {
-    font-family: "Outfit", sans-serif;
-    background-color: var(--default-grey);
-    overflow-x: hidden;
+    font-family: "Outfit", sans-serif; /* fonte padrão */
+    background-color: var(--dark-grey); /* fundo da página */
+    overflow-x: hidden; /* esconde rolagem horizontal */
 }
 
+/* personalização do header */
 header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+    display: flex; /* define o container como flexbox */
+    align-items: center; /* centraliza o conteúdo verticalmente */
+    justify-content: space-between; /* declara que o conteúdo deve ser espaçado entre si */
+    animation: fadeIn 0.5s ease-out forwards; /* define a animação de entrada e suas especificações */
 }
 
-header a {
-    color: var(--white);
-    text-decoration: none;
+/* personalização dos nav-links contidos no header */
+header .nav-link {
+    color: var(--white); /* define a cor do texto */
+    text-decoration: none; /* remove o sublinhado padrão do texto */
+    position: relative; /* possibilita o pseudoelemento ::before */
 }
 
+/* definição do efeito do hover dos nav-links contidos em header */
+header .nav-link::before {
+    content: ""; /* definição obrigatória do conteúdo */
+    position: absolute; /* possibilita o efeito */
+    bottom: -10px; /* define a posição da linha em relação ao texto */
+    width: 0%; /* define largura inicial como nula */
+    height: 3px; /* define espessura da linha */
+    background-color: var(--default-purple); /* define a cor da linha */
+    transition: all 1s; /* define as transições */
+}
+
+/* definição do efeito hover dos nav-links contidos em header */
+header .nav-link:hover::before {
+    width: 100%; /* define a largura final */
+}
+
+/* personalização do ícone do "menu hamburguer" lateral */
 header .fi {
-    color: var(--white);
+    color: var(--white); /* define a cor do ícone */
 }
 
-.hero {
-    display: grid;
-    justify-content: center;
-    align-items: center;
-    justify-items: center;
-    padding: 2rem 0 0 2rem;
-    margin-bottom: 20vh;
+/* personalização do ícone do "menu hambúrguer" */
+header .fi {
+    color: var(--white); /* define a cor do ícone */
 }
 
-.hero .text {
-    color: var(--white);
+/* personalização da seção hero */
+main .hero {
+    display: flex; /* define o container como flexbox */
+    align-items: center; /* alinha os itens verticalmente */
+    opacity: 0; /* oculta a seção hero antes da animação */
+    animation: fadeIn 1s ease-out forwards; /* define a animação e suas especificações */
+    animation-delay: 0.5s; /* adiciona um delay para que a animação ocorra */
 }
 
-.hero .text h1 {
-    font-weight: 400;
+/* personalização do texto da seção hero */
+main .hero .text {
+    color: var(--white); /* define a cor do texto */
 }
 
-.hero .text p {
-    margin-top: 1rem;
-    font-weight: 200;
+/* personalização do link contido no texto da seção hero */
+main .hero .text a {
+    color: var(--white); /* define a cor do texto */
+    text-decoration: none; /* remove o sublinhado padrão do texto */
+    font-weight: 500; /* define o peso da fonte */
+    padding: 0.75rem 1.5rem; /* define o padding vertical e horizontal */
+    font-size: 1.5rem; /* define o tamanho da fonte */
+    display: inline-block; /* permite aplicar padding e margin corretamente */
+    background-color: var(--default-purple); /* define a cor de fundo do botão */
+    border-style: solid; /* define o estilo da borda como sólido */
+    border-color: var(--default-purple); /* define a cor da borda */
+    border-radius: 200px; /* arredonda as bordas */
 }
 
-.hero .text a {
-    margin-top: 1rem;
-    padding: 0.5rem 1.5rem;
-    text-decoration: none;
-    font-weight: 300;
-    display: inline-block;
-    background-color: var(--default-purple);
-    border-style: solid;
-    border-color: var(--default-purple);
-    border-radius: 999px;
-    color: var(--white);
+/* definição do efeito hover ao passar o cursor no link do texto da seção hero */
+main .hero .text a:hover {
+    background-color: var(--dark-purple); /* define a cor de fundo */
 }
 
-.circle-bg {
-    position: absolute;
-    top: 150px;
-    right: -250px;
-    width: 500px;
-    height: 500px;
-    border-radius: 50%;
-    background: radial-gradient(circle, var(--dark-purple));
-    z-index: -1;
-    filter: blur(600px);
+/* personalização da imagem da seção hero */
+main .hero .image img {
+    animation: float 4s ease-in-out infinite; /* define a animação e suas especificações */
 }
 
-.hero .text a:hover {
-    background-color: var(--dark-purple);
-}
-
-.search {
-    padding: 20vh 0;
-    display: grid;
-    justify-content: center;
-    justify-items: center;
-    background-color: var(--dark-grey);
-}
-
-.search h1 {
-    color: var(--white);
-    text-align: center;
-    font-size: 4rem;
-    max-width: 70%;
-    font-weight: 400;
-}
-
+/* personalização da barra de rolagem */
 ::-webkit-scrollbar {
-    width: 10px;
+    width: 12px; /* define a largura da barra de rolagem */
 }
 
+/* personalização da trilha da barra de rolagem */
 ::-webkit-scrollbar-track {
-    background: var(--default-grey);
+    background: var(--default-grey); /* define a cor da trilha da barra de rolagem */
 }
 
+/* personalização do polegar da barra de rolagem */
 ::-webkit-scrollbar-thumb {
-    background-color: var(--default-purple);
-    border-radius: 10px;
+    background-color: var(--default-purple); /* define a cor do polegar */
+    border-radius: 12px; /* declara que as bordas devem ser arredondadas */
 }
 
+/* definição do efeito hover ao passar o cursor no polegar da barra de rolagem */
 ::-webkit-scrollbar-thumb:hover {
-    background-color: var(--dark-purple);
+    background-color: var(--dark-purple); /* define a cor do polegar */
 }

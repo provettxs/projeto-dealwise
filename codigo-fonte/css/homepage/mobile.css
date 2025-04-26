@@ -1,0 +1,47 @@
+/* personalização do header */
+header {
+    margin: 1rem 1rem; /* define as larguras da margem */
+}
+
+/* personalização da logo contida no header */
+header .logo {
+    width: 5rem; /* define a largura da imagem */
+    height: auto; /* define a altura da imagem proporcionalmente */
+}
+
+/* personalização dos nav-links contidos no header */
+header .nav-link {
+    display: none; /* oculta os nav-links */
+}
+
+/* personalização do ícone do "menu hamburguer" lateral */
+header .fi {
+    font-size: 1.5rem; /* define o tamanho do ícone */
+}
+
+/* personalização do elemento main */
+main {
+    margin: 0 1rem; /* define a margem lateral */
+}
+
+/* personalização do texto contido na seção hero */
+main .hero .text {
+    color: var(--white); /* define a cor do texto */
+}
+
+/* personalização do título contido no texto da seção hero */
+main .hero .text h1 {
+    font-size: 2.5rem; /* define o tamanho do texto */
+    padding: 2rem 0 1rem 0; /* define o padding superior e inferior */
+}
+
+/* personalização do parágrafo contido no texto da seção hero */
+main .hero .text p {
+    font-size: 1.5rem; /* define o tamanho do texto */
+    padding-bottom: 1.5rem; /* define o padding inferior */
+}
+
+/* personalização da imagem contida na seção hero */
+main .hero .image {
+    display: none; /* oculta a imagem */
+}
