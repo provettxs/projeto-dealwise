@@ -19,8 +19,8 @@ header .fi {
     font-size: 1.5rem; /* define o tamanho do ícone */
 }
 
-/* personalização do elemento main */
-main {
+/* personalização da seção hero contida no elemento main */
+main .hero {
     margin: 0 3rem; /* define a margem lateral */
 }
 
@@ -45,4 +45,16 @@ main .hero .image {
 main .hero .image img {
     width: 35vw; /* define a largura da imagem */
     height: auto; /* define a altura da imagem proporcionalmente */
+}
+
+/* personalização da seção search contida no elemento main */
+main .search {
+    margin-top: 3rem; /* define a margin superior */
+    padding: 5rem 0; /* define o padding vertical */
+}
+
+/* personalização do título contido na seção search */
+main .search h1 {
+    font-size: 3rem; /* define o tamanho da fonte */
+    padding-bottom: 2.5rem; /* define o espaço abaixo do texto */
 }
