@@ -1,3 +1,9 @@
+/* personalização do sidebar-menu */
+#sidebar-menu {
+    width: 250px; /* determina a largura */
+    padding: 20px; /* define o padding interno */
+}
+
 /* personalização do header */
 header {
     margin: 1rem 2rem; /* define as larguras da margem */

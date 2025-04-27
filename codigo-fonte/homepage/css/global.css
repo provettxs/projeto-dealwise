@@ -83,13 +83,33 @@ header .nav-link:hover::before {
     width: 100%; /* define a largura final */
 }
 
-/* personalização do ícone do "menu hamburguer" lateral */
-header .fi {
-    color: var(--white); /* define a cor do ícone */
+/* personalização do sidebar-menu */
+#sidebar-menu {
+    position: fixed; /* fixa o elemento na tela */
+    z-index: 1; /* garante que o elemento sobreponha todos os outros */
+    top: 0; /* posiciona o elemento ao topo da página */
+    right: -500px; /* posiciona o elemento à direita fora da área visível */
+    height: 100%; /* determina a altura */
+    background-color: var(--default-grey); /* define a cor de fundo */
+    box-shadow: 0 0 5px var(--default-grey); /* adiciona uma sombra lateral suave */
+    color: var(--white); /* define a cor do texto */
+    display: flex; /* define o container como flexbox */
+    flex-direction: column; /* alinha os elementos em coluna */
+    transition: right 1s ease; /* define a transição */
 }
 
-/* personalização do ícone do "menu hambúrguer" */
-header .fi {
+/* personalização do sidebar-menu quando a classe "show" é atribuída */
+#sidebar-menu.show {
+    right: 0; /* move o menu para dentro da área visível */
+}
+
+/* personalização do botão contido no header */
+header button {
+    background: none; /* remove o fundo padrão */
+}
+
+/* personalização do ícone do botão "menu hamburguer" contido no header */
+header button .fi {
     color: var(--white); /* define a cor do ícone */
 }
 
@@ -148,7 +168,7 @@ main .search h1 {
 
 /* personalização da search-bar contida na seção search */
 main .search .search-bar {
-    padding: 1.2rem 8rem; /* define o padding interno: vertical e horizontal */
+    padding: 1.2rem 8rem; /* define o padding interno vertical e horizontal */
     border-radius: 200px; /* arredonda completamente as bordas */
     background-color: var(--white); /* define a cor de fundo como branca */
     font-size: 1rem; /* define o tamanho da fonte */

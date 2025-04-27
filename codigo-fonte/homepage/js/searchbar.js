@@ -1,9 +1,12 @@
+// variáveis importantes
 const searchBar = document.querySelector(".search-bar");
 const phrases = ["Notebook", "Tênis esportivo", "Smartphone", "Camisa do Corinthians"];
 
+// variáveis relacionadas aos indíces
 let currentPhrase = 0;
 let currentChar = 0;
 
+// função responsável por digitar no placeholder da searchbar
 function type() {
     if (currentChar <= phrases[currentPhrase].length) {
         searchBar.setAttribute("placeholder", phrases[currentPhrase].substring(0, currentChar));
@@ -14,6 +17,7 @@ function type() {
     }
 }
 
+// função responsável por apagar o conteúdo do placeholder da searchbar
 function erase() {
     if (currentChar >= 0) {
         searchBar.setAttribute("placeholder", phrases[currentPhrase].substring(0, currentChar));
