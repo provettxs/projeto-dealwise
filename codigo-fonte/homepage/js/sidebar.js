@@ -12,3 +12,10 @@ button.addEventListener("click", (event) => {
 sidebar.addEventListener("mouseleave", () => {
   sidebar.classList.remove("show");
 });
+
+// adiciona um evento de clique no documento para ocultar a sidebar ao clicar fora dela
+document.addEventListener("click", (event) => {
+  if (!sidebar.contains(event.target) && event.target !== button) {
+    sidebar.classList.remove("show");
+  }
+});
