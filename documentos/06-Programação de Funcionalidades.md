@@ -28,19 +28,48 @@ Implementação da aplicação descritas por meio dos requisitos codificados.
 
 [Adicione as orientações de acesso à funcionalidade]
 
+### Tela de Resultados de Buscas (RF-008, RF-011)
 
-#### Responsável
+Responsável: Enzo
+
+Nos resultados de buscas é possível exibir produtos organizados por categorias com informações básicas (imagem, nome, preço) e opção para adicionar ao carrinho.
+
+Exemplo da tela de Login:
+
+![ilustracao-resultado-de-buscas](https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/ilustracao-resultado-de-buscas.png)
+
+![ilustracao-resultado-de-buscas-1](https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/ilustracao-resultado-de-buscas-1.png)
+
+#### Requisito atendido
+RF-008: O website deverá organizar os produtos pré-selecionados em categorias.
+
+RF-011: O website deverá permitir que os seus usuários visualizem fotos dos produtos.
+
+#### Artefatos da funcionalidade
+
+- index.html
+- css/global.css
+- img/ (pasta com imagens dos produtos)
+
+#### Instruções de acesso
+
+1. Abra um navegador de internet e informe a seguinte URL:
+
+2. A página exibirá automaticamente três categorias de produtos: notebooks, mochilas e roupas.
+
+3. Cada produto possuí: imagem do produto, nome do produto, preço formatado, botão "adicionar ao carrinho".
+
+4. A página é totalmente responsiva e se adapta a diferentes tamanhos de tela.
 
 ### Tela de Login (RF-002)
 
 Responsável: Leandro
 
-O acesso a tela de login poderá ser feito através do botão "Já possui uma conta?". As estruturas de dados foram criadas apartir do HTML,CSS e JavaScript.
+O acesso a tela de login poderá ser feito através do botão "Já possui uma conta?". As estruturas de dados foram criadas a partir do HTML, CSS e JavaScript.
 
 Exemplo da tela de Login:
 
 ![Captura de tela 2025-04-22 221333](https://github.com/user-attachments/assets/47ecf69d-2a58-408a-ba6f-88d3c4372fd8)
-
 
 #### Requisito atendido
 RF-002: O site deverá permitir que seus usuários acessem contas previamente cadastradas.
@@ -54,8 +83,7 @@ RF-002: O site deverá permitir que seus usuários acessem contas previamente ca
 #### Instruções de acesso
 
 1. Abra um navegador de internet e informe a seguinte URL:
-2.  Ao clicar em "Já possui uma conta?" no canto esquerdo logo abaixo do botão "Reralizar Cadastro", levara até a página de login.
-
+2. Ao clicar em "Já possui uma conta?" no canto esquerdo logo abaixo do botão "Realizar Cadastro", levará até a página de login.
 
 > **Links Úteis**:
 > - [Trabalhando com HTML5 Local Storage e JSON](https://www.devmedia.com.br/trabalhando-com-html5-local-storage-e-json/29045)
