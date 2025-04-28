@@ -35,9 +35,86 @@
       background-color: #3a3a3a;
     }
 
-    .icon {
+    .conta {
+  width: 22px;
+  height: auto;
+  border-radius: 5px;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+  transform:(1,1);
+  margin-right: 10px;}
+
+
+   .carteira{
+    width: 22px;
+    height: auto;
+    border-radius: 5px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+    transform:(1,1);
+    margin-right: 10px;
+}
+.alerta { 
+  width: 22px;
+  height: auto;
+  border-radius: 5px;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+  transform:(1,1);
+  margin-right: 10px;}
+
+  .produtos{
+    width: 22px;
+    height: auto;
+    border-radius: 5px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+    transform:(1,1);
+    margin-right: 10px;}
+
+    .pedidos{
+      width: 22px;
+      height: auto;
+      border-radius: 5px;
+      box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+      transform:(1,1);
+      margin-right: 10px;}
+      
+      .logout{
+        width: 22px;
+        height: auto;
+        border-radius: 5px;
+        box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+        transform:(1,1);
+        margin-right: 10px;}
+  
+
+    .menu li img {
       margin-right: 10px;
     }
+
+    .menu li a {
+      text-decoration: none;
+      color: inherit;
+      display: block;
+      width: 100%;
+    }
+
+    .menu li a:hover {
+      color: #000000;
+    }
+
+    .menu li.active a {
+      color: #020101;
+    }
+
+    .menu li.logout {
+      background-color: #000000;
+    }
+
+    .menu li.logout:hover {
+      background-color: #030101;
+    }
+
+    .menu li.logout a {
+      color: #080505;
+}
 
     hr {
       border: none;
