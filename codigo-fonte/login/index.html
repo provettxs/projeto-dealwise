@@ -15,11 +15,11 @@
         <main class="container">
             <form onsubmit="return validarFormulario()">
                 <a class="facebook" href="https://www.facebook.com/v18.0/dialog/oauth?client_id=SEU_CLIENT_ID&redirect_uri=SEU_REDIRECT_URI&scope=email,public_profile">              
-                    <img class="facebook-1" src="./img/facebook-1.png">
+                    <img class="facebook-1" src="./img/facebook-1.png" alt="facebook">
                     <span class="continuar-com-facebook">Continuar com Facebook</span>
                 </a>
                 <a class="google" href="https://accounts.google.com/o/oauth2/auth?client_id=SEU_CLIENT_ID&redirect_uri=SEU_REDIRECT_URI&response_type=code&scope=email profile"> 
-                    <img class="google-1" src="./img/google-1.png">
+                    <img class="google-1" src="./img/google-1.png" alt="google">
                     <span class="continuar-com-google">Continuar com google</span>
                 </a>
                 <div class="email">  
@@ -42,27 +42,6 @@
                 </div>
             </form>
         </main>
-        
-        <script>
-        function validarFormulario() {
-            let email = document.getElementById("email").value;
-            let senha = document.getElementById("password").value;
-            let regexEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-        
-            if (!regexEmail.test(email)) {
-                alert("Por favor, insira um e-mail válido!");
-                return false;
-            }
-            
-            if (senha.length < 8) {
-                alert("A senha deve ter pelo menos 8 caracteres!");
-                return false;
-            }
-        
-            return true;
-        }
-        </script>
-
         <footer>
            <p>&copy; todos os direitos reservados.</p> 
         </footer>
