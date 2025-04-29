@@ -5,21 +5,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Deal Wise - Home</title>
-    <link rel="stylesheet" href="../css/global.css">
-    <link rel="stylesheet" media="(max-width: 600px)" href="../css/homepage/mobile.css">
-    <link rel="stylesheet" media="(min-width: 601px) and (max-width: 1024px)" href="../css/homepage/tablet.css">
-    <link rel="stylesheet" media="(min-width: 1025px)" href="../css/homepage/desktop.css">
+    <link rel="stylesheet" href="./css/global.css">
+    <link rel="stylesheet" media="(max-width: 600px)" href="./css/mobile.css">
+    <link rel="stylesheet" media="(min-width: 601px) and (max-width: 1024px)" href="./css/tablet.css">
+    <link rel="stylesheet" media="(min-width: 1025px)" href="./css/desktop.css">
     <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-solid-rounded/css/uicons-solid-rounded.css">
 </head>
 
 <body>
+
+    <div id="sidebar-menu">
+        <h1>Olá mundo</h1>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iste, minus.</p>
+    </div>
 
     <header>
         <a href="#"><img class="logo" src="../img/logo.png" alt="logo" draggable="false"></a>
         <a class="nav-link" href="#">Buscar</a>
         <a class="nav-link" href="#">Produtos</a>
         <a class="nav-link" href="#">Sobre</a>
-        <i class="fi fi-sr-menu-burger"></i>
+        <button id="menu-btn"><i class="fi fi-sr-menu-burger"></i></button>
     </header>
 
     <main>
@@ -33,10 +38,21 @@
                 <img src="../img/bags.png" alt="bags" draggable="false">
             </div>
         </section>
+
+        <section class="search">
+            <h1>Nos diga o que você procura</h1>
+            <form>
+                <i class="fi fi-sr-search"></i>
+                <input class="search-bar" type="text" placeholder="Camisa do vasco">
+            </form>
+        </section>
     </main>
 
     <footer>
 
     </footer>
+
+    <script src="./js/searchbar.js"></script>
+    <script src="./js/sidebar.js"></script>
 
 </body>

@@ -1,3 +1,9 @@
+/* personalização do sidebar-menu */
+#sidebar-menu {
+    width: 200px; /* determina a largura */
+    padding: 15px; /* define o padding interno */
+}
+
 /* personalização do header */
 header {
     margin: 1rem 1rem; /* define as larguras da margem */
@@ -19,8 +25,8 @@ header .fi {
     font-size: 1.5rem; /* define o tamanho do ícone */
 }
 
-/* personalização do elemento main */
-main {
+/* personalização da seção hero contida no elemento main */
+main .hero {
     margin: 0 1rem; /* define a margem lateral */
 }
 
@@ -44,4 +50,16 @@ main .hero .text p {
 /* personalização da imagem contida na seção hero */
 main .hero .image {
     display: none; /* oculta a imagem */
+}
+
+/* personalização da seção search contida no elemento main */
+main .search {
+    margin-top: 2rem; /* define a margin superior */
+    padding: 4rem 0; /* define o padding vertical */
+}
+
+/* personalização do título contido na seção search */
+main .search h1 {
+    font-size: 2.5rem; /* define o tamanho da fonte */
+    padding-bottom: 2rem; /* define o espaço abaixo do texto */
 }
