@@ -14,6 +14,7 @@
 }
 
 /* declaração da animação de entrada fadeIn */
+     
 @keyframes fadeIn {
     0% {
         opacity: 0; /* define a opacidade como 0, tornando o elemento invisível */
@@ -214,5 +215,67 @@ main .search .search-bar:hover, main .search .search-bar:focus {
 
 /* definição do efeito hover ao passar o cursor no polegar da barra de rolagem */
 ::-webkit-scrollbar-thumb:hover {
-    background-color: var(--dark-purple); /* define a cor do polegar */
+    background-color: var(--dark-purple);
+}
+
+/* ===== Sidebar Menu (personalizado) ===== */
+
+#sidebar-menu {
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    right: -500px;
+    height: 100%;
+    background-color: var(--default-grey);
+    box-shadow: 0 0 5px var(--default-grey);
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+    transition: right 1s ease;
+}
+
+#sidebar-menu.show {
+    right: 0;
+}
+
+#sidebar-menu .header {
+    padding: 10px;
+    background-color: #790073;
+    color: white;
+}
+
+#sidebar-menu .menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#sidebar-menu .menu li {
+    padding: 15px 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+#sidebar-menu .menu li:hover {
+    background-color: #3a3a3a;
+}
+
+#sidebar-menu .menu li img {
+    width: 22px;
+    height: auto;
+    border-radius: 5px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+    margin-right: 10px;
+}
+
+/* estilos adicionais */
+#sidebar-menu hr {
+    border: none;
+    border-top: 1px solid #555;
+    margin: 10px 0;
+}
+
+#sidebar-menu .logout {
+    color: #f05a5a;
 }
