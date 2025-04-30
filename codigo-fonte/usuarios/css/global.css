@@ -35,7 +35,7 @@
       background-color: #3a3a3a;
     }
 
-    .conta {
+    .tema {
   width: 22px;
   height: auto;
   border-radius: 5px;
@@ -44,7 +44,7 @@
   margin-right: 10px;}
 
 
-   .carteira{
+   .conta{
     width: 22px;
     height: auto;
     border-radius: 5px;
@@ -60,21 +60,7 @@
   transform:(1,1);
   margin-right: 10px;}
 
-  .produtos{
-    width: 22px;
-    height: auto;
-    border-radius: 5px;
-    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
-    transform:(1,1);
-    margin-right: 10px;}
 
-    .pedidos{
-      width: 22px;
-      height: auto;
-      border-radius: 5px;
-      box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
-      transform:(1,1);
-      margin-right: 10px;}
       
       .logout{
         width: 22px;
