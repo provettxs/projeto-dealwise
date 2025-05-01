@@ -41,9 +41,9 @@ Exemplo da tela de Login:
 ![ilustracao-resultado-de-buscas-1](https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/ilustracao-resultado-de-buscas-1.png)
 
 #### Requisito atendido
-RF-008: O website deverá organizar os produtos pré-selecionados em categorias.
+RF-009: O website deverá organizar os produtos pré-selecionados em categorias.
 
-RF-011: O website deverá permitir que os seus usuários visualizem fotos dos produtos.
+RF-012: O website deverá permitir que os seus usuários visualizem fotos dos produtos.
 
 #### Artefatos da funcionalidade
 
@@ -80,21 +80,34 @@ RF-002: O site deverá permitir que seus usuários acessem contas previamente ca
 - style-login.css
 - script-login.js
 
+#### Instruções de acesso
 
-#### Tela de Cadastro de Empresa
+1. Abra um navegador de internet e informe a seguinte URL:
+2. Ao clicar em "Já possui uma conta?" no canto esquerdo logo abaixo do botão "Realizar Cadastro", levará até a página de login.
+
+### Tela de Cadastro de Empresa
 
 responsável: Paulo Cezar
 
-O usuário poderá cadastrar sua empresa para que seus produtos sejam divulgados aos nossos clientes
+O usuário poderá cadastrar sua empresa para que seus produtos sejam divulgados aos nossos clientes.
 
 Exemplo da tela de cadastro de empresa:
 
 <img src= "img/image.png" width="400" height="400">
 
-#### Instruções de acesso
+#### Requisito atendido
+RF-07:O website deve disponibilizar o usuário cadastrar sua própria empresa para que seus produtos sejam divulgados.
 
-1. Abra um navegador de internet e informe a seguinte URL:
-2. Ao clicar em "Já possui uma conta?" no canto esquerdo logo abaixo do botão "Realizar Cadastro", levará até a página de login.
+#### Artefatos de funcionalidade
+- index.html
+- CSS:global.css/tablet.css/desktop.css
+
+#### Instruções de acesso
+1. Abra o navegador de internet e informe a seguinte URL:
+2. Clique no menu "hambúrguer".
+3. Clique em cadastrar empresa.
+4. Insira seu E-mail corporativo e sua senha.
+
 
 > **Links Úteis**:
 > - [Trabalhando com HTML5 Local Storage e JSON](https://www.devmedia.com.br/trabalhando-com-html5-local-storage-e-json/29045)

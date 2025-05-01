@@ -92,14 +92,15 @@ Requisitos do Projeto definem as necessidades e condições que um sistema deve 
 | RF-04 | O website deverá receber e processar as requisições dos usuários para buscar os melhores e mais bem avaliados anúncios em lojas online credibilizadas | Alta       |
 | RF-05 | O website deverá permitir com que os seus usuários apliquem filtros de busca                                                     | Alta       |
 | RF-06 | O website deverá permitir que os seus usuários visitem a página da loja anunciante para que possam prosseguir com a compra       | Alta       |
-| RF-07 | Ao ser aberto, o website deverá instantaneamente pesquisar por produtos a partir de "prompts" de texto pré-selecionados          | Média      |
-| RF-08 | O website deverá organizar os produtos pré-selecionados em categorias                                                            | Média      |
-| RF-09 | O website deverá exibir as categorias dos produtos pré-selecionados em seu conteúdo                                             | Média      |
-| RF-10 | O website deverá disponibilizar uma categoria exclusiva para os produtos da lista de interesse                                   | Média      |
-| RF-11 | O website deverá permitir que os seus usuários visualizem fotos dos produtos                                                     | Baixa      |
-| RF-12 | O website deverá permitir que os seus usuários visualizem uma pequena descrição de cada produto                                  | Baixa      |
-| RF-13 | O website deverá permitir aos usuários acessarem um descritivo dos termos de serviço e da política de privacidade               | Baixa      |
-| RF-14 | O website deverá permitir aos seus usuários visualizarem o perfil da loja anunciante no site “Reclame Aqui”               | Baixa      |
+| RF-07 | O website deve disponibilizar o usuário cadastrar sua própria empresa para que seus produtos sejam divulgados       | Alta       |          
+| RF-08 | Ao ser aberto, o website deverá instantaneamente pesquisar por produtos a partir de "prompts" de texto pré-selecionados          | Média      |
+| RF-09 | O website deverá organizar os produtos pré-selecionados em categorias                                                            | Média      |
+| RF-10 | O website deverá exibir as categorias dos produtos pré-selecionados em seu conteúdo                                             | Média      |
+| RF-11 | O website deverá disponibilizar uma categoria exclusiva para os produtos da lista de interesse                                   | Média      |
+| RF-12 | O website deverá permitir que os seus usuários visualizem fotos dos produtos                                                     | Baixa      |
+| RF-13 | O website deverá permitir que os seus usuários visualizem uma pequena descrição de cada produto                                  | Baixa      |
+| RF-14 | O website deverá permitir aos usuários acessarem um descritivo dos termos de serviço e da política de privacidade               | Baixa      |
+| RF-15 | O website deverá permitir aos seus usuários visualizarem o perfil da loja anunciante no site “Reclame Aqui”               | Baixa      |
 
 
 ### Requisitos não Funcionais
