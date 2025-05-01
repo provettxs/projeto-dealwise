@@ -89,7 +89,7 @@ O usuário poderá cadastrar sua empresa para que seus produtos sejam divulgados
 
 Exemplo da tela de cadastro de empresa:
 
-<img src= "img/image.png" width="300" height="300">
+<img src= "img/image.png" width="400" height="400">
 
 #### Instruções de acesso
 
