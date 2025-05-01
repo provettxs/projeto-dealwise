@@ -80,6 +80,17 @@ RF-002: O site deverá permitir que seus usuários acessem contas previamente ca
 - style-login.css
 - script-login.js
 
+
+#### Tela de Cadastro de Empresa
+
+responsável: Paulo Cezar
+
+O usuário poderá cadastrar sua empresa para que seus produtos sejam divulgados aos nossos clientes
+
+Exemplo da tela de cadastro de empresa:
+
+<img src= "../img/image.png">
+
 #### Instruções de acesso
 
 1. Abra um navegador de internet e informe a seguinte URL:
@@ -90,4 +101,5 @@ RF-002: O site deverá permitir que seus usuários acessem contas previamente ca
 > - [JSON Tutorial](https://www.w3resource.com/JSON)
 > - [JSON - Introduction (W3Schools)](https://www.w3schools.com/js/js_json_intro.asp)
 > - [JSON Tutorial (TutorialsPoint)](https://www.tutorialspoint.com/json/index.htm)
+
 
