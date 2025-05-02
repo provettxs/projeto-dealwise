@@ -8,7 +8,7 @@ As páginas terão como elementos padrões o menu de navegação, o header e o f
 - Font-family: Outfit, Outfit-regular, Sans-serif, Segoe UI, Tahoma, Geneva e Verdana.
 - Font-size: 18px e 20px.
 
-O código utilizado para a construção dos elementos citados, incluindo a responsividade, pode ser consultado <a href= [aqui](https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/tree/main/codigo-fonte)>. As imagens e ícones utilizados no projeto estão disponíveis <a href=[aqui](https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/tree/main/codigo-fonte/img)>.
+O código utilizado para a construção dos elementos citados, incluindo a responsividade, pode ser consultado <a href= [aqui](https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/tree/main/codigo-fonte)> . As imagens e ícones utilizados no projeto estão disponíveis <a href=[aqui](https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/tree/main/codigo-fonte/img)> .
 
 ## Tela inicial
 
