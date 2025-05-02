@@ -24,7 +24,7 @@
             <button><i class="fi fi-sr-star"></i>Favoritos</button>
             <button><i class="fi fi-sr-comment-alt"></i>Suporte</button>
             <hr>
-            <a href="../empresas/index.html"><i class="fi fi-sr-building"></i>Cadastrar empresa</a>
+            <a href="#"><i class="fi fi-sr-building"></i>Cadastrar empresa</a>
             <hr>
             <button><i class="fi fi-sr-sign-in-alt"></i>Entrar</button>
         </div>
@@ -33,7 +33,7 @@
             <button onclick="location.reload();"><img class="logo" src="./img/standard_logo.png" alt="logo" draggable="false"></button>
             <button class="scroll-btn" onclick="scrollToElement('.search')">Buscar</button>
             <button class="scroll-btn">Produtos</button>
-            <button class="scroll-btn">Sobre</button>
+            <button class="scroll-btn" onclick="scrollToElement('.about')">Sobre</button>
             <button id="menu-btn"><i class="fi fi-sr-menu-burger"></i></button>
         </header>
 
@@ -59,9 +59,23 @@
         </main>
 
         <footer>
-            <hr>
-            <p>Encontre produtos de acordo com os seus interesses pelos melhores preços.</p>
-            <hr>
+            <div class="about">
+                <h2>Sobre</h2>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. A, expedita quis rem eum magni aliquam esse exercitationem non officia nesciunt.</p>
+            </div>
+            <div class="support">
+                <h2>Suporte</h2>
+                <a href="#">Como funciona</a>
+                <a href="#">Perguntas frequentes</a>
+                <a href="#">Central de ajuda</a>
+            </div>
+            <div class="institutional">
+                <h2>Institucional</h2>
+                <a href="#">Termos de uso</a>
+                <a href="#">Política de privacidade</a>
+                <a href="#">Programa de recompensa</a>
+                <a href="#">Trabalhe conosco</a>
+            </div>
         </footer>
 
         <div class="cursor"></div>

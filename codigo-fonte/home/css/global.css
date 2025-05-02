@@ -265,20 +265,39 @@ main .search .search-bar:hover, main .search .search-bar:focus {
 }
 
 footer {
-    justify-items: center;
-    padding: 5rem 0; /* define o padding vertical */
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    padding: 3rem 0; /* define o padding vertical */
     background-color: var(--black); /* define a cor de fundo */
 }
 
-/* personalização das linhas horizontais contida no rodapé */
-hr {
-    border-top: 1.5px solid var(--white); /* define a cor do elemento */
-    width: 97.5%; /* determina a largura */
-    margin: 1rem 0; /* define a margem vertical */
+footer .about {
+    max-width: 50vw;
 }
 
-footer p {
+footer .support {
+    max-width: 25vw;
+}
+
+footer .institutional {
+    max-width: 25vw;
+}
+
+footer div h2 {
     color: var(--white); /* define a cor do texto */
+    margin-bottom: 1rem;
+}
+
+footer div p {
+    color: var(--white);
+}
+
+footer div a {
+    display: block;
+    margin: 0.5rem 0;
+    color: var(--white);
+    text-decoration: none;
 }
 
 /* personalização da barra de rolagem */
