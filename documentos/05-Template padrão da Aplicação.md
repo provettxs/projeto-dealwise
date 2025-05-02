@@ -12,3 +12,14 @@ O código utilizado para a construção dos elementos citados, incluindo a respo
 
 ## Tela inicial
 
+## Tela de resultados da busca
+
+## Tela cadastro de empresa
+
+## Tela de login do usuário
+
+## Tela de cadastro do usuário
+
+___________________________________________________________________________________________________________________________________
+
+Para a criação do logotipo do site foi utilizada a cor roxa, pois essa cor remete a nobreza e sabedoria aspectos que nossa aplicação deseja passar para o usuário. A utilização de uma fonte moderna é para demonstrar toda a inovação e sofisticação que a aplicação busca trazer constatemente. 
