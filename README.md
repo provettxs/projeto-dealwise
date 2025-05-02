@@ -30,12 +30,12 @@ O objetivo do nosso projeto é criar uma aplicação web que garanta compras onl
 
 # Hospedagem
 
-* Insira o endereço eletrônico público de acesso ao conteúdo publicado. 
+* <a href="https://icei-puc-minas-pmv-ads.github.io/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/codigo-fonte/home/index.html">Visualizar site no navegador</a>
 
 # Código-Fonte
 
-* <a href="codigo-fonte/README.md">Código Fonte</a>
+* <a href="codigo-fonte/README.md">Código fonte</a>
 
 # Apresentação
 
-* <a href="apresentacao/README.md">Apresentação do Projeto</a>
+* <a href="apresentacao/README.md">Apresentação do projeto</a>
