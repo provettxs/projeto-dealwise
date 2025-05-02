@@ -10,15 +10,11 @@ As páginas terão como elementos padrões o menu de navegação, o header e o f
 
 O código utilizado para a construção dos elementos citados, incluindo a responsividade, pode ser consultado <a href= [aqui](https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/tree/main/codigo-fonte)> . As imagens e ícones utilizados no projeto estão disponíveis <a href=[aqui](https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/tree/main/codigo-fonte/img)> .
 
-## Tela inicial
+## Menu de navegação
 
-## Tela de resultados da busca
+## Header
 
-## Tela cadastro de empresa
-
-## Tela de login do usuário
-
-## Tela de cadastro do usuário
+## Footer
 
 ___________________________________________________________________________________________________________________________________
 
