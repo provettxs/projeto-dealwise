@@ -12,7 +12,7 @@ themeButton.addEventListener("click", () => {
 
         currentTheme = "light";
         themeButton.innerHTML = "<i class='fi fi-sr-moon'></i>Tema escuro";
-        logo.src = "../img/black_logo.png";
+        logo.src = "./img/black_logo.png";
 
         document.documentElement.style.setProperty("--dark-grey", "#f0f0f0");
         document.documentElement.style.setProperty("--default-grey", "#e0e0e0");
@@ -27,7 +27,7 @@ themeButton.addEventListener("click", () => {
 
         currentTheme = "dark";
         themeButton.innerHTML = "<i class='fi fi-sr-sun'></i>Tema claro";
-        logo.src = "../img/standard_logo.png";
+        logo.src = "./img/standard_logo.png";
 
         document.documentElement.style.setProperty("--dark-grey", "#1A1A1B");
         document.documentElement.style.setProperty("--default-grey", "#1E1E1E");
