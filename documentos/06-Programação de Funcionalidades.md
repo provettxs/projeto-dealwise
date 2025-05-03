@@ -85,6 +85,33 @@ RF-002: O site deverá permitir que seus usuários acessem contas previamente ca
 1. Abra um navegador de internet e informe a seguinte URL:
 2. Ao clicar em "Já possui uma conta?" no canto esquerdo logo abaixo do botão "Realizar Cadastro", levará até a página de login.
 
+
+### Tela de Cadastro do Usuário
+
+Responsável: Tayna Santos
+
+O usuário poderá se cadastrar para conseguir utilizar a aplicação com login e senha, dessa forma acessar funcionalidades como "Sua Carteira", "Alerta de Preços", "Produtos Salvos". As estruturas de dados foram criadas a partir do HTML, CSS e JavaScript.
+
+Exemplo da tela de cadastro do usuário:
+<figure> 
+<img src= https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/Tela%20de%20Cadastro%20do%20Usu%C3%A1rio.png width="400" height="400">
+ <figcaption>Figura 3 - Tela de Cadastro do Usuário</figcaption>
+</figure> 
+
+#### Requisito atendido
+RF-01:O website deverá permitir que os seus usuários realizem o cadastro de suas contas.
+
+#### Artefatos de funcionalidade
+- index.html
+- style.css
+- script.js
+
+#### Instruções de acesso
+1. Abra o navegador de internet e informe a seguinte URL:
+2. Clique no menu "hambúrguer".
+3. Clique em cadastrar-se.
+4. Insira seu nome, email, senha e confirme a senha.
+
 ### Tela de Cadastro de Empresa
 
 responsável: Paulo Cezar
@@ -107,6 +134,8 @@ RF-07:O website deve disponibilizar o usuário cadastrar sua própria empresa pa
 2. Clique no menu "hambúrguer".
 3. Clique em cadastrar empresa.
 4. Insira seu E-mail corporativo e sua senha.
+
+
 
 
 > **Links Úteis**:
