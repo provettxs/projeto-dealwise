@@ -11,12 +11,25 @@ As páginas terão como elementos padrões o menu de navegação, o header e o f
 O código utilizado para a construção dos elementos citados, incluindo a responsividade, pode ser consultado [aqui]. As imagens e ícones utilizados no projeto estão disponíveis [aqui].
 
 ## Menu de navegação
+Exibe informações para navegação no site. Nesta parte está presente a logo, os botões "Buscar", "Produtos","Sobre" e o menu sanduíche. Bem como um texto explicando a funcionalidade básica do site.
 <figure> 
- <img src=C:\Users\marin\Deal Wise\pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise\documentos\img\Menu de navegação.png> alt=Menu de navegação
+ <img src=C:\Users\marin\Deal Wise\pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise\documentos\img\Menu de navegação.png> 
+ <figcaption>Figura 1 - Menu de Navegação</figcaption>
+</figure> 
   
 ## Header
+Exibe a barra de pesquisa, local no qual o usuário informará qual item busca comprar.
+<figure> 
+ <img src=C:\Users\marin\Deal Wise\pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise\documentos\img\Header.png> 
+ <figcaption>Figura 2 - Header</figcaption>
+</figure> 
 
 ## Footer
+Exibe informações sobre o site, informações para suporte do usuário e políticas institucionais.
+<figure> 
+ <img src=C:\Users\marin\Deal Wise\pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise\documentos\img\footer.png> 
+ <figcaption>Figura 3 - Footer</figcaption>
+</figure> 
 
 ___________________________________________________________________________________________________________________________________
 
