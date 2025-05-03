@@ -13,21 +13,21 @@ O código utilizado para a construção dos elementos citados, incluindo a respo
 ## Menu de navegação
 Exibe informações para navegação no site. Nesta parte está presente a logo, os botões "Buscar", "Produtos","Sobre" e o menu sanduíche. Bem como um texto explicando a funcionalidade básica do site.
 <figure> 
- <img src=C:\Users\marin\Deal Wise\pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise\documentos\img\Menu de navegação.png> 
+ <img src=https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/Menu%20de%20navega%C3%A7%C3%A3o.png> 
  <figcaption>Figura 1 - Menu de Navegação</figcaption>
 </figure> 
   
 ## Header
 Exibe a barra de pesquisa, local no qual o usuário informará qual item busca comprar.
 <figure> 
- <img src=C:\Users\marin\Deal Wise\pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise\documentos\img\Header.png> 
+ <img src=https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/Header.png> 
  <figcaption>Figura 2 - Header</figcaption>
 </figure> 
 
 ## Footer
 Exibe informações sobre o site, informações para suporte do usuário e políticas institucionais.
 <figure> 
- <img src=C:\Users\marin\Deal Wise\pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise\documentos\img\footer.png> 
+ <img src=https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/footer.png> 
  <figcaption>Figura 3 - Footer</figcaption>
 </figure> 
 
