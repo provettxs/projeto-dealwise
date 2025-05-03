@@ -8,7 +8,7 @@ As páginas terão como elementos padrões o menu de navegação, o header e o f
 - Font-family: Outfit, Outfit-regular, Sans-serif, Segoe UI, Tahoma, Geneva e Verdana.
 - Font-size: 18px e 20px.
 
-O código utilizado para a construção dos elementos citados, incluindo a responsividade, pode ser consultado [aqui]. As imagens e ícones utilizados no projeto estão disponíveis [aqui].
+O código utilizado para a construção dos elementos citados, incluindo a responsividade, pode ser consultado [aqui](https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/tree/main/codigo-fonte). As imagens e ícones utilizados no projeto estão disponíveis [aqui](https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/tree/main/codigo-fonte/home/img).
 
 ## Menu de navegação
 Exibe informações para navegação no site. Nesta parte está presente a logo, os botões "Buscar", "Produtos","Sobre" e o menu sanduíche. Bem como um texto explicando a funcionalidade básica do site.
@@ -33,4 +33,8 @@ Exibe informações sobre o site, informações para suporte do usuário e polí
 
 ___________________________________________________________________________________________________________________________________
 
-Para a criação do logotipo do site foi utilizada a cor roxa, pois essa cor remete a nobreza e sabedoria aspectos que nossa aplicação deseja passar para o usuário. A utilização de uma fonte moderna é para demonstrar toda a inovação e sofisticação que a aplicação busca trazer constatemente. 
+Para a criação do logotipo do site foi utilizada a cor roxa, pois de acordo com Ramos, J.P. (2014) esta cor remete a luxuosidade, autenticidade, verdade e qualidade aspectos que nossa aplicação deseja assegurar para o usuário. A utilização de uma fonte moderna é para demonstrar a inovação e sofisticação característicos do site. 
+<figure> 
+ <img src=https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/black_logo.png> 
+ <figcaption>Figura 4 - Logo da aplicação web Deal Wise</figcaption>
+</figure> 
