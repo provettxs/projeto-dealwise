@@ -275,17 +275,20 @@ footer {
 
 /* personalização dos headers contidos nas divs do footer */
 footer div h2 {
+    font-size: 1.5rem; /* define o tamanho do texto */
     color: var(--white); /* define a cor do texto */
     margin-bottom: 0.5rem; /* define a margem inferior */
 }
 
 /* personalização dos parágrafos contidos nas divs do footer */
 footer div p {
+    font-size: 1rem; /* define o tamanho do texto */
     color: var(--white); /* define a cor do texto */
 }
 
 /* personalização dos links contidos nas divs do footer */
 footer div a {
+    font-size: 1rem; /* define o tamanho do texto */
     color: var(--white); /* define a cor do texto */
     text-decoration: none; /* remove o sublinhado padrão do texto */
     cursor: none; /* mantém o cursor oculto */
