@@ -6,9 +6,9 @@ Nos resultados de buscas é possível exibir produtos organizados por categorias
 
 Exemplo da tela de Resultados de Buscas:
 
-<img src=https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/ilustracao-resultado-de-buscas.png width="400" height="400" >
+<img src=https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/ilustracao-resultado-de-buscas.png>
 
-<img src=https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/ilustracao-resultado-de-buscas-1.png width="400" height="400" >
+<img src=https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/ilustracao-resultado-de-buscas-1.png>
 
 #### Requisito atendido
 RF-009: O website deverá organizar os produtos pré-selecionados em categorias.
@@ -40,7 +40,7 @@ O acesso a tela de login poderá ser feito através do botão "Entrar" que fica 
 
 Exemplo da tela de Login:
 
-<img src=https://github.com/user-attachments/assets/ee97815f-24a1-4e3c-8287-e5412e07c5ee  width="400" height="400" >
+<img src=https://github.com/user-attachments/assets/ee97815f-24a1-4e3c-8287-e5412e07c5ee>
 
 #### Requisito atendido
 RF-002: O site deverá permitir que seus usuários acessem contas previamente cadastradas.
@@ -68,7 +68,7 @@ O usuário poderá se cadastrar para conseguir utilizar a aplicação com login 
 
 Exemplo da tela de cadastro do usuário:
 
-<img src= https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/Tela%20de%20Cadastro%20do%20Usu%C3%A1rio.png width="400" height="400">
+<img src= https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/Tela%20de%20Cadastro%20do%20Usu%C3%A1rio.png>
 
 #### Requisito atendido
 RF-01: O website deverá permitir que os seus usuários realizem o cadastro de suas contas.
@@ -93,7 +93,7 @@ O usuário poderá fazer o login da sua empresa após o cadastro para anunciar s
 
 Exemplo da tela de login de Anunciantes:
 
-<img src= "img/image.png" width="400" height="400">
+<img src= "img/image.png">
 
 #### Requisito atendido
 RF-16: O website deverá permitir que os anunciantes faça login para divulgar seus produtos.
@@ -121,7 +121,7 @@ O usuário poderá cadastrar sua empresa para que seus produtos sejam divulgados
 
 Exemplo da tela de cadastro de empresa:
 
-<img src=https://github.com/user-attachments/assets/ff667c0e-7697-4b11-a936-1d0cb8261ae9 width="400" height="400" >
+<img src=https://github.com/user-attachments/assets/ff667c0e-7697-4b11-a936-1d0cb8261ae9>
 
 #### Requisito atendido
 RF-07: O website deve disponibilizar o usuário cadastrar sua própria empresa para que seus produtos sejam divulgados.
@@ -145,7 +145,7 @@ O usuário poderá alterá o tema da página (claro ou escuro), acesso a confugu
 
 Exemplo da tela de cadastro de empresa:
 
-<img src=https://github.com/user-attachments/assets/cf25b9c3-1738-4a4e-993d-be0371e85822 width="400" height="400" >
+<img src=https://github.com/user-attachments/assets/cf25b9c3-1738-4a4e-993d-be0371e85822>
 
 #### Requisito atendido
 RF-02: Permitir que o usuário acesse a interface de autenticação (login)
