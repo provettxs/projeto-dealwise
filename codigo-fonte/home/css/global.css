@@ -264,40 +264,73 @@ main .search .search-bar:hover, main .search .search-bar:focus {
     box-shadow: 0 0 3px var(--white); /* adiciona um brilho suave */
 }
 
+/* personalização do footer da página */
 footer {
-    display: flex;
-    justify-content: center;
-    gap: 1rem;
-    padding: 3rem 0; /* define o padding vertical */
+    display: grid; /* define o container como grid */
+    grid-template-columns: 2fr 1fr 1fr; /* divide o conteúdo em 3 colunhas */
+    gap: 2rem; /* define o espaçamento entre o conteúdo */
+    padding: 2rem 1rem 1.25rem 1rem; /* define o padding */
     background-color: var(--black); /* define a cor de fundo */
 }
 
-footer .about {
-    max-width: 50vw;
-}
-
-footer .support {
-    max-width: 25vw;
-}
-
-footer .institutional {
-    max-width: 25vw;
-}
-
+/* personalização dos headers contidos nas divs do footer */
 footer div h2 {
     color: var(--white); /* define a cor do texto */
-    margin-bottom: 1rem;
+    margin-bottom: 0.5rem; /* define a margem inferior */
 }
 
+/* personalização dos parágrafos contidos nas divs do footer */
 footer div p {
-    color: var(--white);
+    color: var(--white); /* define a cor do texto */
 }
 
+/* personalização dos links contidos nas divs do footer */
 footer div a {
-    display: block;
-    margin: 0.5rem 0;
-    color: var(--white);
-    text-decoration: none;
+    color: var(--white); /* define a cor do texto */
+    text-decoration: none; /* remove o sublinhado padrão do texto */
+    cursor: none; /* mantém o cursor oculto */
+    transition: all 0.5s ease; /* define a transição */
+}
+
+/* definição do efeito hover ao passar o cursor nos links contidos nas divs do footer */
+footer div a:hover {
+    color: var(--default-purple); /* define a cor do texto */
+}
+
+/* personalização das seções "about", "support" e "institutional" contidas no footer */
+footer .about, footer .support, footer .institutional {
+    display: flex; /* define os containers como flexbox */
+    flex-direction: column; /* faz com que os conteúdos sejam exibidos em coluna */
+    gap: 0.5rem; /* define o espaçamento entre os conteúdos */
+}
+
+/* personalização da seção "socials" contida em "about" */
+footer .about .socials {
+    display: flex; /* define o container como flexbox */
+    flex-direction: row; /* faz com que o conteúdo seja exibido em linha */
+    margin-top: 0.5rem; /* adicione margem ao topo */
+    gap: 0.75rem; /* define o espaçamento entre os conteúdos */
+}
+
+/* personalização dos ícones da seção "socials" contida em "about */
+footer .about .socials a .fi {
+    font-size: 1.2rem; /* define o tamanho dos ícones */
+}
+
+/* personalização da seção "label" contida no footer */
+footer .label {
+    grid-column: 1 / -1; /* ocupa todas as colunas do grid */
+    width: 100%; /* define a largura */
+    justify-items: center; /* (sem efeito em elementos não-grid, pode ser removido) */
+    text-align: center; /* centraliza o texto horizontalmente */
+    color: var(--white); /* define a cor do texto */
+}
+
+/* personalização das linhas horizontais contida no sidebar-menu */
+footer .label hr {
+    border-top: 2px solid var(--white); /* define a cor do elemento */
+    margin: 10px 0 20px 0; /* define as margens superiores e inferiores */
+    width: 100%; /* define a largura */
 }
 
 /* personalização da barra de rolagem */
