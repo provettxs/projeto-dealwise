@@ -246,6 +246,83 @@ main .search .search-bar:hover, main .search .search-bar:focus {
     box-shadow: 0 0 3px var(--white); /* adiciona um brilho suave */
 }
 
+main .products {
+    padding-top: 3rem;
+}
+
+/* Container principal de cada seção (por tag) */
+main .products .section {
+    margin-bottom: 40px;
+}
+
+/* Título da seção (tag) */
+main .products .section h2 {
+    color: var(--white);
+    font-size: 1.5rem;
+    padding-left: 10px;
+}
+
+/* Container horizontal para as boxes */
+main .products .section .box-container {
+    padding: 10px 0 20px 0;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    overflow-x: auto;
+}
+
+/* Cada caixa de produto */
+main .products .section .product-box {
+    min-width: 250px;
+    max-width: 250px;
+    width: 250px;  /* Largura fixa de 250px */
+    height: 250px; /* Altura fixa de 250px */
+    background-color: var(--white);
+    border-radius: 15px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.5s ease;
+    flex-shrink: 0;
+}
+
+main .products .section .product-box:hover {
+    transform: scale(1.05);
+}
+
+/* Imagem do produto */
+main .products .section .product-box img {
+    width: 100%;
+    height: 175px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* personalização do rótulo do produto contido na product-box */
+main .products .section .product-box h3 {
+    color: var(--black);
+    margin: 12px 0 8px 0;
+    font-size: 18px;
+    text-align: center;
+}
+
+/* personalização do link contido na product-box */
+main .products .section .product-box a {
+    padding: 10px 25px; /* define o padding */
+    background-color: var(--light-purple); /* define a cor de fundo */
+    font-weight: 600; /* define o peso da fonte */
+    color: #FFFFFF; /* define a cor da fonte */
+    text-decoration: none; /* remove a decoração padrão do texto */
+    border-radius: 30px; /* arredonda as bordas */
+    transition: background-color 0.5s ease; /* define a transição */
+}
+
+/* definição do efeito hover ao passar o cursor no link contido na product-box */
+main .products .section .product-box a:hover {
+    background-color: var(--default-purple); /* define a cor de fundo */
+}
+
 /* personalização do footer da página */
 footer {
     display: grid; /* define o container como grid */
