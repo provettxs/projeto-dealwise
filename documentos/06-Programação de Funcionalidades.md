@@ -4,7 +4,7 @@ Responsável: Enzo
 
 Nos resultados de buscas é possível exibir produtos organizados por categorias com informações básicas (imagem, nome, preço) e opção para adicionar ao carrinho.
 
-Exemplo da tela de Login:
+Exemplo da tela de Resultados de Buscas:
 
 ![ilustracao-resultado-de-buscas](https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/ilustracao-resultado-de-buscas.png)
 
@@ -35,11 +35,11 @@ RF-012: O website deverá permitir que os seus usuários visualizem fotos dos pr
 
 Responsável: Leandro
 
-O acesso a tela de login poderá ser feito através do botão "Já possui uma conta?". As estruturas de dados foram criadas a partir do HTML, CSS e JavaScript.
+O acesso a tela de login poderá ser feito através do botão "Entrar" que fica localizado no menu hambúrguer. As estruturas de dados foram criadas a partir do HTML, CSS e JavaScript.
 
 Exemplo da tela de Login:
 
-![Captura de tela 2025-04-22 221333](https://github.com/user-attachments/assets/47ecf69d-2a58-408a-ba6f-88d3c4372fd8)
+![Captura de tela 2025-05-03 234204](https://github.com/user-attachments/assets/ee97815f-24a1-4e3c-8287-e5412e07c5ee)
 
 #### Requisito atendido
 RF-002: O site deverá permitir que seus usuários acessem contas previamente cadastradas.
@@ -53,7 +53,10 @@ RF-002: O site deverá permitir que seus usuários acessem contas previamente ca
 #### Instruções de acesso
 
 1. Abra um navegador de internet e informe a seguinte URL:
-2. Ao clicar em "Já possui uma conta?" no canto esquerdo logo abaixo do botão "Realizar Cadastro", levará até a página de login.
+2. Ao clicar em "Entrar" no canto direito superior da tela no menu hambúrguer, levará até a página de login.
+3. Você terá trés opções pra fazer o login, Google, Facebook e com e-mail cadastrado.
+4. Após o login você será redirecionado para a tela principal.
+5. A página é totalmente responsiva e se adapta a diferentes tamanhos de tela.
 
 
 ### Tela de Cadastro do Usuário
@@ -82,15 +85,29 @@ RF-01: O website deverá permitir que os seus usuários realizem o cadastro de s
 3. Clique em cadastrar-se.
 4. Insira seu nome, email, senha e confirme a senha.
 
+### Tela de Login de Anunciantes 
+
+Responsável: Paulo Cesar
+
+O usuário poderá fazer o login da sua empresa após o cadastro para anunciar seus produtos para nossos clientes.
+
+Exemplo da tela de login de Anunciantes:
+
+<img src= "img/image.png" width="400" height="400">
+
+#### Requisito atendido
+RF-16: O website deverá permitir que os anunciantes faça login para divulgar seus produtos
+
 ### Tela de Cadastro de Empresa
 
-Responsável: Paulo Cezar
+Responsável: Leandro
 
 O usuário poderá cadastrar sua empresa para que seus produtos sejam divulgados aos nossos clientes.
 
 Exemplo da tela de cadastro de empresa:
 
-<img src= "img/image.png" width="400" height="400">
+![Captura de tela 2025-05-04 194141](https://github.com/user-attachments/assets/ff667c0e-7697-4b11-a936-1d0cb8261ae9)
+
 
 #### Requisito atendido
 RF-07: O website deve disponibilizar o usuário cadastrar sua própria empresa para que seus produtos sejam divulgados.
