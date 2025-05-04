@@ -110,7 +110,7 @@ RF-07: O website deve disponibilizar o usuário cadastrar sua própria empresa p
 
 Responsável: Diogo Henrique 
 
-O usuário poderá alterá o tema da página (claro ou escuro), acesso a confuguração do perfil (minha conta), lista de itens salvos pelo usúario(favorito) , opção de login para usuário ainda não aitenticado.
+O usuário poderá alterá o tema da página (claro ou escuro), acesso a confuguração do perfil (minha conta), lista de itens salvos pelo usúario(favorito) , opção de login para usuário ainda não autenticado.
 
 Exemplo da tela de cadastro de empresa:
 
