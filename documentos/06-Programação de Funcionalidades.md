@@ -104,3 +104,27 @@ RF-07: O website deve disponibilizar o usuário cadastrar sua própria empresa p
 2. Clique no menu "hambúrguer".
 3. Clique em cadastrar empresa.
 4. Insira seu E-mail corporativo e sua senha.
+
+
+### Tela pós login
+
+Responsável: Diogo Henrique 
+
+O usuário poderá alterá o tema da página (claro ou escuro), acesso a confuguração do perfil (minha conta), lista de itens salvos pelo usúario(favorito) , opção de login para usuário ainda não aitenticado.
+
+Exemplo da tela de cadastro de empresa:
+
+![Captura de tela 2025-05-04 180447](https://github.com/user-attachments/assets/cf25b9c3-1738-4a4e-993d-be0371e85822)
+
+#### Requisito atendido
+RF-02: Permitir que o usuário acesse a interface de autenticação (login)
+
+#### Artefatos de funcionalidade
+- index.html
+- CSS:global.css/tablet.css/desktop.css
+
+#### Instruções de acesso
+1. Abra o navegador de internet e informe a seguinte URL:
+2. Clique no menu "hambúrguer".
+3. Clique em entrar.
+4. Você será direcionado para tela de login.
