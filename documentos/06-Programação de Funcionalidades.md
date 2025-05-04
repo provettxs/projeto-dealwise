@@ -6,9 +6,9 @@ Nos resultados de buscas é possível exibir produtos organizados por categorias
 
 Exemplo da tela de Resultados de Buscas:
 
-![ilustracao-resultado-de-buscas](https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/ilustracao-resultado-de-buscas.png)
+![ilustracao-resultado-de-buscas](https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/ilustracao-resultado-de-buscas.png) width="400" height="400"
 
-![ilustracao-resultado-de-buscas-1](https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/ilustracao-resultado-de-buscas-1.png)
+![ilustracao-resultado-de-buscas-1](https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/ilustracao-resultado-de-buscas-1.png) width="400" height="400"
 
 #### Requisito atendido
 RF-009: O website deverá organizar os produtos pré-selecionados em categorias.
@@ -106,7 +106,7 @@ O usuário poderá cadastrar sua empresa para que seus produtos sejam divulgados
 
 Exemplo da tela de cadastro de empresa:
 
-![Captura de tela 2025-05-04 194141](https://github.com/user-attachments/assets/ff667c0e-7697-4b11-a936-1d0cb8261ae9)
+![Captura de tela 2025-05-04 194141](https://github.com/user-attachments/assets/ff667c0e-7697-4b11-a936-1d0cb8261ae9) width="400" height="400"
 
 
 #### Requisito atendido
