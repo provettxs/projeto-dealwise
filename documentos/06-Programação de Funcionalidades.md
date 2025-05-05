@@ -60,7 +60,7 @@ RF-002: O site deverá permitir que seus usuários acessem contas previamente ca
 5. A página é totalmente responsiva e se adapta a diferentes tamanhos de tela.
 __________________________________________________________________________________________________________________________________________
 
-### Tela de Cadastro do Usuário
+### Tela de Cadastro do Usuário (RF-001)
 
 Responsável: Tayna Santos
 
@@ -85,7 +85,7 @@ RF-01: O website deverá permitir que os seus usuários realizem o cadastro de s
 4. Insira seu nome, email, senha e confirme a senha.
 _________________________________________________________________________________________________________________________________________________
 
-### Tela de Login de Anunciantes 
+### Tela de Login de Anunciantes (RF-016)
 
 Responsável: Paulo Cesar
 
@@ -113,7 +113,7 @@ RF-16: O website deverá permitir que os anunciantes faça login para divulgar s
 5. A página é totalmente responsiva e se adapta a diferentes tamanhos de tela.
 ________________________________________________________________________________________________________________________________________________
 
-### Tela de Cadastro de Empresa
+### Tela de Cadastro de Empresa (RF-007)
 
 Responsável: Leandro
 
@@ -137,7 +137,7 @@ RF-07: O website deve disponibilizar o usuário cadastrar sua própria empresa p
 4. Insira seu E-mail corporativo e sua senha.
 _______________________________________________________________________________________________________________________________________________
 
-### Tela pós login
+### Tela pós login (RF-002)
 
 Responsável: Diogo Henrique 
 
