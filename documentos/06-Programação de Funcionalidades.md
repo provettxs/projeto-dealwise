@@ -1,25 +1,63 @@
+### Tela Inicial (RF-03, RF-06, RF-08, RF-09, RF-10, RF-12 e RF-14)
+
+Responsável: Gabriel
+
+A tela inicial é responsável por exibir uma interface intuitiva e permitir que os usuários acessem todas as outras páginas e funcionalidades, além de possibilitar a leitura dos termos de serviço e a visualização de um catálogo inicial de ofertas.
+
+Exemplo da tela inicial:
+<img src= "./img/home_1.png">
+<img src= "./img/home_2.png">
+<img src= "./img/home_3.png">
+<img src= "./img/home_4.png">
+
+### Requisitos atendidos:
+RF-03: O website deverá permitir que os seus usuários enviem uma requisição composta por palavras-chave para localizar os itens de interesse.
+RF-06:O website deverá permitir que os seus usuários visitem a página da loja anunciante para que possam prosseguir com a compra.
+RF-08: Ao ser aberto, o website deverá instantaneamente pesquisar por produtos a partir de "prompts" de texto pré-selecionados.
+RF-09: O website deverá organizar os produtos pré-selecionados em categorias.
+RF-10: O website deverá exibir as categorias dos produtos pré-selecionados em seu conteúdo.
+RF-12: O website deverá permitir que os seus usuários visualizem fotos dos produtos.
+RF-14: O website deverá permitir aos usuários acessarem um descritivo dos termos de serviço e da política de privacidade
+
+#### Artefatos da funcionalidade
+
+- home/index.html
+- home/css
+- home/img
+- home/js
+- home/json
+
+#### Instruções de acesso
+
+1. Abra o seu navegador de internet e informe o <a href="https://icei-puc-minas-pmv-ads.github.io/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/codigo-fonte/home/index.html" target="_blank">link da página</a>.
+
 ### Tela de Resultados de Buscas (RF-008, RF-011)
 
 Responsável: Enzo
 
 Nos resultados de buscas é possível exibir produtos organizados por categorias com informações básicas (imagem, nome, preço) e opção para adicionar ao carrinho.
 
+<<<<<<< HEAD
+Exemplo da tela de Login:
+![ilustracao-resultado-de-buscas](https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/ilustracao-resultado-de-buscas.png)
+![ilustracao-resultado-de-buscas-1](https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/ilustracao-resultado-de-buscas-1.png)
+=======
 Exemplo da tela de Resultados de Buscas:
 
 <img src=https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/ilustracao-resultado-de-buscas.png>
 
 <img src=https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/ilustracao-resultado-de-buscas-1.png>
+>>>>>>> 504dedd3c0b66d0f1ea5dd911f4c66f4a28824e1
 
-#### Requisito atendido
-RF-009: O website deverá organizar os produtos pré-selecionados em categorias.
-
-RF-012: O website deverá permitir que os seus usuários visualizem fotos dos produtos.
+#### Requisitos atendidos:
+RF-09: O website deverá organizar os produtos pré-selecionados em categorias.
+RF-12: O website deverá permitir que os seus usuários visualizem fotos dos produtos.
 
 #### Artefatos da funcionalidade
 
-- index.html
-- css/global.css
-- img/ (pasta com imagens dos produtos)
+- resultados/index.html
+- resultados/css
+- resultados/img
 
 #### Instruções de acesso
 
@@ -43,7 +81,7 @@ Exemplo da tela de Login:
 <img src=https://github.com/user-attachments/assets/ee97815f-24a1-4e3c-8287-e5412e07c5ee>
 
 #### Requisito atendido
-RF-002: O site deverá permitir que seus usuários acessem contas previamente cadastradas.
+RF-02: O site deverá permitir que seus usuários acessem contas previamente cadastradas.
 
 #### Artefatos da funcionalidade
 
