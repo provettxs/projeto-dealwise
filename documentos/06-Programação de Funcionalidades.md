@@ -71,7 +71,7 @@ Exemplo da tela de cadastro do usuário:
 <img src= https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/Tela%20de%20Cadastro%20do%20Usu%C3%A1rio.png>
 
 #### Requisito atendido
-RF-01: O website deverá permitir que os seus usuários realizem o cadastro de suas contas.
+RF-001: O website deverá permitir que os seus usuários realizem o cadastro de suas contas.
 
 #### Artefatos de funcionalidade
 - index.html
@@ -96,7 +96,7 @@ Exemplo da tela de login de Anunciantes:
 <img src= "img/image.png">
 
 #### Requisito atendido
-RF-16: O website deverá permitir que os anunciantes faça login para divulgar seus produtos.
+RF-016: O website deverá permitir que os anunciantes faça login para divulgar seus produtos.
 
 #### Artefatos da funcionalidade
 
@@ -124,7 +124,7 @@ Exemplo da tela de cadastro de empresa:
 <img src=https://github.com/user-attachments/assets/ff667c0e-7697-4b11-a936-1d0cb8261ae9>
 
 #### Requisito atendido
-RF-07: O website deve disponibilizar o usuário cadastrar sua própria empresa para que seus produtos sejam divulgados.
+RF-007: O website deve disponibilizar o usuário cadastrar sua própria empresa para que seus produtos sejam divulgados.
 
 #### Artefatos de funcionalidade
 - index.html
@@ -148,7 +148,7 @@ Exemplo da tela de cadastro de empresa:
 <img src=https://github.com/user-attachments/assets/cf25b9c3-1738-4a4e-993d-be0371e85822>
 
 #### Requisito atendido
-RF-02: Permitir que o usuário acesse a interface de autenticação (login)
+RF-002: Permitir que o usuário acesse a interface de autenticação (login)
 
 #### Artefatos de funcionalidade
 - index.html
