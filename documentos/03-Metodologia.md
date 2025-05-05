@@ -18,8 +18,8 @@ Carvalho, Abrantes e Cameira (2011) falam que o ágil scrum focam nos indivíduo
 
 Desta forma, a equipe está dividida da seguinte maneira:
 - Scrum Master: Tayna Santos
-- Product Owner: Gabriel Monteiro
-- Equipe de Desenvolvimento: Diogo Ribeiro, Enzo Provetti, Gabriel Monteiro, Leandro Silva, Paulo Rocha, Tayna Santos
+- Product Owner: Gabriel Domingues
+- Equipe de Desenvolvimento: Diogo Ribeiro, Enzo Provetti, Gabriel Domingues, Leandro Silva, Paulo Rocha, Tayna Santos
 - Equipe de Design: Enzo Provetti, Paulo Rocha
 
 
