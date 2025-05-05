@@ -246,65 +246,66 @@ main .search .search-bar:hover, main .search .search-bar:focus {
     box-shadow: 0 0 3px var(--white); /* adiciona um brilho suave */
 }
 
+/* personalização da seção de produtos */
 main .products {
-    padding-top: 3rem;
+    padding-top: 3rem; /* adiciona padding ao topo */
 }
 
-/* Container principal de cada seção (por tag) */
+/* personalização das seções contidas na seção produtos */
 main .products .section {
-    margin-bottom: 40px;
+    margin-bottom: 40px; /* adiciona margem inferior */
 }
 
-/* Título da seção (tag) */
+/* personalização do título de cada seção de produtos */
 main .products .section h2 {
-    color: var(--white);
-    font-size: 1.5rem;
-    padding-left: 10px;
+    color: var(--white); /* define a cor da fonte */
+    font-size: 1.5rem; /* define o tamanho da fonte */
+    margin-left: 10px; /* determina a margem à esquerda */
 }
 
-/* Container horizontal para as boxes */
+/* personalização dos containers das product-boxes em cada seção de produtos */
 main .products .section .box-container {
-    padding: 10px 0 20px 0;
-    display: flex;
-    flex-direction: row;
-    gap: 30px;
-    overflow-x: auto;
+    padding: 10px 0 20px 0; /* define o padding */
+    display: flex; /* define o container como flexbox */
+    flex-direction: row; /* faz com que o conteúdo seja exibido em linha */
+    gap: 30px; /* define o espaçamento entre os conteúdos */
+    overflow-x: auto; /* exibe a barra de rolagem lateral quando necessário */
 }
 
-/* Cada caixa de produto */
+/* personalização das product-boxes contidas em cada seção de produtos */
 main .products .section .product-box {
-    min-width: 250px;
-    max-width: 250px;
-    width: 250px;  /* Largura fixa de 250px */
-    height: 250px; /* Altura fixa de 250px */
-    background-color: var(--white);
-    border-radius: 15px;
-    padding: 16px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    transition: transform 0.5s ease;
-    flex-shrink: 0;
+    width: 250px;  /* determina a largura */
+    height: 250px; /* determina a altura */
+    min-width: 250px; /* determina a largura mínima */
+    max-width: 250px; /* determina a largura máxima */
+    background-color: var(--white); /* define a cor do fundo */
+    border-radius: 15px; /* arredonda as bordas */
+    padding: 16px; /* determina o padding */
+    display: flex; /* define o container como flexbox */
+    flex-direction: column; /* faz com que o conteúdo seja exibido em coluna */
+    align-items: center; /* centraliza o texto */
+    transition: transform 0.5s ease; /* define a transição */
 }
 
+/* definição do efeito hover ao passar o cursor sobre as caixas dos produtos */
 main .products .section .product-box:hover {
-    transform: scale(1.05);
+    transform: scale(1.05); /* aumenta a escala */
 }
 
-/* Imagem do produto */
+/* personalização das imagens dos produtos */
 main .products .section .product-box img {
-    width: 100%;
-    height: 175px;
-    object-fit: cover;
-    border-radius: 15px;
+    width: 100%; /* define a largura */
+    height: 175px; /* define a altura */
+    object-fit: cover; /* faz com que a imagem preencha somente a área definida */
+    border-radius: 15px; /* arredonda as bordas */
 }
 
 /* personalização do rótulo do produto contido na product-box */
 main .products .section .product-box h3 {
-    color: var(--black);
-    margin: 12px 0 8px 0;
-    font-size: 18px;
-    text-align: center;
+    color: var(--black); /* define a cor da fonte */
+    margin: 12px 0 8px 0; /* define as margens verticais */
+    font-size: 1.25rem; /* define o tamanho da fonte */
+    text-align: center; /* centraliza o texto */
 }
 
 /* personalização do link contido na product-box */
