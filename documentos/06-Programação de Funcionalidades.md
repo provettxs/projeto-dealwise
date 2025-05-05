@@ -29,7 +29,7 @@ RF-14: O website deverá permitir aos usuários acessarem um descritivo dos term
 
 #### Instruções de acesso
 
-1. Abra o navegador de internet e informe o ![link da página](https://icei-puc-minas-pmv-ads.github.io/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/codigo-fonte/home/index.html)
+1. Abra o navegador de internet e informe o [link da página](https://icei-puc-minas-pmv-ads.github.io/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/codigo-fonte/home/index.html).
 
 ### Tela de Resultados de Buscas (RF-008, RF-011)
 
