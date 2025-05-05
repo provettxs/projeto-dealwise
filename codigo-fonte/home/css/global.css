@@ -43,6 +43,7 @@
     border: 0; /* remove borda */
     margin: 0; /* remove margem */
     padding: 0; /* remove espaçamento interno */
+    cursor: none; /* oculta o cursor */
 }
 
 /* personalização do body */
@@ -50,19 +51,6 @@ body {
     font-family: "Outfit", sans-serif; /* fonte padrão */
     background-color: var(--dark-grey); /* fundo da página */
     overflow-x: hidden; /* esconde rolagem horizontal */
-    cursor: none; /* oculta o cursor */
-}
-
-/* personalização do elemento que representa o cursor */
-.cursor {
-    z-index: 2; /* garante que o elemento sobreponha todos os outros */
-    position: absolute; /* possibilita a movimentação */
-    width: 15px; /* define a largura */
-    height: 15px; /* define a altura */
-    border: 2px solid var(--white); /* define a borda e as suas especificações */
-    border-radius: 50%; /* arredonda a borda */
-    transform: translate(-50%, -50%); /* centraliza o elemento no cursor */
-    transition: all 0.05s ease; /* suaviza a movimentação do elemento */
 }
 
 /* personalização do sidebar-menu */
@@ -77,7 +65,6 @@ body {
     color: var(--white); /* define a cor do texto */
     display: flex; /* define o container como flexbox */
     flex-direction: column; /* alinha os elementos em coluna */
-    cursor: none; /* mantém o cursor oculto */
     transition: right 1s ease; /* define a transição */
 }
 
@@ -100,7 +87,6 @@ body {
     padding: 10px 0 10px 5px; /* define o padding */
     text-align: left; /* alinha o texto à esquerda */
     color: var(--white); /* define a cor do texto */
-    cursor: none; /* mantém o cursor oculto */
     position: relative;  /* possibilita o pseudoelemento ::after */
 }
 
@@ -114,7 +100,6 @@ body {
     text-decoration: none; /* remove o sublinhado padrão do texto */
     padding: 10px 0 10px 5px; /* define o padding */
     color: var(--white); /* define a cor do texto */
-    cursor: none; /* mantém o cursor oculto */
     position: relative;  /* possibilita o pseudoelemento ::after */
 }
 
@@ -135,7 +120,7 @@ body {
     transition: opacity 1s ease; /* define a animação e suas especificações */
 }
 
-/* definição do efeito hover ao passar o cursor nos botões da sidebar */
+/* definição do efeito hover ao passar o cursor nos botões e links da sidebar */
 #sidebar-menu button:hover::after, #sidebar-menu a:hover::after {
     opacity: 1; /* define a opacidade como 1, tornando o fundo visível */
 }
@@ -151,7 +136,6 @@ header {
 /* personalização do botão contido no header */
 header button {
     background: none; /* remove o fundo padrão */
-    cursor: none; /* mantém o cursor oculto */
 }
 
 /* personalização dos botões de rolagem automática contidos no header */
@@ -205,7 +189,6 @@ main .hero .text button {
     display: inline-block; /* permite aplicar padding e margin corretamente */
     background-color: var(--default-purple); /* define a cor de fundo do botão */
     border-radius: 30px; /* arredonda as bordas */
-    cursor: none; /* mantém o cursor oculto */
 }
 
 /* definição do efeito hover ao passar o cursor no link do texto da seção hero */
@@ -241,7 +224,6 @@ main .search .search-bar {
     color: #000000; /* define a cor da fonte (de forma que não seja alterada pela mudança de tema) */
     font-size: 1rem; /* define o tamanho da fonte */
     padding-left: 55px; /* adiciona espaço à esquerda para acomodar o ícone */
-    cursor: none; /* mantém o cursor oculto */
 }
 
 /* personalização do formulário contido na seção search */
@@ -264,40 +246,170 @@ main .search .search-bar:hover, main .search .search-bar:focus {
     box-shadow: 0 0 3px var(--white); /* adiciona um brilho suave */
 }
 
-footer {
+main .products {
+    padding-top: 3rem;
+}
+
+/* Container principal de cada seção (por tag) */
+main .products .section {
+    margin-bottom: 40px;
+}
+
+/* Título da seção (tag) */
+main .products .section h2 {
+    color: var(--white);
+    font-size: 1.5rem;
+    padding-left: 10px;
+}
+
+/* Container horizontal para as boxes */
+main .products .section .box-container {
+    padding: 10px 0 20px 0;
     display: flex;
-    justify-content: center;
-    gap: 1rem;
-    padding: 3rem 0; /* define o padding vertical */
+    flex-direction: row;
+    gap: 30px;
+    overflow-x: auto;
+}
+
+/* Cada caixa de produto */
+main .products .section .product-box {
+    min-width: 250px;
+    max-width: 250px;
+    width: 250px;  /* Largura fixa de 250px */
+    height: 250px; /* Altura fixa de 250px */
+    background-color: var(--white);
+    border-radius: 15px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.5s ease;
+    flex-shrink: 0;
+}
+
+main .products .section .product-box:hover {
+    transform: scale(1.05);
+}
+
+/* Imagem do produto */
+main .products .section .product-box img {
+    width: 100%;
+    height: 175px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* personalização do rótulo do produto contido na product-box */
+main .products .section .product-box h3 {
+    color: var(--black);
+    margin: 12px 0 8px 0;
+    font-size: 18px;
+    text-align: center;
+}
+
+/* personalização do link contido na product-box */
+main .products .section .product-box a {
+    padding: 10px 25px; /* define o padding */
+    background-color: var(--light-purple); /* define a cor de fundo */
+    font-weight: 600; /* define o peso da fonte */
+    color: #FFFFFF; /* define a cor da fonte */
+    text-decoration: none; /* remove a decoração padrão do texto */
+    border-radius: 30px; /* arredonda as bordas */
+    transition: background-color 0.5s ease; /* define a transição */
+}
+
+/* definição do efeito hover ao passar o cursor no link contido na product-box */
+main .products .section .product-box a:hover {
+    background-color: var(--default-purple); /* define a cor de fundo */
+}
+
+/* personalização do footer da página */
+footer {
+    display: grid; /* define o container como grid */
+    grid-template-columns: 2fr 1fr 1fr; /* divide o conteúdo em 3 colunhas */
+    gap: 2rem; /* define o espaçamento entre o conteúdo */
+    padding: 2rem 1rem 1.25rem 1rem; /* define o padding */
     background-color: var(--black); /* define a cor de fundo */
 }
 
-footer .about {
-    max-width: 50vw;
-}
-
-footer .support {
-    max-width: 25vw;
-}
-
-footer .institutional {
-    max-width: 25vw;
-}
-
+/* personalização dos títulos contidos nas divs do footer */
 footer div h2 {
+    font-size: 1.5rem; /* define o tamanho do texto */
     color: var(--white); /* define a cor do texto */
-    margin-bottom: 1rem;
+    margin-bottom: 0.5rem; /* define a margem inferior */
 }
 
+/* personalização dos parágrafos contidos nas divs do footer */
 footer div p {
-    color: var(--white);
+    font-size: 1rem; /* define o tamanho do texto */
+    color: var(--white); /* define a cor do texto */
 }
 
+/* personalização dos links contidos nas divs do footer */
 footer div a {
-    display: block;
-    margin: 0.5rem 0;
-    color: var(--white);
-    text-decoration: none;
+    font-size: 1rem; /* define o tamanho do texto */
+    color: var(--white); /* define a cor do texto */
+    text-decoration: none; /* remove o sublinhado padrão do texto */
+    transition: all 0.5s ease; /* define a transição */
+}
+
+/* definição do efeito hover ao passar o cursor nos links contidos nas divs do footer */
+footer div a:hover {
+    color: var(--default-purple); /* define a cor do texto */
+}
+
+/* personalização das seções "about", "support" e "institutional" contidas no footer */
+footer .about, footer .support, footer .institutional {
+    display: flex; /* define os containers como flexbox */
+    flex-direction: column; /* faz com que os conteúdos sejam exibidos em coluna */
+    gap: 0.5rem; /* define o espaçamento entre os conteúdos */
+}
+
+/* personalização da seção "socials" contida em "about" */
+footer .about .socials {
+    display: flex; /* define o container como flexbox */
+    flex-direction: row; /* faz com que o conteúdo seja exibido em linha */
+    margin-top: 0.5rem; /* adicione margem ao topo */
+    gap: 0.75rem; /* define o espaçamento entre os conteúdos */
+}
+
+/* personalização dos ícones da seção "socials" contida em "about */
+footer .about .socials a .fi {
+    font-size: 1.2rem; /* define o tamanho dos ícones */
+}
+
+/* personalização da seção "label" contida no footer */
+footer .label {
+    grid-column: 1 / -1; /* ocupa todas as colunas do grid */
+    width: 100%; /* define a largura */
+    justify-items: center; /* (sem efeito em elementos não-grid, pode ser removido) */
+    text-align: center; /* centraliza o texto horizontalmente */
+    color: var(--white); /* define a cor do texto */
+}
+
+/* personalização das linhas horizontais contida no sidebar-menu */
+footer .label hr {
+    border-top: 2px solid var(--white); /* define a cor do elemento */
+    margin: 10px 0 20px 0; /* define as margens superiores e inferiores */
+    width: 100%; /* define a largura */
+}
+
+/* personalização do elemento que representa o cursor */
+.cursor {
+    z-index: 2; /* garante que o elemento sobreponha todos os outros */
+    position: absolute; /* possibilita a movimentação */
+    width: 15px; /* define a largura */
+    height: 15px; /* define a altura */
+    border: 2px solid var(--white); /* define a borda e as suas especificações */
+    border-radius: 50%; /* arredonda a borda */
+    transform: translate(-50%, -50%); /* centraliza o elemento no cursor */
+    transition: all 0.05s ease; /* suaviza a movimentação do elemento */
+}
+
+/* definição do efeito selection ao selecionar um texto */
+::selection {
+    color: var(--white); /* define a cor do texto */
+    background-color: var(--light-purple); /* define a cor do fundo */
 }
 
 /* personalização da barra de rolagem */
