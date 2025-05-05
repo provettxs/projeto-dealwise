@@ -25,9 +25,9 @@ Exibe a barra de pesquisa, local no qual o usuário informará qual item busca c
 </figure> 
 
 ## Footer
-Exibe informações sobre o site, informações para suporte do usuário e políticas institucionais.
+Exibe informações sobre o site, informações para suporte do usuário, políticas institucionais e direitos autorais.
 <figure> 
- <img src=https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/footer.png> 
+ <img src=https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/footer1.png> 
  <figcaption>Figura 3 - Footer</figcaption>
 </figure> 
 
