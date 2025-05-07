@@ -11,12 +11,12 @@ Exemplo da tela inicial:
 <img src= "./img/home_4.png">
 
 ### Requisitos atendidos:
-RF-03: O website deverá permitir que os seus usuários enviem uma requisição composta por palavras-chave para localizar os itens de interesse.
-RF-06:O website deverá permitir que os seus usuários visitem a página da loja anunciante para que possam prosseguir com a compra.
-RF-08: Ao ser aberto, o website deverá instantaneamente pesquisar por produtos a partir de "prompts" de texto pré-selecionados.
-RF-09: O website deverá organizar os produtos pré-selecionados em categorias.
-RF-10: O website deverá exibir as categorias dos produtos pré-selecionados em seu conteúdo.
-RF-12: O website deverá permitir que os seus usuários visualizem fotos dos produtos.
+RF-03: O website deverá permitir que os seus usuários enviem uma requisição composta por palavras-chave para localizar os itens de interesse.<br>
+RF-06:O website deverá permitir que os seus usuários visitem a página da loja anunciante para que possam prosseguir com a compra.<br>
+RF-08: Ao ser aberto, o website deverá instantaneamente pesquisar por produtos a partir de "prompts" de texto pré-selecionados.<br>
+RF-09: O website deverá organizar os produtos pré-selecionados em categorias.<br>
+RF-10: O website deverá exibir as categorias dos produtos pré-selecionados em seu conteúdo.<br>
+RF-12: O website deverá permitir que os seus usuários visualizem fotos dos produtos.<br>
 RF-14: O website deverá permitir aos usuários acessarem um descritivo dos termos de serviço e da política de privacidade
 
 #### Artefatos da funcionalidade
@@ -29,7 +29,8 @@ RF-14: O website deverá permitir aos usuários acessarem um descritivo dos term
 
 #### Instruções de acesso
 
-1. Abra o seu navegador de internet e informe o <a href="https://icei-puc-minas-pmv-ads.github.io/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/codigo-fonte/home/index.html" target="_blank">link da página</a>.
+1. Abra o seu navegador de internet e informe o [link da página](https://icei-puc-minas-pmv-ads.github.io/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/codigo-fonte/home/index.html).
+_________________________________________________________________________________________________________________________________________________
 
 ### Tela de Resultados de Buscas (RF-008, RF-011)
 
