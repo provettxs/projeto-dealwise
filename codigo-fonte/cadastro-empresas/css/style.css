@@ -40,7 +40,6 @@ img {
   border-radius: 40px;
   line-height: 25px;
   margin: auto;
-  margin-top: 10px;
   padding-top:1px;
   max-width: 600px;
   width: 100%;
@@ -60,7 +59,7 @@ img {
   margin-bottom: 5px;
   padding-bottom: 18px;
   position: relative;
-  color: #fff
+  color: #fff;
 }
 
 .form-content label {
@@ -97,14 +96,10 @@ img {
 }
 
 footer {
-  background:rgb(92, 43, 226) ;
   color: white;
   text-align: center;
   font-size: 20px;
-  padding: 20px 100px;
   display: flex;
- 
-  
 
 }
 .form-content.error input {
