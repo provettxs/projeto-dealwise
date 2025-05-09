@@ -100,6 +100,13 @@ Exemplo da tela de Login:
 
 #### Requisito atendido
 RF-02: O site deverá permitir que seus usuários acessem contas previamente cadastradas.
+- Permitir que usuários façam login utilizando e-mail e senha.
+- Autenticação via terceiros: Oferecer opções de login via Facebook e Google.
+- Validação de formulário: O sistema verifica se o usuário inseriu um e-mail válido e uma senha com pelo menos 8 caracteres.
+- Recuperação de senha: O sistema permite que o usuário acesse uma opção de recuperação de senha.
+- Persistência de login: Possibilidade de lembrar a senha através de uma opção de checkbox.
+- Navegação intuitiva: A interface contém links e botões para interação clara e acessível.
+
 
 #### Artefatos da funcionalidade
 
