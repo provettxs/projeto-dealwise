@@ -61,17 +61,11 @@ Responsável: Enzo
 
 Nos resultados de buscas é possível exibir produtos organizados por categorias com informações básicas (imagem, nome, preço) e opção para adicionar ao carrinho.
 
-<<<<<<< HEAD
-Exemplo da tela de Login:
-![ilustracao-resultado-de-buscas](https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/ilustracao-resultado-de-buscas.png)
-![ilustracao-resultado-de-buscas-1](https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/ilustracao-resultado-de-buscas-1.png)
-=======
 Exemplo da tela de Resultados de Buscas:
 
 <img src=https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/ilustracao-resultado-de-buscas.png>
 
 <img src=https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/ilustracao-resultado-de-buscas-1.png>
->>>>>>> 504dedd3c0b66d0f1ea5dd911f4c66f4a28824e1
 
 #### Requisitos atendidos:
 RF-09: O website deverá organizar os produtos pré-selecionados em categorias.
