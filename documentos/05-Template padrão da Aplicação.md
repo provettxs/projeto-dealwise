@@ -10,18 +10,18 @@ As páginas terão como elementos padrões o menu de navegação, o header e o f
 
 O código utilizado para a construção dos elementos citados, incluindo a responsividade, pode ser consultado [aqui](https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/tree/main/codigo-fonte). As imagens e ícones utilizados no projeto estão disponíveis [aqui](https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/tree/main/codigo-fonte/home/img).
 
-## Menu de navegação
+## Header - Menu de navegação 
 Exibe informações para navegação no site. Nesta parte está presente a logo, os botões "Buscar", "Produtos","Sobre" e o menu sanduíche. Bem como um texto explicando a funcionalidade básica do site.
 <figure> 
  <img src=https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/Menu%20de%20navega%C3%A7%C3%A3o.png> 
- <figcaption>Figura 1 - Menu de Navegação</figcaption>
+ <figcaption>Figura 1 - Header - Menu de Navegação</figcaption>
 </figure> 
   
-## Header
+## Main
 Exibe a barra de pesquisa, local no qual o usuário informará qual item busca comprar.
 <figure> 
  <img src=https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/blob/main/documentos/img/Header.png> 
- <figcaption>Figura 2 - Header</figcaption>
+ <figcaption>Figura 2 - Main</figcaption>
 </figure> 
 
 ## Footer

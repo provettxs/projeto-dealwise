@@ -31,6 +31,29 @@ RF-14: O website deverá permitir aos usuários acessarem um descritivo dos term
 
 1. Abra o seu navegador de internet e informe o [link da página](https://icei-puc-minas-pmv-ads.github.io/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/codigo-fonte/home/index.html).
 _________________________________________________________________________________________________________________________________________________
+### Tela pós login (RF-002)
+
+Responsável: Diogo Henrique 
+
+O usuário poderá alterá o tema da página (claro ou escuro), acesso a confuguração do perfil (minha conta), lista de itens salvos pelo usúario(favorito) , opção de login para usuário ainda não autenticado.
+
+Exemplo da tela de cadastro de empresa:
+
+<img src=https://github.com/user-attachments/assets/cf25b9c3-1738-4a4e-993d-be0371e85822>
+
+#### Requisito atendido
+RF-002: Permitir que o usuário acesse a interface de autenticação (login)
+
+#### Artefatos de funcionalidade
+- index.html
+- CSS:global.css/tablet.css/desktop.css
+
+#### Instruções de acesso
+1. Abra o navegador de internet e informe a seguinte URL:
+2. Clique no menu "hambúrguer".
+3. Clique em entrar.
+4. Você será direcionado para tela de login.
+_________________________________________________________________________________________________________________________________________________
 
 ### Tela de Resultados de Buscas (RF-008, RF-011)
 
