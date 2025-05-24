@@ -1,39 +1,81 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Deal Wise - Resultados</title>
-    <link rel="icon" href="./img/icon.png" type="image/png">
-    <link rel="stylesheet" href="./css/global.css">
+    <title>Deal Wise - Resultados da Busca</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
 </head>
-
 <body>
+    <button class="filter-toggle">
+        <i class="fas fa-sliders-h"></i>
+    </button>
+    
+    <div class="filters-overlay">
+        <section class="filters-section">
+            <button class="close-filters">&times;</button>
+            <h2>Filtrar Produtos</h2>
+            <div class="filter-options">
+                <div class="filter-group">
+                    <label for="price-sort">Ordenar por preço:</label>
+                    <select id="price-sort" class="filter-select">
+                        <option value="">Selecionar</option>
+                        <option value="low-to-high">Menor preço</option>
+                        <option value="high-to-low">Maior preço</option>
+                    </select>
+                </div>
+                <div class="filter-buttons">
+                    <button id="filter-favorites" class="filter-btn">
+                        <i class="fas fa-heart"></i> Mostrar Favoritos
+                    </button>
+                    <button id="reset-filters" class="filter-btn">
+                        <i class="fas fa-times"></i> Limpar Filtros
+                    </button>
+                </div>
+            </div>
+        </section>
+    </div>
+
     <main class="container">
         <section class="category-section">
             <h2 class="category-title">Notebooks</h2>
             <div class="products-grid">
                 <!-- Produto 1 -->
                 <div class="product-card">
+                    <div class="product-header">
+                        <div class="product-image-container">
                     <img src="img/notebook1.png" alt="Notebook HP G9" class="product-image">
+                    </div>
+                    <button class="favorite-btn"><i class="far fa-heart"></i></button>
+                    </div>
                     <h3 class="product-name">Notebook HP G9</h3>
                     <p class="product-price">R$2.429,11</p>
                     <button class="add-to-cart">Adicionar ao carrinho</button>
                 </div>
-
+                
                 <!-- Produto 2 -->
                 <div class="product-card">
+                    <div class="product-header">
+                        <div class="product-image-container">
                     <img src="img/notebook2.png" alt="Lenovo IdeaPod II" class="product-image">
+                    </div>
+                    <button class="favorite-btn"><i class="far fa-heart"></i></button>
+                    </div>
                     <h3 class="product-name">Lenovo IdeaPad 1i</h3>
                     <p class="product-price">R$3.063,41</p>
                     <button class="add-to-cart">Adicionar ao carrinho</button>
                 </div>
-
+                
                 <!-- Produto 3 -->
                 <div class="product-card">
+                    <div class="product-header">
+                        <div class="product-image-container">
                     <img src="img/notebook3.png" alt="Acer Aspire 5" class="product-image">
+                    </div>
+                    <button class="favorite-btn"><i class="far fa-heart"></i></button>
+                    </div>
                     <h3 class="product-name">Acer Aspire 5</h3>
                     <p class="product-price">R$3.049,90</p>
                     <button class="add-to-cart">Adicionar ao carrinho</button>
@@ -46,23 +88,38 @@
             <div class="products-grid">
                 <!-- Produto 1 -->
                 <div class="product-card">
+                    <div class="product-header">
+                    <div class="product-image-container">
                     <img src="img/mochila1.png" alt="Mochila de Viagem" class="product-image">
+                    </div>
+                    <button class="favorite-btn"><i class="far fa-heart"></i></button>
+                    </div>
                     <h3 class="product-name">Mochila de Viagem</h3>
                     <p class="product-price">R$159,90</p>
                     <button class="add-to-cart">Adicionar ao carrinho</button>
                 </div>
-
+                
                 <!-- Produto 2 -->
                 <div class="product-card">
+                    <div class="product-header">
+                    <div class="product-image-container">
                     <img src="img/mochila2.png" alt="Mochila Nike" class="product-image">
+                    </div>
+                    <button class="favorite-btn"><i class="far fa-heart"></i></button>
+                    </div>
                     <h3 class="product-name">Mochila Nike</h3>
                     <p class="product-price">R$189,99</p>
                     <button class="add-to-cart">Adicionar ao carrinho</button>
                 </div>
-
+                
                 <!-- Produto 3 -->
                 <div class="product-card">
+                    <div class="product-header">
+                    <div class="product-image-container">
                     <img src="img/mochila3.png" alt="Mochila Adidas" class="product-image">
+                    </div>
+                    <button class="favorite-btn"><i class="far fa-heart"></i></button>
+                    </div>
                     <h3 class="product-name">Mochila Adidas</h3>
                     <p class="product-price">R$99,90</p>
                     <button class="add-to-cart">Adicionar ao carrinho</button>
@@ -75,23 +132,38 @@
             <div class="products-grid">
                 <!-- Produto 1 -->
                 <div class="product-card">
+                    <div class="product-header">
+                    <div class="product-image-container">
                     <img src="img/roupa1.png" alt="Camiseta Mizuno" class="product-image">
+                    </div>
+                    <button class="favorite-btn"><i class="far fa-heart"></i></button>
+                    </div>
                     <h3 class="product-name">Camiseta Mizuno</h3>
                     <p class="product-price">R$42,74</p>
                     <button class="add-to-cart">Adicionar ao carrinho</button>
                 </div>
-
+                
                 <!-- Produto 2 -->
                 <div class="product-card">
+                    <div class="product-header">
+                    <div class="product-image-container">
                     <img src="img/roupa2.png" alt="Calça Jeans Hering" class="product-image">
+                    </div>
+                    <button class="favorite-btn"><i class="far fa-heart"></i></button>
+                    </div>
                     <h3 class="product-name">Calça Jeans Hering</h3>
                     <p class="product-price">R$199,99</p>
                     <button class="add-to-cart">Adicionar ao carrinho</button>
                 </div>
-
+                
                 <!-- Produto 3 -->
                 <div class="product-card">
+                    <div class="product-header">
+                    <div class="product-image-container">
                     <img src="img/roupa3.png" alt="Moletom Free Fire" class="product-image">
+                    </div>
+                    <button class="favorite-btn"><i class="far fa-heart"></i></button>
+                    </div>
                     <h3 class="product-name">Kit Moletom e Calça Free Fire</h3>
                     <p class="product-price">R$149,90</p>
                     <button class="add-to-cart">Adicionar ao carrinho</button>
@@ -99,43 +171,5 @@
             </div>
         </section>
     </main>
-
-    <footer class="footer">
-        <div class="footer-container">
-            <div class="footer-section">
-                <h3>Destaques</h3>
-                <ul>
-                    <li><a href="#">Notebooks</a></li>
-                    <li><a href="#">Mochilas</a></li>
-                    <li><a href="#">Roupas</a></li>
-                    <li><a href="#">Cupons</a></li>
-                </ul>
-            </div>
-
-            <div class="footer-section">
-                <h3>O Deal Wise</h3>
-                <ul>
-                    <li><a href="#">Sua privacidade</a></li>
-                    <li><a href="#">Ética e Integridade</a></li>
-                    <li><a href="#">Trabalhe conosco</a></li>
-                </ul>
-            </div>
-
-            <div class="footer-section">
-                <h3>Precisa de ajuda?</h3>
-                <ul>
-                    <li><a href="#">Fale conosco</a></li>
-                </ul>
-            </div>
-
-            <div class="footer-section">
-                <h3>Marcas e Lojas</h3>
-                <ul>
-                    <li><a href="#">Área do anunciante</a></li>
-                </ul>
-            </div>
-        </div>
-    </footer>
 </body>
-
 </html>
