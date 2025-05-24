@@ -1,33 +1,23 @@
-// variáveis importantes
+// Variáveis importantes
 const mainTags = ["notebook", "smartphone", "camisa"];
 const selectedTags = [];
 
-// variável referente à seção dos produtos
-const productsContainer = document.querySelector(".products");
-
-// função responsável por selecionar tags aleatórias para serem exibidas inicialmente
+// Seleção de tags aleatórias
 for (let i = 0; i < mainTags.length;) {
-
     let randomTag = mainTags[Math.floor(Math.random() * mainTags.length)];
-
     if (!selectedTags.includes(randomTag)) {
         selectedTags.push(randomTag);
         i++;
     }
-
 }
 
-// função responsável por adicionar os produtos das tags selecionadas ao conteúdo da página
+// Carregar produtos ao iniciar a página
 document.addEventListener("DOMContentLoaded", () => {
-
     fetch("./json/products.json")
         .then(response => response.json())
         .then(products => {
-
             for (let i = 0; i < selectedTags.length; i++) {
-
                 let currentTag = selectedTags[i];
-
                 let filteredProducts = products.filter(product =>
                     product.tags.includes(currentTag)
                 );
@@ -43,7 +33,6 @@ document.addEventListener("DOMContentLoaded", () => {
                 boxContainer.classList.add("box-container");
 
                 filteredProducts.forEach(product => {
-
                     let box = document.createElement("div");
                     box.classList.add("product-box");
 
@@ -58,23 +47,23 @@ document.addEventListener("DOMContentLoaded", () => {
 
                     let link = document.createElement("a");
                     link.href = product.url;
-                    link.target = "_blank"
+                    link.target = "_blank";
                     link.textContent = `R$ ${product.price.toFixed(2).replace(".", ",")}`;
                     box.appendChild(link);
 
                     boxContainer.appendChild(box);
-
                 });
 
                 section.appendChild(boxContainer);
                 document.querySelector("main .products").appendChild(section);
-
             }
+        })
+        .catch(err => console.error("Erro ao carregar produtos:", err));
+});
 
-        });
-
-    document.querySelector('.search-bar').addEventListener('input', function() {
-    if (this.value.length > 2) { // Se digitar mais de 2 caracteres
+// Busca dinâmica (carrega resultados da pasta "resultados")
+document.querySelector('.search-bar').addEventListener('input', function() {
+    if (this.value.length > 2) {
         fetch('../resultados/html/index.html')
             .then(response => response.text())
             .then(html => {
@@ -82,5 +71,4 @@ document.addEventListener("DOMContentLoaded", () => {
             })
             .catch(err => console.error("Erro ao carregar resultados:", err));
     }
-
 });
