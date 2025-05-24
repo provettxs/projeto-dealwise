@@ -1,0 +1,17 @@
+[
+    {
+        "name": "Gabriel",
+        "password": "paocomovo",
+        "favorites": []
+    },
+    {
+        "name": "Diogo",
+        "password": "flor123",
+        "favorites": []
+    },
+    {
+        "name": "Enzo",
+        "password": "senhaSegura!",
+        "favorites": []
+    }
+]

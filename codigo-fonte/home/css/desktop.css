@@ -12,6 +12,24 @@
     font-size: 1rem;
 }
 
+#login-menu {
+    width: 600px;
+    height: 450px;
+}
+
+#register-menu {
+    width: 600px;
+    height: 500px;
+}
+
+#login-menu h1, #register-menu h1 {
+    margin: 4rem 0;
+}
+
+#login-menu form, #register-menu form {
+    margin-bottom: 4rem;
+}
+
 /* personalização do header */
 header {
     margin: 1rem 2rem; /* define as larguras da margem */

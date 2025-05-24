@@ -20,7 +20,7 @@ for (let i = 0; i < mainTags.length;) {
 // função responsável por adicionar os produtos das tags selecionadas ao conteúdo da página
 document.addEventListener("DOMContentLoaded", () => {
 
-    fetch("./json/products.json")
+    fetch("../json/products.json")
         .then(response => response.json())
         .then(products => {
 

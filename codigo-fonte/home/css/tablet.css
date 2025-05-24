@@ -4,6 +4,24 @@
     padding: 15px; /* define o padding interno */
 }
 
+#login-menu {
+    width: 525px;
+    height: 375px;
+}
+
+#register-menu {
+    width: 525px;
+    height: 425px;
+}
+
+#login-menu h1, #register-menu h1 {
+    margin: 3rem 0;
+}
+
+#login-menu form, #register-menu form {
+    margin-bottom: 2rem;
+}
+
 /* personalização do header */
 header {
     margin: 1rem 1rem; /* define as larguras da margem */

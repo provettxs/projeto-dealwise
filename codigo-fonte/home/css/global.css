@@ -125,6 +125,139 @@ body {
     opacity: 1; /* define a opacidade como 1, tornando o fundo visível */
 }
 
+#login-menu, #register-menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: fixed; /* fixa o elemento na tela */
+    z-index: 2; /* garante que o elemento sobreponha todos os outros */
+    bottom: -100%; /* Oculto fora da tela */
+    left: 50%;
+    transform: translateX(-50%);
+    transition: bottom 1s ease; /* define a transição */
+    background-color: var(--default-grey); /* define a cor de fundo */
+    color: var(--white); /* define a cor do texto */
+    border-radius: 30px;
+}
+
+/* personalização do login-menu quando a classe "show" é atribuída */
+#login-menu.show, #register-menu.show {
+    bottom: 50%;
+    transform: translate(-50%, 50%); /* Centraliza verticalmente */
+}
+
+#login-menu h1, #register-menu h1 {
+    font-size: 2.5rem;
+}
+
+#login-menu form, #register-menu form {
+    display: flex;
+    width: 80%;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#login-menu form .icons, #register-menu form .icons {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    position: absolute;
+    margin-top: 1%;
+    margin-left: 75%;
+}
+
+#login-menu form .icons .fi, #register-menu form .icons .fi {
+    font-size: 1rem;
+}
+
+#login-menu form input, #register-menu form input {
+    height: 2rem;
+    border-bottom: 2px solid var(--default-purple);
+    font-size: 1.5rem;
+    color: var(--white);
+    background-color: transparent;
+}
+
+#login-menu form input:focus, #register-menu form input:focus {
+    outline: none;
+}
+
+#login-menu .buttons, #register-menu .buttons {
+    display: flex;
+    flex-direction: column;
+    align-self: flex-start;
+    margin-left: 10%;
+    gap: 1rem;
+}
+
+#login-menu .buttons #access-btn {
+    color: #FFFFFF; /* define a cor do texto (de forma que não seja alterada pela mudança de tema) */
+    font-weight: 500; /* define o peso da fonte */
+    padding: 0.75rem 1.5rem; /* define o padding vertical e horizontal */
+    font-size: 1.5rem; /* define o tamanho da fonte */
+    display: inline-block; /* permite aplicar padding e margin corretamente */
+    background-color: var(--default-purple); /* define a cor de fundo do botão */
+    border-radius: 30px; /* arredonda as bordas */
+}
+
+#login-menu .buttons #access-btn:hover {
+    background-color: var(--dark-purple); /* define a cor de fundo */
+}
+
+#login-menu .buttons #register-redirect {
+    color: var(--default-purple);
+    font-size: 1rem;
+    background-color: transparent;
+}
+
+#login-menu .buttons #register-redirect:hover {
+    color: var(--dark-purple);
+}
+
+#register-menu .buttons #register-btn {
+    color: #FFFFFF; /* define a cor do texto (de forma que não seja alterada pela mudança de tema) */
+    font-weight: 500; /* define o peso da fonte */
+    padding: 0.75rem 1.5rem; /* define o padding vertical e horizontal */
+    font-size: 1.5rem; /* define o tamanho da fonte */
+    display: inline-block; /* permite aplicar padding e margin corretamente */
+    background-color: var(--default-purple); /* define a cor de fundo do botão */
+    border-radius: 30px; /* arredonda as bordas */
+}
+
+#register-menu .buttons #register-btn:hover {
+    background-color: var(--dark-purple); /* define a cor de fundo */
+}
+
+#register-menu .buttons #login-redirect {
+    color: var(--default-purple);
+    font-size: 1rem;
+    background-color: transparent;
+}
+
+#register-menu .buttons #login-redirect:hover {
+    color: var(--dark-purple);
+}
+
+#overlay {
+    position: fixed;
+    z-index: 1; /* garante que o elemento sobreponha todos os outros */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #000000; /* Preto semi-transparente */
+    opacity: 0; /* define a opacidade como 0, tornando o elemento invisível */
+    pointer-events: none; /* Evita bloqueio de cliques quando invisível */
+    transition: opacity 0.3s ease; /* define a animação e suas especificações */
+    pointer-events: none;
+}
+
+/* personalização do overlay quando a classe "show" é atribuída */
+#overlay.show {
+    opacity: 0.3; /* define a opacidade como 0.3, tornando o elemento visível */
+    pointer-events: all;
+}
+
 /* personalização do header */
 header {
     display: flex; /* define o container como flexbox */
