@@ -73,4 +73,14 @@ document.addEventListener("DOMContentLoaded", () => {
 
         });
 
+    document.querySelector('.search-bar').addEventListener('input', function() {
+    if (this.value.length > 2) { // Se digitar mais de 2 caracteres
+        fetch('../resultados/html/index.html')
+            .then(response => response.text())
+            .then(html => {
+                document.getElementById('results-container').innerHTML = html;
+            })
+            .catch(err => console.error("Erro ao carregar resultados:", err));
+    }
+
 });
