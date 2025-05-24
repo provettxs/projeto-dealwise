@@ -63,7 +63,7 @@ img {
   color: #fff
 }
 
-.form-content label {
+.form-content label{
   display: inline-block;
   margin-bottom: 4px;
 }
@@ -76,12 +76,11 @@ img {
   border: 2px solid #dfdfdf;
 }
 
-.form-content .error-message {
+.form-content a{
   position: absolute;
-  bottom: -8px;
+  bottom: 250px;
   left: 0;
-  font-size: 12px;
-  color: transparent;
+  visibility: hidden;
 }
 
 .form button {
@@ -103,14 +102,13 @@ footer {
   font-size: 20px;
   padding: 20px 100px;
   display: flex;
- 
-  
-
 }
+
 .form-content.error input {
   border-color: #ff3b25;
 }
 
-.form-content.error .error-message {
+.form-content.error a{
   color: #ff3b25;
+  visibility: visible ;
 }
