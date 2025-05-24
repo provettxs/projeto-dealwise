@@ -25,6 +25,35 @@
 
 <body>
 
+    <button class="filter-toggle">
+        <i class="fas fa-sliders-h"></i>
+    </button>
+    
+    <div class="filters-overlay">
+        <section class="filters-section">
+            <button class="close-filters">&times;</button>
+            <h2>Filtrar Produtos</h2>
+            <div class="filter-options">
+                <div class="filter-group">
+                    <label for="price-sort">Ordenar por preço:</label>
+                    <select id="price-sort" class="filter-select">
+                        <option value="">Selecionar</option>
+                        <option value="low-to-high">Menor preço</option>
+                        <option value="high-to-low">Maior preço</option>
+                    </select>
+                </div>
+                <div class="filter-buttons">
+                    <button id="filter-favorites" class="filter-btn">
+                        <i class="fas fa-heart"></i> Mostrar Favoritos
+                    </button>
+                    <button id="reset-filters" class="filter-btn">
+                        <i class="fas fa-times"></i> Limpar Filtros
+                    </button>
+                </div>
+            </div>
+        </section>
+    </div>
+
     <div id="sidebar-menu">
         <h1>Olá usuário</h1>
         <hr>
