@@ -61,14 +61,8 @@ document.addEventListener("DOMContentLoaded", () => {
         .catch(err => console.error("Erro ao carregar produtos:", err));
 });
 
-// Busca dinâmica (carrega resultados da pasta "resultados")
 document.querySelector('.search-bar').addEventListener('input', function() {
     if (this.value.length > 2) {
-        fetch('../resultados/html/index.html')
-            .then(response => response.text())
-            .then(html => {
-                document.getElementById('results-container').innerHTML = html;
-            })
-            .catch(err => console.error("Erro ao carregar resultados:", err));
+        document.getElementById('results-container').scrollIntoView({ behavior: 'smooth' });
     }
 });
