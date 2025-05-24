@@ -1,22 +1,27 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Deal Wise - Home</title>
     <link rel="icon" href="./img/icon.png" type="image/png">
+    <!-- Estilos da Home -->
     <link rel="stylesheet" href="./css/global.css">
     <link rel="stylesheet" media="(max-width: 600px)" href="./css/mobile.css">
     <link rel="stylesheet" media="(min-width: 601px) and (max-width: 1024px)" href="./css/tablet.css">
     <link rel="stylesheet" media="(min-width: 1025px)" href="./css/desktop.css">
+    <!-- Estilos dos Resultados -->
+    <link rel="stylesheet" href="../resultados/css/styles.css">
+    <!-- Ícones -->
     <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-solid-rounded/css/uicons-solid-rounded.css">
     <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-brands/css/uicons-brands.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Scripts -->
     <script src="./js/scroll.js"></script>
 </head>
 
 <body>
-
+    <!-- Sidebar Menu -->
     <div id="sidebar-menu">
         <h1>Olá usuário</h1>
         <hr>
@@ -30,6 +35,7 @@
         <a href="../login/index.html" target="_blank"><i class="fi fi-sr-sign-in-alt"></i>Entrar</a>
     </div>
 
+    <!-- Header -->
     <header>
         <button onclick="location.reload();"><img class="logo" src="./img/standard_logo.png" alt="logo" draggable="false"></button>
         <button class="scroll-btn" onclick="scrollToElement('.search')">Buscar</button>
@@ -39,6 +45,7 @@
     </header>
 
     <main>
+        <!-- Seção Hero -->
         <section class="hero">
             <div class="text">
                 <h1>Encontre produtos pelos melhores preços</h1>
@@ -50,6 +57,7 @@
             </div>
         </section>
 
+        <!-- Seção de Busca -->
         <section class="search">
             <h1>Nos diga o que você procura</h1>
             <form>
@@ -58,17 +66,49 @@
             </form>
         </section>
 
-<section class="products"></section>
-        
-<div id="results-container">
-    <iframe 
-        src="/codigo-fonte/resultados/html/index.html" 
-        style="width: 100%; height: 600px; border: none;"
-    ></iframe>
-</div>
+        <!-- Seção de Produtos da Home -->
+        <section class="products">
+            <!-- Conteúdo será preenchido pelo products.js -->
+        </section>
 
+        <!-- Seção de Resultados -->
+        <div id="results-container" style="display: none;">
+            <button class="filter-toggle">
+                <i class="fas fa-sliders-h"></i>
+            </button>
+            
+            <div class="filters-overlay">
+                <section class="filters-section">
+                    <button class="close-filters">&times;</button>
+                    <h2>Filtrar Produtos</h2>
+                    <div class="filter-options">
+                        <div class="filter-group">
+                            <label for="price-sort">Ordenar por preço:</label>
+                            <select id="price-sort" class="filter-select">
+                                <option value="">Selecionar</option>
+                                <option value="low-to-high">Menor preço</option>
+                                <option value="high-to-low">Maior preço</option>
+                            </select>
+                        </div>
+                        <div class="filter-buttons">
+                            <button id="filter-favorites" class="filter-btn">
+                                <i class="fas fa-heart"></i> Mostrar Favoritos
+                            </button>
+                            <button id="reset-filters" class="filter-btn">
+                                <i class="fas fa-times"></i> Limpar Filtros
+                            </button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <div class="results-content">
+                <!-- Conteúdo será preenchido dinamicamente -->
+            </div>
+        </div>
     </main>
 
+    <!-- Footer -->
     <footer>
         <div class="about">
             <h2>Sobre</h2>
@@ -101,12 +141,28 @@
 
     <div class="cursor"></div>
 
+    <!-- Scripts -->
     <script src="./js/cursor.js" defer></script>
     <script src="./js/theme.js"></script>
     <script src="./js/sidebar.js"></script>
     <script src="./js/products.js"></script>
     <script src="./js/searchbar.js"></script>
+    <script src="../resultados/js/script.js"></script>
 
+    <script>
+        // Integração entre as páginas
+        document.querySelector('.search-bar').addEventListener('input', function() {
+            if (this.value.length > 2) {
+                // Mostra a seção de resultados
+                document.getElementById('results-container').style.display = 'block';
+                // Rola até os resultados
+                document.getElementById('results-container').scrollIntoView({ behavior: 'smooth' });
+                
+                // Adicionar lógica para filtrar os resultados com base no que foi digitado na barra de busca
+            } else {
+                document.getElementById('results-container').style.display = 'none';
+            }
+        });
+    </script>
 </body>
-
 </html>
