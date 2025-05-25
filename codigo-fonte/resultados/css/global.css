@@ -14,10 +14,11 @@ body {
     flex-direction: column;
 }
 
+
 /* Botão para abrir filtros */
 .filter-toggle {
     position: fixed;
-    top: 20px;
+    top: 90px;
     left: 20px;
     background: #7e00ff;
     color: white;
@@ -32,7 +33,7 @@ body {
     align-items: center;
     justify-content: center;
     box-shadow: 0 4px 15px rgba(126, 0, 255, 0.4);
-    transition: all 0.3s ease;
+    transition: opacity 0.3s ease;
 }
 
 .filter-toggle:hover {
