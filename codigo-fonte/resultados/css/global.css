@@ -14,11 +14,67 @@ body {
     flex-direction: column;
 }
 
+/* Estilos para a descrição do produto */
+.product-description {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 8px 0;
+    padding: 0 10px;
+}
+
+.description-text {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #f1f1f1;
+    flex-grow: 1;
+}
+
+.read-more-btn {
+    background: none;
+    border: none;
+    color: #f1f1f1;
+    cursor: pointer;
+    padding: 5px;
+    margin-left: 10px;
+    transition: transform 0.3s ease;
+}
+
+.read-more-btn.expanded {
+    transform: rotate(180deg);
+}
+
+/* Estilos para a descrição expandida */
+.description-expanded {
+    display: none;
+    padding: 8px 10px;
+    margin: 5px 0;
+    background-color: #1e1e1e;
+    border-radius: 4px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+}
+
+.company-info {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.verified-icon {
+    color: #1DA1F2; /* Azul do Twitter para o verificado */
+    font-size: 0.9rem;
+}
+
+.read-more-btn.expanded {
+    transform: rotate(180deg);
+}
 
 /* Botão para abrir filtros */
 .filter-toggle {
     position: fixed;
-    top: 90px;
+    top: 25px;
     left: 20px;
     background: #7e00ff;
     color: white;
