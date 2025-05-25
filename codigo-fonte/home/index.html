@@ -14,39 +14,16 @@
     <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-solid-rounded/css/uicons-solid-rounded.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-brands/css/uicons-brands.css">
-    <script src="./js/scroll.js"></script>
+    <script src="./js/cursor.js" defer></script>
+    <script src="./js/menus.js" defer></script>
+    <script src="./js/products.js" defer></script>
+    <script src="./js/scroll.js" defer></script>
+    <script src="./js/searchbar.js" defer></script>
+    <script src="./js/sidebar.js" defer></script>
+    <script src="./js/theme.js" defer></script>
 </head>
 
 <body>
-
-        <button class="filter-toggle">
-        <i class="fas fa-sliders-h"></i>
-    </button>
-    
-    <div class="filters-overlay">
-        <section class="filters-section">
-            <button class="close-filters">&times;</button>
-            <h2>Filtrar Produtos</h2>
-            <div class="filter-options">
-                <div class="filter-group">
-                    <label for="price-sort">Ordenar por preço:</label>
-                    <select id="price-sort" class="filter-select">
-                        <option value="">Selecionar</option>
-                        <option value="low-to-high">Menor preço</option>
-                        <option value="high-to-low">Maior preço</option>
-                    </select>
-                </div>
-                <div class="filter-buttons">
-                    <button id="filter-favorites" class="filter-btn">
-                        <i class="fas fa-heart"></i> Mostrar Favoritos
-                    </button>
-                    <button id="reset-filters" class="filter-btn">
-                        <i class="fas fa-times"></i> Limpar Filtros
-                    </button>
-                </div>
-            </div>
-        </section>
-    </div>
 
     <div id="sidebar-menu">
         <h1>Olá usuário</h1>
@@ -58,8 +35,44 @@
         <hr>
         <a href="../cadastro-empresas/index.html" target="_blank"><i class="fi fi-sr-building"></i>Cadastrar empresa</a>
         <hr>
-        <a href="../login/index.html" target="_blank"><i class="fi fi-sr-sign-in-alt"></i>Entrar</a>
+        <button id="login-btn"><i class="fi fi-sr-sign-in-alt"></i>Entrar</button>
     </div>
+
+    <div id="login-menu">
+        <h1>Entrar</h1>
+        <form action="">
+            <div class="icons">
+                <i class="fi fi-sr-user"></i>
+                <i id="show-password" class="fi fi-sr-lock"></i>
+            </div>
+            <input id="name-input" placeholder="Nome de usuário" maxlength="15" type="text">
+            <input id="password-input" placeholder="Senha" maxlength="15" type="password">
+        </form>
+        <div class="buttons">
+            <button id="access-btn">Acessar</button>
+            <button id="register-redirect">Não tem uma conta?</button>
+        </div>
+    </div>
+
+    <div id="register-menu">
+        <h1>Registrar</h1>
+        <form action="">
+            <div class="icons">
+                <i class="fi fi-sr-user"></i>
+                <i class="fi fi-sr-lock"></i>
+                <i class="fi fi-sr-lock"></i>
+            </div>
+            <input id="name-input" placeholder="Nome de usuário" maxlength="15" type="text">
+            <input id="password-input" placeholder="Senha" maxlength="15" type="password">
+            <input id="confirmation-input" placeholder="Confirmar senha" maxlength="15" type="password">
+        </form>
+        <div class="buttons ">
+            <button id="register-btn">Registrar</button>
+            <button id="login-redirect">Já tem uma conta?</button>
+        </div>
+    </div>
+
+    <div id="overlay"></div>
 
     <header>
         <button onclick="location.reload();"><img class="logo" src="./img/standard_logo.png" alt="logo" draggable="false"></button>
@@ -87,7 +100,7 @@
                 <i class="fi fi-sr-search"></i>
                 <input class="search-bar" type="text" placeholder="Camisa do vasco">
             </form>
-                <main class="container">
+        <main class="container">
         <section class="category-section">
             <h2 class="category-title">Notebooks</h2>
             <div class="products-grid">
@@ -224,7 +237,6 @@
 
         <section class="products">
         </section>
-
     </main>
 
     <footer>
@@ -258,12 +270,6 @@
     </footer>
 
     <div class="cursor"></div>
-
-    <script src="./js/cursor.js" defer></script>
-    <script src="./js/theme.js"></script>
-    <script src="./js/sidebar.js"></script>
-    <script src="./js/searchbar.js"></script>
-    <script src="./js/products.js"></script>
 
 </body>
 
