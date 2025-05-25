@@ -7,25 +7,19 @@
     <title>Deal Wise - Home</title>
     <link rel="icon" href="./img/icon.png" type="image/png">
     <link rel="stylesheet" href="./css/global.css">
-    <link rel="stylesheet" href="./css/globalproducts.css">
+    <link rel="stylesheet" href="./css/globallink.css">
     <link rel="stylesheet" media="(max-width: 600px)" href="./css/mobile.css">
     <link rel="stylesheet" media="(min-width: 601px) and (max-width: 1024px)" href="./css/tablet.css">
     <link rel="stylesheet" media="(min-width: 1025px)" href="./css/desktop.css">
     <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-solid-rounded/css/uicons-solid-rounded.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-brands/css/uicons-brands.css">
-    <script src="./js/cursor.js" defer></script>
-    <script src="./js/menus.js" defer></script>
-    <script src="./js/products.js" defer></script>
-    <script src="./js/scroll.js" defer></script>
-    <script src="./js/searchbar.js" defer></script>
-    <script src="./js/sidebar.js" defer></script>
-    <script src="./js/theme.js" defer></script>
+    <script src="./js/scroll.js"></script>
 </head>
 
 <body>
 
-    <button class="filter-toggle">
+        <button class="filter-toggle">
         <i class="fas fa-sliders-h"></i>
     </button>
     
@@ -64,44 +58,8 @@
         <hr>
         <a href="../cadastro-empresas/index.html" target="_blank"><i class="fi fi-sr-building"></i>Cadastrar empresa</a>
         <hr>
-        <button id="login-btn"><i class="fi fi-sr-sign-in-alt"></i>Entrar</button>
+        <a href="../login/index.html" target="_blank"><i class="fi fi-sr-sign-in-alt"></i>Entrar</a>
     </div>
-
-    <div id="login-menu">
-        <h1>Entrar</h1>
-        <form action="">
-            <div class="icons">
-                <i class="fi fi-sr-user"></i>
-                <i id="show-password" class="fi fi-sr-lock"></i>
-            </div>
-            <input id="name-input" placeholder="Nome de usuário" maxlength="15" type="text">
-            <input id="password-input" placeholder="Senha" maxlength="15" type="password">
-        </form>
-        <div class="buttons">
-            <button id="access-btn">Acessar</button>
-            <button id="register-redirect">Não tem uma conta?</button>
-        </div>
-    </div>
-
-    <div id="register-menu">
-        <h1>Registrar</h1>
-        <form action="">
-            <div class="icons">
-                <i class="fi fi-sr-user"></i>
-                <i class="fi fi-sr-lock"></i>
-                <i class="fi fi-sr-lock"></i>
-            </div>
-            <input id="name-input" placeholder="Nome de usuário" maxlength="15" type="text">
-            <input id="password-input" placeholder="Senha" maxlength="15" type="password">
-            <input id="confirmation-input" placeholder="Confirmar senha" maxlength="15" type="password">
-        </form>
-        <div class="buttons ">
-            <button id="register-btn">Registrar</button>
-            <button id="login-redirect">Já tem uma conta?</button>
-        </div>
-    </div>
-
-    <div id="overlay"></div>
 
     <header>
         <button onclick="location.reload();"><img class="logo" src="./img/standard_logo.png" alt="logo" draggable="false"></button>
@@ -129,7 +87,7 @@
                 <i class="fi fi-sr-search"></i>
                 <input class="search-bar" type="text" placeholder="Camisa do vasco">
             </form>
-        <main class="container">
+                <main class="container">
         <section class="category-section">
             <h2 class="category-title">Notebooks</h2>
             <div class="products-grid">
@@ -266,6 +224,7 @@
 
         <section class="products">
         </section>
+
     </main>
 
     <footer>
@@ -299,6 +258,12 @@
     </footer>
 
     <div class="cursor"></div>
+
+    <script src="./js/cursor.js" defer></script>
+    <script src="./js/theme.js"></script>
+    <script src="./js/sidebar.js"></script>
+    <script src="./js/searchbar.js"></script>
+    <script src="./js/scriptlink.js"></script>
 
 </body>
 
