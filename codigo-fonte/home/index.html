@@ -12,6 +12,7 @@
     <link rel="stylesheet" media="(min-width: 1025px)" href="./css/desktop.css">
     <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-solid-rounded/css/uicons-solid-rounded.css">
     <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-brands/css/uicons-brands.css">
+    <script src="./js/checkers.js" defer></script>
     <script src="./js/cursor.js" defer></script>
     <script src="./js/menus.js" defer></script>
     <script src="./js/products.js" defer></script>
@@ -43,8 +44,8 @@
                 <i class="fi fi-sr-user"></i>
                 <i id="show-password" class="fi fi-sr-lock"></i>
             </div>
-            <input id="name-input" placeholder="Nome de usuário" maxlength="15" type="text">
-            <input id="password-input" placeholder="Senha" maxlength="15" type="password">
+            <input class="name-input" placeholder="Nome de usuário" maxlength="15" type="text">
+            <input class="password-input" placeholder="Senha" maxlength="15" type="password">
         </form>
         <div class="buttons">
             <button id="access-btn">Acessar</button>
@@ -60,11 +61,11 @@
                 <i class="fi fi-sr-lock"></i>
                 <i class="fi fi-sr-lock"></i>
             </div>
-            <input id="name-input" placeholder="Nome de usuário" maxlength="15" type="text">
-            <input id="password-input" placeholder="Senha" maxlength="15" type="password">
-            <input id="confirmation-input" placeholder="Confirmar senha" maxlength="15" type="password">
+            <input class="name-input" placeholder="Nome de usuário" maxlength="15" type="text">
+            <input class="password-input" placeholder="Senha" maxlength="15" type="password">
+            <input class="confirmation-input" placeholder="Confirmar senha" maxlength="15" type="password">
         </form>
-        <div class="buttons ">
+        <div class="buttons">
             <button id="register-btn">Registrar</button>
             <button id="login-redirect">Já tem uma conta?</button>
         </div>
@@ -102,6 +103,7 @@
 
         <section class="products">
         </section>
+
     </main>
 
     <footer>

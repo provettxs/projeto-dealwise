@@ -1,4 +1,3 @@
-// Elementos gerais
 const registerMenu = document.getElementById("register-menu");
 const loginMenu = document.getElementById("login-menu");
 const overlay = document.getElementById("overlay");
@@ -7,12 +6,12 @@ const registerRedirect = document.getElementById("register-redirect");
 const loginButton = document.getElementById("login-btn");
 const passwordButton = document.getElementById("show-password");
 
-// Função utilitária para verificar se algum menu está aberto
+
 function isMenuOpen() {
   return registerMenu.classList.contains("show") || loginMenu.classList.contains("show");
 }
 
-// Clique no overlay para fechar menus
+
 overlay.addEventListener("click", () => {
 
   registerMenu.classList.remove("show");
@@ -21,7 +20,7 @@ overlay.addEventListener("click", () => {
 
 });
 
-// Abrir menu de login
+
 loginButton.addEventListener("click", (event) => {
 
   event.stopPropagation();
@@ -31,7 +30,7 @@ loginButton.addEventListener("click", (event) => {
 
 });
 
-// Redirecionar de registro para login
+
 loginRedirect.addEventListener("click", (event) => {
 
   event.preventDefault();
@@ -45,7 +44,7 @@ loginRedirect.addEventListener("click", (event) => {
 
 });
 
-// Redirecionar de login para registro
+
 registerRedirect.addEventListener("click", (event) => {
 
   event.stopPropagation();
@@ -59,11 +58,11 @@ registerRedirect.addEventListener("click", (event) => {
 
 });
 
-// Mostrar/ocultar senha
+
 passwordButton.addEventListener("click", (event) => {
 
   event.stopPropagation();
-  const passwordInput = document.getElementById("password-input");
+  const passwordInput = document.querySelector("#login-menu form .password-input");
 
   if (passwordInput.type === "password") {
 
