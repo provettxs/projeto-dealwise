@@ -18,7 +18,7 @@ for (let i = 0; i < mainTags.length;) {
 
 document.addEventListener("DOMContentLoaded", () => {
 
-    fetch("../json/products.json")
+    fetch("./json/products.json")
         .then(response => response.json())
         .then(products => {
 

@@ -1,20 +1,22 @@
 [
     {
         "user": "Gabriel",
-        "senha": "paocomovo",
+        "password": "Real madrid",
         "favorites": []
     },
     {
         "user": "Diogo",
-        "password": "flor123"
-    },
-    {
-        "user": "Enzo",
-        "senha": "senhaSegura!",
+        "password": "botafogo123",
         "favorites": []
     },
     {
-        "user": "Luis",
-        "senha": "pao123"
+        "user": "Enzo",
+        "password": "!PALMEIRAS",
+        "favorites": []
+    },
+    {
+        "user": "Leandro",
+        "password": "Flamengo",
+        "favorites": []
     }
 ]
