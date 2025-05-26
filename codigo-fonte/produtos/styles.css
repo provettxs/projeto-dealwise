@@ -20,7 +20,7 @@
 
 body {
     margin: 0;
-    background-color: var(--black);
+    background-color: var(--dark-grey);
     font-family: "Outfit", sans-serif;
     ;
 }
@@ -31,7 +31,7 @@ body {
 
 
 header {
-    background-color: var(--black);
+    background-color: var(--dark-grey);
     padding: 20px;
     display: flex;
     justify-content: space-between;
@@ -175,7 +175,7 @@ header {
 }
 
 .produto-nome {
-    color: black;
+    color: var(--dark-grey);
     font-size: 1.2rem;
     margin: 5px 0;
 }
@@ -191,6 +191,7 @@ header {
     font-size: 0.9rem;
     margin: 5px 0;
 }
+
 
 
 
