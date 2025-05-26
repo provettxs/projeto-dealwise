@@ -14,18 +14,15 @@ document.addEventListener('DOMContentLoaded', function() {
         originalProductPositions.set(sectionId, products);
     });
     
-    // Inicializar botões de favorito
-setupFavoriteButtons();
-
-// Garantir que os favoritos existentes sejam renderizados corretamente
-document.querySelectorAll('.product-card').forEach(card => {
-    if (card.dataset.favorite === 'true') {
-        const btn = card.querySelector('.favorite-btn');
-        const icon = btn.querySelector('i');
-        icon.classList.remove('far');
-        icon.classList.add('fas');
-    }
-});
+    // Estado dos filtros
+    let filters = {
+        sortBy: '',
+        showFavorites: false
+    };
+    
+    // Inicializar botões de favorito e descrição
+    setupFavoriteButtons();
+    setupDescriptionButtons();
 
     // Controle do menu de filtros
     const filterToggle = document.querySelector('.filter-toggle');
@@ -45,12 +42,6 @@ document.querySelectorAll('.product-card').forEach(card => {
             this.classList.remove('active');
         }
     });
-    
-    // Estado dos filtros
-    let filters = {
-        sortBy: '',
-        showFavorites: false
-    };
     
     // Função para resetar completamente os filtros
     function resetAllFilters() {
@@ -160,44 +151,87 @@ document.querySelectorAll('.product-card').forEach(card => {
         return parseFloat(priceString.replace('R$', '').replace(/\./g, '').replace(',', '.'));
     }
 
-    // Adicionar/remover favoritos
-function setupFavoriteButtons() {
-    document.querySelectorAll('.favorite-btn').forEach(btn => {
-        // Verificar se já está favoritado
-        const productCard = btn.closest('.product-card');
-        const isFavorite = productCard.dataset.favorite === 'true';
-        
-        // Atualizar ícone inicial
-        const icon = btn.querySelector('i');
-        if (isFavorite) {
-            icon.classList.remove('far');
-            icon.classList.add('fas');
-        } else {
-            icon.classList.remove('fas');
-            icon.classList.add('far');
-        }
-
-        // Adicionar evento de clique
-        btn.addEventListener('click', function() {
-            const icon = this.querySelector('i');
-            const productCard = this.closest('.product-card');
+    // Configurar botões de favorito
+    function setupFavoriteButtons() {
+        document.querySelectorAll('.favorite-btn').forEach(btn => {
+            // Verificar se já está favoritado
+            const productCard = btn.closest('.product-card');
+            const isFavorite = productCard.dataset.favorite === 'true';
             
-            if (icon.classList.contains('far')) {
-                // Tornar favorito
+            // Atualizar ícone inicial
+            const icon = btn.querySelector('i');
+            if (isFavorite) {
                 icon.classList.remove('far');
                 icon.classList.add('fas');
-                productCard.dataset.favorite = 'true';
             } else {
-                // Remover favorito
                 icon.classList.remove('fas');
                 icon.classList.add('far');
-                productCard.dataset.favorite = 'false';
+            }
+
+            // Adicionar evento de clique
+            btn.addEventListener('click', function() {
+                const icon = this.querySelector('i');
+                const productCard = this.closest('.product-card');
+                
+                if (icon.classList.contains('far')) {
+                    // Tornar favorito
+                    icon.classList.remove('far');
+                    icon.classList.add('fas');
+                    productCard.dataset.favorite = 'true';
+                } else {
+                    // Remover favorito
+                    icon.classList.remove('fas');
+                    icon.classList.add('far');
+                    productCard.dataset.favorite = 'false';
+                }
+                
+                // Se o filtro de favoritos estiver ativo, atualizar a exibição
+                if (filters.showFavorites) {
+                    applyFilters();
+                }
+            });
+        });
+    }
+
+    // Configurar botões de descrição expandida
+function setupDescriptionButtons() {
+    document.querySelectorAll('.read-more-btn').forEach(button => {
+        button.addEventListener('click', function() {
+            const productCard = this.closest('.product-card');
+            let expandedText = productCard.querySelector('.description-expanded');
+            
+            // Se não existir, cria o elemento
+            if (!expandedText) {
+                expandedText = document.createElement('div');
+                expandedText.className = 'description-expanded';
+                
+                // Determinar a empresa baseada no produto
+                let empresa = '';
+                const productName = productCard.querySelector('.product-name').textContent;
+                
+                if (productName.includes('HP')) empresa = 'Amazon';
+                else if (productName.includes('Lenovo')) empresa = 'Amazon';
+                else if (productName.includes('Acer')) empresa = 'Amazon';
+                else if (productName.includes('Nike')) empresa = 'Nike';
+                else if (productName.includes('Adidas')) empresa = 'Magazine Luiza';
+                else if (productName.includes('Mizuno')) empresa = 'Netshoes';
+                else if (productName.includes('Hering')) empresa = 'Netshoes';
+                else if (productName.includes('Free Fire')) empresa = 'Amazon';
+                else empresa = 'Magazine Luiza';
+                
+                expandedText.innerHTML = `
+                    <div class="company-info">
+                        <span>Produto por ${empresa}</span>
+                        <i class="fas fa-check-circle verified-icon"></i>
+                    </div>
+                `;
+                
+                productCard.insertBefore(expandedText, productCard.querySelector('.product-price'));
             }
             
-            // Se o filtro de favoritos estiver ativo, atualizar a exibição
-            if (filters.showFavorites) {
-                applyFilters();
-            }
+            // Alternar visibilidade
+            expandedText.style.display = expandedText.style.display === 'flex' ? 'none' : 'flex';
+            this.classList.toggle('expanded');
         });
     });
 }

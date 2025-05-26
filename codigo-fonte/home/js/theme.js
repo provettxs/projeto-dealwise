@@ -1,11 +1,8 @@
-// variáveis referentes aos elementos
 const themeButton = document.getElementById("theme-btn");
 const logo = document.querySelector(".logo");
 
-// variável responsável por determinar o tema
 let currentTheme = "dark";
 
-// adiciona um evento de clique no botão para alterar o tema da página
 themeButton.addEventListener("click", () => {
 
     if (currentTheme === "dark") {

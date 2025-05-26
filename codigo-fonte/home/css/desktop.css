@@ -30,63 +30,52 @@
     margin-bottom: 4rem;
 }
 
-/* personalização do header */
 header {
-    margin: 1rem 2rem; /* define as larguras da margem */
+    margin: 1rem 2rem;
 }
 
-/* personalização da logo contida no header */
 header .logo {
-    width: 6rem; /* define a largura da imagem */
-    height: auto; /* define a altura da imagem proporcionalmente */
+    width: 6rem;
+    height: auto;
 }
 
-/* personalização dos botões de rolagem automática contidos no header */
 header .scroll-btn {
-    font-size: 1.5rem; /* define o tamanho da fonte */
+    font-size: 1.5rem;
 }
 
-/* personalização do ícone do "menu hamburguer" lateral */
 header .fi {
-    font-size: 1.5rem; /* define o tamanho do ícone */
+    font-size: 1.5rem;
 }
 
-/* personalização da seção hero contida no elemento main */
 main .hero {
-    margin: 0 3rem; /* define a margem lateral */
+    margin: 0 3rem;
 }
 
-/* personalização do título contido no texto da seção hero */
 main .hero .text h1 {
-    font-size: 3rem; /* define o tamanho do texto */
-    padding-bottom: 1rem; /* define o padding inferior */
+    font-size: 3rem;
+    padding-bottom: 1rem;
 }
 
-/* personalização do parágrafo contido no texto da seção hero */
 main .hero .text p {
-    font-size: 2rem; /* define o tamanho do texto */
-    padding-bottom: 1.5rem; /* define o padding inferior */
+    font-size: 2rem;
+    padding-bottom: 1.5rem;
 }
 
-/* personalização da imagem contida na seção hero */
 main .hero .image {
-    padding-left: 5%; /* define o padding esquerdo */
+    padding-left: 5%;
 }
 
-/* personalização da imagem contida na seção hero */
 main .hero .image img {
-    width: 35vw; /* define a largura da imagem */
-    height: auto; /* define a altura da imagem proporcionalmente */
+    width: 35vw;
+    height: auto;
 }
 
-/* personalização da seção search contida no elemento main */
 main .search {
-    margin-top: 5rem; /* define a margin superior */
-    padding: 10rem 0; /* define o padding vertical */
+    margin-top: 5rem;
+    padding: 10rem 0;
 }
 
-/* personalização do título contido na seção search */
 main .search h1 {
-    font-size: 3rem; /* define o tamanho da fonte */
-    padding-bottom: 2.5rem; /* define o espaço abaixo do texto */
+    font-size: 3rem;
+    padding-bottom: 2.5rem;
 }
