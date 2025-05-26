@@ -1,17 +1,20 @@
 [
     {
-        "name": "Gabriel",
-        "password": "paocomovo",
+        "user": "Gabriel",
+        "senha": "paocomovo",
         "favorites": []
     },
     {
-        "name": "Diogo",
-        "password": "flor123",
+        "user": "Diogo",
+        "password": "flor123"
+    },
+    {
+        "user": "Enzo",
+        "senha": "senhaSegura!",
         "favorites": []
     },
     {
-        "name": "Enzo",
-        "password": "senhaSegura!",
-        "favorites": []
+        "user": "Luis",
+        "senha": "pao123"
     }
 ]
