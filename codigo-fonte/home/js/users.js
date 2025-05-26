@@ -1,18 +1,22 @@
-import { promises as fs } from "fs";
+function fetchUsers() {
 
-async function fetchUsers() {
+    const data = localStorage.getItem("users");
 
-    const data = await fs.readFile("../json/users.json", "utf8");
-    return JSON.parse(data);
+    if (data) {
+        return JSON.parse(data);
+    }
+
+    return [];
 
 }
 
-async function checkExistance(name) {
+function checkExistance(name) {
 
-    const users = await fetchUsers();
+    const users = fetchUsers();
 
-    for (const user of users) {
-        if (user.user.toLowerCase() === name.toLowerCase()) {
+    for (let i = 0; i < users.length; i++) {
+
+        if (users[i].user.toLowerCase() === name.toLowerCase()) {
             return true;
         }
     }
@@ -21,13 +25,19 @@ async function checkExistance(name) {
 
 }
 
-async function validatePassword(name, password) {
+function validatePassword(name, password) {
 
-    const users = await fetchUsers();
+    const users = fetchUsers();
 
-    for (const user of users) {
-        if (user.user.toLowerCase() === name.toLowerCase()) {
-            return user.password === password;
+    for (let i = 0; i < users.length; i++) {
+
+        if (users[i].user.toLowerCase() === name.toLowerCase()) {
+
+            if (users[i].password === password) {
+                return true;
+            } else {
+                return false;
+            }
         }
     }
 
@@ -35,8 +45,48 @@ async function validatePassword(name, password) {
 
 }
 
-async function registerUser(name, password) {
-    const data = JSON.parse(await fs.readFile("./json/users.json", "utf8"));
-    data.push({ user: name, password: password, favorites: [] });
-    await fs.writeFile("./json/users.json", JSON.stringify(data, null, 4));
+function registerUser(name, password) {
+
+    const users = fetchUsers();
+
+    users.push({
+        user: name,
+        password: password, 
+        favorites: []
+    });
+
+    localStorage.setItem("users", JSON.stringify(users));
+
 }
+
+function setCurrentUser() {
+
+    const user = {
+        "user": undefined,
+        "password": undefined,
+        "favorites": []
+    }
+
+    localStorage.setItem("current_user", JSON.stringify(user));
+
+}
+
+function setCurrentUser(name) {
+
+  const users = fetchUsers();
+  const user = users.find(u => u.user === name);
+  
+  if (user) {
+    localStorage.setItem("current_user", JSON.stringify(user));
+  }
+
+}
+
+registerUser("Gabriel", "paocomovo");
+registerUser("Diogo", "granola123");
+registerUser("Leandro", "!bolacha");
+registerUser("Enzo", "batatinhafrita");
+registerUser("Paulo", "acerola567");
+registerUser("Tayna", "pipoquinhadoce");
+
+setCurrentUser();

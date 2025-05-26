@@ -16,14 +16,14 @@ accessButton.addEventListener("click", async function () {
         return;
     }
 
-    const userExistance = await checkExistance(nameInput.value);
+    const userExistance = checkExistance(nameInput.value);
 
     if (!userExistance) {
         displayMessage("error", "Este usuário não existe.");
         return;
     }
 
-    const correctPassword = await validatePassword(nameInput.value, passwordInput.value);
+    const correctPassword = validatePassword(nameInput.value, passwordInput.value);
 
     if (!correctPassword) {
         displayMessage("error", "A senha inserida está incorreta.");
@@ -51,6 +51,11 @@ registerButton.addEventListener("click", async function () {
         return;
     }
 
+    if (passwordInput.value.length < 8) {
+        displayMessage("error", "A senha deve conter ao menos 8 dígitos.");
+        return;
+    }
+
     if (!confirmationInput.value) {
         displayMessage("error", "Confirmação da senha não inserida.");
         return;
@@ -61,16 +66,16 @@ registerButton.addEventListener("click", async function () {
         return;
     }
 
-    const userExistance = await checkExistance(nameInput.value);
+    const userExistance = checkExistance(nameInput.value);
 
     if (userExistance) {
         displayMessage("error", "Este usuário já existe.");
         return;
     }
 
-    await registerUser(nameInput.value, passwordInput.value);
+    registerUser(nameInput.value, passwordInput.value);
 
-    const check = await checkExistance(nameInput.value);
+    const check = checkExistance(nameInput.value);
 
     if (!check) {
         displayMessage("error", "Ocorreu um erro inesperado.");
