@@ -47,6 +47,39 @@ body {
     overflow-x: hidden;
 }
 
+#message-box {
+    width: 450px;
+    height: 75px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #FFFFFF;
+    position: fixed;
+    top: 3rem;    
+    left: 50%;
+    transform: translateX(-50%) translateY(-20px);
+    border-radius: 10px;
+    pointer-events: none;
+    z-index: 3;  
+    opacity: 0; 
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+#message-box.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+
+
+#message-box p {
+    font-size: 1.5rem;
+    color: #FFFFFF;
+}
+
+#message-box p .fi {
+    margin-right: 10px;
+}
+
 #sidebar-menu {
     position: fixed;
     z-index: 1;
@@ -475,7 +508,7 @@ footer .label hr {
 }
 
 .cursor {
-    z-index: 2;
+    z-index: 3;
     position: absolute;
     width: 15px;
     height: 15px;

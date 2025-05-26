@@ -1,47 +1,87 @@
-const accessButton = document.getElementById("access-btn")
-const registerButton = document.getElementById("register-btn")
+const accessButton = document.getElementById("access-btn");
+const registerButton = document.getElementById("register-btn");
 
-accessButton.addEventListener("click", () => {
+accessButton.addEventListener("click", async function () {
 
     const nameInput = document.querySelector("#login-menu form .name-input");
     const passwordInput = document.querySelector("#login-menu form .password-input");
 
     if (!nameInput.value) {
-        alert("n tem nome");
+        displayMessage("error", "Nome de usuário não inserido.");
         return;
     }
 
     if (!passwordInput.value) {
-        alert("n tem senha");
+        displayMessage("error", "A senha não foi inserida.");
         return;
     }
 
-})
+    const userExistance = checkExistance(nameInput.value);
 
-registerButton.addEventListener("click", () => {
+    if (!userExistance) {
+        displayMessage("error", "Este usuário não existe.");
+        return;
+    }
+
+    const correctPassword = validatePassword(nameInput.value, passwordInput.value);
+
+    if (!correctPassword) {
+        displayMessage("error", "A senha inserida está incorreta.");
+        return;
+    }
+
+    displayMessage("success", `Bem-vindo(a) ${nameInput.value}!`);
+
+});
+
+
+registerButton.addEventListener("click", async function () {
 
     const nameInput = document.querySelector("#register-menu form .name-input");
     const passwordInput = document.querySelector("#register-menu form .password-input");
     const confirmationInput = document.querySelector("#register-menu form .confirmation-input");
 
     if (!nameInput.value) {
-        alert("n tem nome");
+        displayMessage("error", "Nome de usuário não inserido.");
         return;
     }
 
     if (!passwordInput.value) {
-        alert("n tem senha");
+        displayMessage("error", "A senha não foi inserida.");
+        return;
+    }
+
+    if (passwordInput.value.length < 8) {
+        displayMessage("error", "A senha deve conter ao menos 8 dígitos.");
         return;
     }
 
     if (!confirmationInput.value) {
-        alert("a confirmação n é igual a senha.");
+        displayMessage("error", "Confirmação da senha não inserida.");
         return;
     }
 
-    if (!(passwordInput === confirmationInput)) {
-        alert("as senhas n são iguais");
+    if (passwordInput.value !== confirmationInput.value) {
+        displayMessage("error", "As senhas não coincidem.");
         return;
     }
 
-})
+    const userExistance = checkExistance(nameInput.value);
+
+    if (userExistance) {
+        displayMessage("error", "Este usuário já existe.");
+        return;
+    }
+
+    registerUser(nameInput.value, passwordInput.value);
+
+    const check = checkExistance(nameInput.value);
+
+    if (!check) {
+        displayMessage("error", "Ocorreu um erro inesperado.");
+        return;
+    }
+
+    displayMessage("success", `Seja bem-vindo(a) ${nameInput.value}`);
+
+});
