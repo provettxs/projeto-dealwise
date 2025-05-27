@@ -32,18 +32,14 @@ function validatePassword(name, password) {
     for (let i = 0; i < users.length; i++) {
 
         if (users[i].user.toLowerCase() === name.toLowerCase()) {
+            return users[i].password === password;
 
-            if (users[i].password === password) {
-                return true;
-            } else {
-                return false;
-            }
         }
     }
 
     return false;
-
 }
+
 
 function registerUser(name, password) {
 
@@ -59,18 +55,6 @@ function registerUser(name, password) {
 
 }
 
-function setCurrentUser() {
-
-    const user = {
-        "user": undefined,
-        "password": undefined,
-        "favorites": []
-    }
-
-    localStorage.setItem("current_user", JSON.stringify(user));
-
-}
-
 function setCurrentUser(name) {
 
   const users = fetchUsers();
@@ -82,11 +66,11 @@ function setCurrentUser(name) {
 
 }
 
+localStorage.removeItem("users");
+
 registerUser("Gabriel", "paocomovo");
 registerUser("Diogo", "granola123");
 registerUser("Leandro", "!bolacha");
 registerUser("Enzo", "batatinhafrita");
 registerUser("Paulo", "acerola567");
 registerUser("Tayna", "pipoquinhadoce");
-
-setCurrentUser();

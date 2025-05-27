@@ -1,31 +1,7 @@
-document.addEventListener("DOMContentLoaded", function() {
-    const produtosContainer = document.getElementById("products");
+localStorage.removeItem("users");
 
-    // Verifica se o container existe
-    if (!produtosContainer) return;
+localStorage.setItem("products", JSON.stringify([
 
-    // Recupera os produtos do localStorage
-    const produtos = JSON.parse(localStorage.getItem("meusProdutos")) || [];
-
-    produtos.forEach(produto => {
-        const divProduto = document.createElement("div");
-        divProduto.classList.add("produto");
-
-        divProduto.innerHTML = `
-            <h2>${produto.label}</h2>
-            <p>Preço: R$${produto.price.toFixed(2)}</p>
-            <img src="${produto.image_url}" alt="${produto.label}">
-            <br><a href="${produto.url}" target="_blank">Ver mais</a>
-        `;
-
-        produtosContainer.appendChild(divProduto);
-    });
-});
-
-// Evita sobrescrever produtos no localStorage
-if (!localStorage.getItem("meusProdutos")) {
-    localStorage.setItem("meusProdutos", JSON.stringify([
-     
     {
         "label": "Acer Aspire 15",
         "price": 3068.07,
@@ -110,22 +86,84 @@ if (!localStorage.getItem("meusProdutos")) {
         "image_url": "https://imgs.casasbahia.com.br/55068809/1g.jpg",
         "url": "https://www.casasbahia.com.br/smartphone-samsung-galaxy-s24-fe-5g-grafite-128gb-8gb-ram-galaxy-ai-camera-traseira-50mp-tela-6-7-60-120hz-ip68-e-processador-exynos-2400e/p/55068809?utm_medium=Cpc&utm_source=google_freelisting&IdSku=55068809&idLojista=10037&tipoLojista=1P&srsltid=AfmBOor1NVNm2lp05zgXHVjs7-50o4G_7eAv7HEFs6nVAlZhGFXz5gSg8no"
     }
-    ]));
-}
+])
+);
 
-// Função para adicionar novos produtos ao localStorage
-function adicionarProduto(nome, preco, tags, imagem, url) {
-    let produtos = JSON.parse(localStorage.getItem("meusProdutos")) || [];
+document.addEventListener("DOMContentLoaded", function () {
 
-    const novoProduto = {
-        label: nome,
-        price: preco,
+    const mainTags = ["notebook", "smartphone", "camisa"];
+    const selectedTags = [];
+
+    const productsContainer = document.querySelector("main .products");
+
+    for (let i = 0; i < mainTags.length;) {
+
+        let randomTag = mainTags[Math.floor(Math.random() * mainTags.length)];
+
+        if (!selectedTags.includes(randomTag)) {
+            selectedTags.push(randomTag);
+            i++;
+        }
+
+    }
+
+    const products = JSON.parse(localStorage.getItem("products")) || [];
+
+    selectedTags.forEach(tag => {
+
+        let filteredProducts = products.filter(product =>
+            product.tags.includes(tag)
+        );
+
+        let section = document.createElement("div");
+        section.classList.add("section");
+
+        productsContainer.appendChild(section);
+    
+        let sectionTitle = document.createElement("h2");
+        sectionTitle.textContent = tag.charAt(0).toUpperCase() + tag.slice(1).toLowerCase() + "s";
+        section.appendChild(sectionTitle);       
+
+        let boxContainer = document.createElement("div");
+        boxContainer.classList.add("box-container");
+        section.appendChild(boxContainer);
+
+        filteredProducts.forEach(product => {
+
+            let productBox = document.createElement("div");
+            productBox.classList.add("product-box");
+
+            productBox.innerHTML = `
+                <img src="${product.image_url}" draggable="false">
+                <h3>${product.label}</h3>
+                <div class="actions">
+                    <a href="${product.url}" target="_blank">R$ ${product.price.toFixed(2).replace(".", ",")}</a>
+                    <p><i class="fi fi-sr-star"></i></p>
+                </div>
+                `;
+
+            boxContainer.appendChild(productBox);
+
+        })
+
+    })
+
+});
+
+function appendProduct(label, price, tags, image_url, url) {
+
+    let products = JSON.parse(localStorage.getItem("products")) || [];
+
+    const newProduct = {
+        label: label,
+        price: price,
         tags: tags,
-        image_url: imagem,
+        image_url: image_url,
         url: url
     };
 
-    produtos.push(novoProduto);
+    products.push(newProduct);
 
-    localStorage.setItem("meusProdutos", JSON.stringify(produtos));
+    localStorage.setItem("products", JSON.stringify(products));
+
 }

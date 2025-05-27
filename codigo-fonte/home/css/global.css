@@ -393,6 +393,7 @@ main .search .search-bar:focus {
     box-shadow: 0 0 3px var(--white);
 }
 
+
 main .products {
     padding-top: 3rem;
 }
@@ -422,7 +423,7 @@ main .products .section .product-box {
     max-width: 250px;
     background-color: var(--white);
     border-radius: 15px;
-    padding: 16px;
+    padding: 20px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -442,52 +443,51 @@ main .products .section .product-box img {
 
 main .products .section .product-box h3 {
     color: var(--black);
-    margin: 12px 0 8px 0;
+    margin: 7.5px 0;
     font-size: 1.25rem;
     text-align: center;
 }
 
-main .products .section .product-box a {
-    padding: 10px 25px;
+main .products .section .product-box .actions {
+    display: flex;
+    flex-direction: row;
+    align-items: space-between;
+    gap: 2.5rem;
+}
+
+main .products .section .product-box .actions a {
+    padding: 15px 30px;
     background-color: var(--light-purple);
     font-weight: 600;
     color: #FFFFFF;
     text-decoration: none;
     border-radius: 30px;
+    display: flex;
+    align-items: center;
     transition: background-color 0.5s ease;
 }
 
-main .products .section .product-box a:hover {
+main .products .section .product-box .actions a:hover {
     background-color: var(--default-purple);
 }
 
-#products {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr); /* 4 colunas de tamanhos iguais */
-    grid-template-rows: repeat(3, auto); /* 3 linhas */
-    gap: 20px; /* Espaço entre os itens */
-    width: 100%;
-    height: auto;
-    padding: 10px;
+main .products .section .product-box .actions .fi {
+    font-size: 1.5rem;
+    color: #FFFFFF;
+    background-color: var(--light-purple);
+    border: 5px solid var(--light-purple);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.5s all ease;
 }
 
-.produto {
-    background-color: #ffffff;
-    padding: 10px;
-    border-radius: 5px;
-    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
-    text-align: center;
-    font-size: 14px;
-}
-
-.produto img {
-    width: 60%;
-    height: auto;
-}
-
-.products h2 {
-    color: #7E00FF;
-    font-size: 30px;
+main .products .section .product-box .actions .fi:hover {
+    background-color: var(--dark-purple);
+    border: 5px solid var(--dark-purple);
 }
 
 footer {
