@@ -16,6 +16,7 @@
         opacity: 0;
         transform: translateY(-20px);
     }
+
     100% {
         opacity: 1;
         transform: translateY(0);
@@ -26,9 +27,11 @@
     0% {
         transform: translateY(0);
     }
+
     50% {
         transform: translateY(-10px);
     }
+
     100% {
         transform: translateY(0);
     }
@@ -55,13 +58,13 @@ body {
     align-items: center;
     color: #FFFFFF;
     position: fixed;
-    top: 3rem;    
+    top: 3rem;
     left: 50%;
     transform: translateX(-50%) translateY(-20px);
     border-radius: 10px;
     pointer-events: none;
-    z-index: 3;  
-    opacity: 0; 
+    z-index: 3;
+    opacity: 0;
     transition: opacity 1s ease, transform 1s ease;
 }
 
@@ -118,7 +121,7 @@ body {
 }
 
 #sidebar-menu a {
-    text-decoration: none; 
+    text-decoration: none;
     padding: 10px 0 10px 5px;
     color: var(--white);
     position: relative;
@@ -128,7 +131,8 @@ body {
     margin-right: 7.5px;
 }
 
-#sidebar-menu button::after, #sidebar-menu a::after {
+#sidebar-menu button::after,
+#sidebar-menu a::after {
     content: "";
     position: absolute;
     inset: 0;
@@ -139,11 +143,13 @@ body {
     transition: opacity 1s ease;
 }
 
-#sidebar-menu button:hover::after, #sidebar-menu a:hover::after {
+#sidebar-menu button:hover::after,
+#sidebar-menu a:hover::after {
     opacity: 1;
 }
 
-#login-menu, #register-menu {
+#login-menu,
+#register-menu {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -158,23 +164,27 @@ body {
     border-radius: 30px;
 }
 
-#login-menu.show, #register-menu.show {
+#login-menu.show,
+#register-menu.show {
     bottom: 50%;
     transform: translate(-50%, 50%);
 }
 
-#login-menu h1, #register-menu h1 {
+#login-menu h1,
+#register-menu h1 {
     font-size: 2.5rem;
 }
 
-#login-menu form, #register-menu form {
+#login-menu form,
+#register-menu form {
     display: flex;
     width: 80%;
     flex-direction: column;
     gap: 10px;
 }
 
-#login-menu form .icons, #register-menu form .icons {
+#login-menu form .icons,
+#register-menu form .icons {
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
@@ -183,11 +193,13 @@ body {
     margin-left: 75%;
 }
 
-#login-menu form .icons .fi, #register-menu form .icons .fi {
+#login-menu form .icons .fi,
+#register-menu form .icons .fi {
     font-size: 1rem;
 }
 
-#login-menu form input, #register-menu form input {
+#login-menu form input,
+#register-menu form input {
     height: 2rem;
     border-bottom: 2px solid var(--default-purple);
     font-size: 1.5rem;
@@ -195,11 +207,13 @@ body {
     background-color: transparent;
 }
 
-#login-menu form input:focus, #register-menu form input:focus {
+#login-menu form input:focus,
+#register-menu form input:focus {
     outline: none;
 }
 
-#login-menu .buttons, #register-menu .buttons {
+#login-menu .buttons,
+#register-menu .buttons {
     display: flex;
     flex-direction: column;
     align-self: flex-start;
@@ -373,7 +387,8 @@ main .search form i {
     color: var(--light-grey);
 }
 
-main .search .search-bar:hover, main .search .search-bar:focus {
+main .search .search-bar:hover,
+main .search .search-bar:focus {
     outline: none;
     box-shadow: 0 0 3px var(--white);
 }
@@ -446,6 +461,35 @@ main .products .section .product-box a:hover {
     background-color: var(--default-purple);
 }
 
+#products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 colunas de tamanhos iguais */
+    grid-template-rows: repeat(3, auto); /* 3 linhas */
+    gap: 20px; /* Espaço entre os itens */
+    width: 100%;
+    height: auto;
+    padding: 10px;
+}
+
+.produto {
+    background-color: #ffffff;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    font-size: 14px;
+}
+
+.produto img {
+    width: 60%;
+    height: auto;
+}
+
+.products h2 {
+    color: #7E00FF;
+    font-size: 30px;
+}
+
 footer {
     display: grid;
     grid-template-columns: 2fr 1fr 1fr;
@@ -476,7 +520,9 @@ footer div a:hover {
     color: var(--default-purple);
 }
 
-footer .about, footer .support, footer .institutional {
+footer .about,
+footer .support,
+footer .institutional {
     display: flex;
     flex-direction: column;
     gap: 0.5rem;
