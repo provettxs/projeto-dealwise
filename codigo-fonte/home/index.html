@@ -22,6 +22,7 @@
     <script src="./js/sidebar.js" defer></script>
     <script src="./js/theme.js" defer></script>
     <script src="./js/users.js" defer></script>
+    <script src="./js/emprise.js" defer></script>
 </head>
 
 <body>
@@ -36,11 +37,25 @@
         <button><i class="fi fi-sr-star"></i>Favoritos</button>
         <button><i class="fi fi-sr-comment-alt"></i>Suporte</button>
         <hr>
-        <a href="../cadastro-empresas/index.html" target="_blank"><i class="fi fi-sr-building"></i>Cadastrar empresa</a>
+        
+        <button  id="login-empresa-btn" onclick="loginEmpresa()"><i class="fi fi-sr-building"></i>Área de anunciante </button>
         <hr>
         <button id="login-btn"><i class="fi fi-sr-sign-in-alt"></i>Entrar</button>
     </div>
-
+      <div id="login-empresa" class="login-empresa">
+           
+            <div class="emp">
+                 <h1>Área de Anunciante</h1>
+                <form action="#">
+                    <input class="name-input" placeholder="email corporativo" maxlength="15" type="text">
+                <input class="password-input" placeholder="Senha" maxlength="15" type="password">
+                </form>
+                <div class="buttons">
+                    <button>Acessar</button>
+                    <button>Não tem uma conta?</button>
+                </div>
+            </div>
+        </div>    
     <div id="login-menu">
         <h1>Entrar</h1>
         <form action="">

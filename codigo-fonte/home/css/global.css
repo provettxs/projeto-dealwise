@@ -36,6 +36,26 @@
         transform: translateY(0);
     }
 }
+@keyframes abrirLogin{
+    from{
+        opacity: 0;
+        transform: translate(0,-20px,-5px);
+    }
+     to{
+        opacity: 1;
+        transform: translate3d(0,0,0);
+     }
+}
+@keyframes abrirLogin{
+    from{
+        opacity: 0;
+        transform: translate(0,-20px,-5px);
+    }
+     to{
+        opacity: 1;
+        transform: translate3d(0,0,0);
+     }
+}
 
 * {
     border: 0;
@@ -147,9 +167,58 @@ body {
 #sidebar-menu a:hover::after {
     opacity: 1;
 }
+.login-empresa{
+    display: none;
+   position: relative;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+    transition: bottom 1s ease;
+    background-color: var(--default-grey);
+}
 
-#login-menu,
-#register-menu {
+.login-empresa.abrir{
+    display: flex;
+}
+
+.abrir .emp{
+    animation: abrirLogin;
+}
+.emp{ 
+    width: 45% ;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, 200%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 2;
+    transition: bottom 1s ease;
+    background-color: var(--default-grey);
+    color: var(--white);
+    border-radius: 30px;
+
+}
+.emp form{
+    display: flex;
+    width: 80%;
+    flex-direction: column;
+    gap: 10px;
+    
+}
+.emp form input{
+    height: 2rem;
+    border-bottom: 2px solid var(--default-purple);
+    font-size: 1.5rem;
+    color: var(--white);
+    background-color: transparent;
+}
+.emp form input:focus{
+    outline: none;
+}
+#login-menu, #register-menu{
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -198,8 +267,7 @@ body {
     font-size: 1rem;
 }
 
-#login-menu form input,
-#register-menu form input {
+#login-menu form input, #register-menu form input{
     height: 2rem;
     border-bottom: 2px solid var(--default-purple);
     font-size: 1.5rem;
@@ -212,8 +280,7 @@ body {
     outline: none;
 }
 
-#login-menu .buttons,
-#register-menu .buttons {
+#login-menu .buttons, #register-menu .buttons, .emp .buttons{ 
     display: flex;
     flex-direction: column;
     align-self: flex-start;

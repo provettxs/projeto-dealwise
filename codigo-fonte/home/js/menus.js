@@ -5,6 +5,7 @@ const loginRedirect = document.getElementById("login-redirect");
 const registerRedirect = document.getElementById("register-redirect");
 const loginButton = document.getElementById("login-btn");
 const passwordButton = document.getElementById("show-password");
+const empresa = document.getElementById('login-empresa')
 
 
 function isMenuOpen() {
@@ -77,3 +78,12 @@ passwordButton.addEventListener("click", (event) => {
   }
 
 });
+function loginEmpresa(){
+    empresa.classList.add('abrir');
+    empresa.addEventListener('click', (e) => {
+        if(e.target.id == 'login-empresa'){
+            empresa.classList.remove('abrir');
+            }
+        }
+    )
+     }
