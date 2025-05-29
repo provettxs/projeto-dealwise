@@ -13,6 +13,11 @@
     height: 375px;
 }
 
+#business-menu {
+    width: 450px;
+    height: 325px;
+}
+
 #login-menu h1, #register-menu h1 {
     margin: 2rem 0;
 }

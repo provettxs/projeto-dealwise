@@ -37,31 +37,17 @@
         <button><i class="fi fi-sr-star"></i>Favoritos</button>
         <button><i class="fi fi-sr-comment-alt"></i>Suporte</button>
         <hr>
-        
-        <button  id="login-empresa-btn" onclick="loginEmpresa()"><i class="fi fi-sr-building"></i>Área de anunciante </button>
+        <button id="business-btn"><i class="fi fi-sr-building"></i>Área de anunciante</button>
         <hr>
         <button id="login-btn"><i class="fi fi-sr-sign-in-alt"></i>Entrar</button>
     </div>
-      <div id="login-empresa" class="login-empresa">
-           
-            <div class="emp">
-                 <h1>Área de Anunciante</h1>
-                <form action="#">
-                    <input class="name-input" placeholder="email corporativo" maxlength="15" type="text">
-                <input class="password-input" placeholder="Senha" maxlength="15" type="password">
-                </form>
-                <div class="buttons">
-                    <button>Acessar</button>
-                    <button>Não tem uma conta?</button>
-                </div>
-            </div>
-        </div>    
+
     <div id="login-menu">
         <h1>Entrar</h1>
         <form action="">
             <div class="icons">
                 <i class="fi fi-sr-user"></i>
-                <i id="show-password" class="fi fi-sr-lock"></i>
+                <i class="show-password fi fi-sr-lock"></i>
             </div>
             <input class="name-input" placeholder="Nome de usuário" maxlength="15" type="text">
             <input class="password-input" placeholder="Senha" maxlength="15" type="password">
@@ -90,11 +76,26 @@
         </div>
     </div>
 
+    <div id="business-menu">
+        <h1>Entrar</h1>
+        <form action="">
+            <div class="icons">
+                <i class="fi fi-sr-user"></i>
+                <i class="show-password fi fi-sr-lock"></i>
+            </div>
+            <input class="name-input" placeholder="CNPJ" maxlength="15" type="text">
+            <input class="password-input" placeholder="Senha" maxlength="15" type="password">
+        </form>
+        <div class="buttons">
+            <button id="access-btn">Acessar</button>
+            <button id="register-redirect">Não tem uma conta?</button>
+        </div>
+    </div>
+
     <div id="overlay"></div>
 
     <header>
-        <button onclick="location.reload();"><img class="logo" src="./img/standard_logo.png" alt="logo"
-                draggable="false"></button>
+        <button onclick="location.reload();"><img class="logo" src="./img/standard_logo.png" alt="logo" draggable="false"></button>
         <button class="scroll-btn" onclick="scrollToElement('.search')">Buscar</button>
         <button class="scroll-btn" onclick="scrollToElement('.products')">Produtos</button>
         <button class="scroll-btn" onclick="scrollToElement('.about')">Sobre</button>

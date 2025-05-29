@@ -146,58 +146,10 @@ body {
 #sidebar-menu a:hover::after {
     opacity: 1;
 }
-.login-empresa{
-    display: none;
-   position: relative;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    z-index: 2;
-    transition: bottom 1s ease;
-    background-color: var(--default-grey);
-}
 
-.login-empresa.abrir{
-    display: flex;
-}
-
-.abrir .emp{
-    animation: abrirLogin;
-}
-.emp{ 
-    width: 45% ;
-    position: absolute;
-    left: 50%;
-    top: 50%;
-    transform: translate(-50%, 200%);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    z-index: 2;
-    transition: bottom 1s ease;
-    background-color: var(--default-grey);
-    color: var(--white);
-    border-radius: 30px;
-
-}
-.emp form{
-    display: flex;
-    width: 80%;
-    flex-direction: column;
-    gap: 10px;
-    
-}
-.emp form input{
-    height: 2rem;
-    border-bottom: 2px solid var(--default-purple);
-    font-size: 1.5rem;
-    color: var(--white);
-    background-color: transparent;
-}
-.emp form input:focus{
-    outline: none;
-}
-#login-menu, #register-menu{
+#login-menu,
+#register-menu,
+#business-menu {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -213,18 +165,21 @@ body {
 }
 
 #login-menu.show,
-#register-menu.show {
+#register-menu.show,
+#business-menu.show {
     bottom: 50%;
     transform: translate(-50%, 50%);
 }
 
 #login-menu h1,
-#register-menu h1 {
+#register-menu h1,
+#business-menu h1 {
     font-size: 2.5rem;
 }
 
 #login-menu form,
-#register-menu form {
+#register-menu form,
+#business-menu form {
     display: flex;
     width: 80%;
     flex-direction: column;
@@ -232,7 +187,8 @@ body {
 }
 
 #login-menu form .icons,
-#register-menu form .icons {
+#register-menu form .icons,
+#business-menu form .icons {
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
@@ -242,11 +198,14 @@ body {
 }
 
 #login-menu form .icons .fi,
-#register-menu form .icons .fi {
+#register-menu form .icons .fi,
+#business-menu form .icons .fi {
     font-size: 1rem;
 }
 
-#login-menu form input, #register-menu form input{
+#login-menu form input,
+#register-menu form input,
+#business-menu form input {
     height: 2rem;
     border-bottom: 2px solid var(--default-purple);
     font-size: 1.5rem;
@@ -255,11 +214,14 @@ body {
 }
 
 #login-menu form input:focus,
-#register-menu form input:focus {
+#register-menu form input:focus,
+#business-menu form input:focus {
     outline: none;
 }
 
-#login-menu .buttons, #register-menu .buttons, .emp .buttons{ 
+#login-menu .buttons,
+#register-menu .buttons,
+#business-menu .buttons { 
     display: flex;
     flex-direction: column;
     align-self: flex-start;
