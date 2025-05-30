@@ -465,7 +465,7 @@ main .search .search-bar:focus {
     max-width: 1400px;
     margin: 2rem auto 0;
     padding: 0 1rem;
-    display: none; /* Adicione esta linha para esconder inicialmente */
+    display: none;
 }
 
 /* Mostrar container quando houver pesquisa */
@@ -598,7 +598,7 @@ body.search-active .category-section {
     }
 }
 
-/* (Produtos) Reset e estilos globais */
+/* (Produtos/Products) Reset e estilos globais */
 * {
     margin: 0;
     padding: 0;
@@ -663,7 +663,7 @@ body {
 }
 
 .verified-icon {
-    color: #1DA1F2; /* Azul do Twitter para o verificado */
+    color: #1DA1F2;
     font-size: 0.9rem;
 }
 
