@@ -1,195 +1,306 @@
 localStorage.setItem("products", JSON.stringify([
 
     {
-        "label": "Acer Aspire 15",
-        "price": 3068.07,
-        "tags": ["notebook", "acer"],
-        "image_url": "https://a-static.mlcdn.com.br/800x560/notebook-acer-aspire-15-a15-51m-56kr-intel-ci5-13420h-16gb-512gb-ssd-fhd-15-6/aceroficial/1353/c55c788a988493ff49406f3797cb5df3.jpeg",
-        "url": "https://www.magazineluiza.com.br/notebook-acer-aspire-15-a15-51m-56kr-intel-ci5-13420h-16gb-512gb-ssd-fhd-15-6/p/kegh7k640g/in/nota/?&seller_id=aceroficial&utm_source=google&utm_medium=cpc&utm_term=76948&utm_campaign=google_eco_per_ven_pla_tc_sor_3p_in-a&utm_content=&partner_id=76948&gclsrc=aw.ds&gad_source=4&gad_campaignid=21523949962&gbraid=0AAAAAD4zZmRXmfDUUoSoajO3drSzvwf63&gclid=Cj0KCQjwoNzABhDbARIsALfY8VNNW-5Lio9JGAz8SgEZzhCOJq1m25N2-dp6nX07bkLYGqU9k-HUmJoaAt7iEALw_wcB"
+        "label": "HP G9",
+        "price": 2799.00,
+        "tags": ["notebook", "hp"],
+        "image_url": "https://m.media-amazon.com/images/I/617ASXJWX2L._AC_SL1500_.jpg",
+        "url": "https://www.amazon.com.br/Notebook-HP-Intel-Core-Gera%C3%A7%C3%A3o/dp/B0DP3DM5YK/ref=sr_1_3?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=11X9LSQMEGLV7&dib=eyJ2IjoiMSJ9.lLmY4tMI0EGl6tcCLArCgLZwWUZWBJ_Zas-P1f-H2PjPI9bWB8aLaqQyScmPw9_1gQVCtxOle9ZM_8KG03me9zwZvFnXzXqfF99cuptEvUR2oVu_ZwQGtIKYnv6Slk_y5hjbDoT1ryU9U_6Vd6KGe2gfqOpGkXG5CNKdDDMnKXJa-G5OCTDktLDmU4VU-bmvM7_2OseCsBFWFJWQDlPyYSScpzeoDgNYxeThCjVYNt2HLLNNg3IQokWMtjmad_rWx1-zaaZEk1_eLjvxFm0athohn6YEiXoMCkhmJ3h2faI.ucA-pcdkWXInjLBpqIDaO5JI-JOYAY1zM2t9Bf7ojJs&dib_tag=se&keywords=Notebook+HP+G9&qid=1745360074&sprefix=%2Caps%2C752&sr=8-3&ufe=app_do%3Aamzn1.fos.25548f35-0de7-44b3-b28e-0f56f3f96147"
     },
     {
-        "label": "Acer Aspire 3",
-        "price": 2445.41,
-        "tags": ["notebook", "acer"],
-        "image_url": "https://a-static.mlcdn.com.br/800x560/notebook-acer-aspire-3-intel-core-i3-n305-8gb-256gb-ssd-linux-tela-156-a315-510p-320b/esh0p/1859/dff4c00c6c4bb1f7016c886324839feb.jpeg",
-        "url": "https://www.magazineluiza.com.br/notebook-acer-aspire-3-intel-core-i3-n305-8gb-256gb-ssd-linux-tela-156-a315-510p-320b/p/jbf4efcf3h/in/nota/?seller_id=esh0p"
-    },
-    {
-        "label": "Acer Nitro V15",
-        "price": 4899.00,
-        "tags": ["notebook", "acer"],
-        "image_url": "https://a-static.mlcdn.com.br/800x560/notebook-gamer-acer-nitro-v15-intel-core-i5-13420h-8gb-ram-geforce-rtx-3050-ssd-512gb-15-6-fhd-ips-144hz-windows-11-preto-anv15-51-58az/kabum/564916/557181160f2798fe56d5a8327ecf4cac.jpeg",
-        "url": "https://www.magazineluiza.com.br/notebook-gamer-acer-nitro-v15-intel-core-i5-13420h-8gb-ram-geforce-rtx-3050-ssd-512gb-15-6-fhd-ips-144hz-windows-11-preto-anv15-51-58az/p/kf5fk3h1ah/in/nota/"
-    },
-    {
-        "label": "Lenovo IdeaPad 1",
-        "price": 2463.12,
+        "label": "Lenovo IdeaPad 1i",
+        "price": 3198.00,
         "tags": ["notebook", "lenovo"],
-        "image_url": "https://a-static.mlcdn.com.br/800x560/notebook-lenovo-ideapad-1-r5-7520u-8gb-512gb-ssd-linux-15-6-82x5s00500-cloud-grey/lenovooficial/82x5s00500/9722d8b031557a913942ca883e9a4f67.jpeg",
-        "url": "https://www.magazineluiza.com.br/notebook-lenovo-ideapad-1-r5-7520u-8gb-512gb-ssd-linux-15-6-82x5s00500-cloud-grey/p/eb9d4b0ga0/in/leip/"
+        "image_url": "https://m.media-amazon.com/images/I/51Ri6f37FRL._AC_SL1000_.jpg",
+        "url": "https://www.amazon.com.br/Notebook-Lenovo-Ideapad-i5-1235U-512GB/dp/B0CK3R8JYG/ref=sr_1_3?crid=2Q3SCA6UX0DL7&dib=eyJ2IjoiMSJ9.Rt-ohGM_gwHnEiQmeEpl7CXdCB_fXCZ3nja1C927l973DvdJErDJq-XSjVTB8iGWpALGGrYCvl38D6EGkOrX8HUA3vYjTSJ_pQsD42Amcwd-8tSDotsviPlm48r7MAvv_ouvfsGmR-G2peaV0ek2uT2JhFUmLmYdbkWGsy_BDqC-53ExJWPgLRQWlBivlSBfTnanygOkZAjeTNFPCWAAKp7enTSOwlHk4ZJiuIS60Qxft6wZl94ffqu1PC6GiQ9nfiBMsU2DEKXbwXN4X6SUoE_EUDMFXJUeATkXXk0WHRc._Se0iXFyCT23avbOLGfgBpPnTxJgQVhcKxJXfPS6IFw&dib_tag=se&keywords=lenovo+ideapad+1i&qid=1745360184&sprefix=Lenovo+IdeaPad%2Caps%2C419&sr=8-3&ufe=app_do%3Aamzn1.fos.a492fd4a-f54d-4e8d-8c31-35e0a04ce61e"
     },
     {
-        "label": "Camisa do Vasco",
-        "price": 265.99,
-        "tags": ["camisa", "esportivo"],
-        "image_url": "https://static.netshoes.com.br/produtos/camisa-vasco-i-2425-jogador-kappa-masculina/26/D24-6176-026/D24-6176-026_zoom1.jpg?ts=1713200261&ims=1088x",
-        "url": "https://www.netshoes.com.br/p/camisa-vasco-i-2425-jogador-kappa-masculina-preto+branco-D24-6176-026?campaign=gglepqpla&selected=D24-6176-026-02&gad_source=1&gad_campaignid=16459138528&gbraid=0AAAAADje7YZ83SymaL-ywb8K9A0zH_PBX&gclid=Cj0KCQjwoNzABhDbARIsALfY8VP_RoAFO46UVm8rSa_m86jlnN9SFd5-4aP2vZ0NcKzQoZYzvy7DMBoaAj11EALw_wcB&gclsrc=aw.ds"
+        "label": "Acer Aspire 5",
+        "price": 3499.00,
+        "tags": ["notebook", "acer"],
+        "image_url": "https://m.media-amazon.com/images/I/51ewKqi755L._AC_SL1100_.jpg",
+        "url": "https://www.amazon.com.br/Notebook-Aspire-Ryzen-5500U-Windows/dp/B0DHW5TQNS/ref=sr_1_3?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=2EPSZPHSN5UXU&dib=eyJ2IjoiMSJ9.Sh27roEA5xO_QEVBMB12IL-UYW9hiHWowBC-lMf0iIFQhIj8lU1vQjgvNd8HICW5wQvmKD4_XCNfdAPibMmoBs3F_LB5FEWDWmrlUD7YhGbIZiO_WqZtHM7FaNihuHStv4Jtd1Mgob7TIizC5y_38IeJG_4oJvJweQYtjIHECp52sTCBD9eYZwwXnTJV0M34BePyMzx2dFMcTY96BrzB_ntiyMN076sTkXiMfaxMF4KcDlxOUgi_GDhQsFOc8JKkROqAYFg-SiMpAAsuiA-nyPOuJ90P1r9yBAXjWTKpZ8U.vHo8C7-cSPph6pfV2vnutXKIjFNcOB6HPHIA2-xEcnc&dib_tag=se&keywords=Acer+Aspire+5&qid=1745360328&sprefix=acer+aspire+5%2Caps%2C388&sr=8-3&ufe=app_do%3Aamzn1.fos.25548f35-0de7-44b3-b28e-0f56f3f96147"
     },
     {
-        "label": "Camisa JavaScript",
-        "price": 56.99,
-        "tags": ["camisa"],
-        "image_url": "https://http2.mlstatic.com/D_NQ_NP_2X_807126-MLB73129935121_112023-F-camiseta-programador-javascript-developer-pandesivo.webp",
-        "url": "https://produto.mercadolivre.com.br/MLB-2631121280-camiseta-programador-javascript-developer-pandesivo-_JM?matt_tool=65726776&matt_internal_campaign_id=&matt_word=&matt_source=google&matt_campaign_id=21817993345&matt_ad_group_id=168458186866&matt_match_type=&matt_network=g&matt_device=c&matt_creative=717401467184&matt_keyword=&matt_ad_position=&matt_ad_type=pla&matt_merchant_id=621041097&matt_product_id=MLB2631121280-174470079434&matt_product_partition_id=613677686816&matt_target_id=pla-613677686816&cq_src=google_ads&cq_cmp=21817993345&cq_net=g&cq_plt=gp&cq_med=pla&gad_source=4&gad_campaignid=21817993345&gbraid=0AAAAAD93qcCBIZf6qqA-lgWUIE8V23p_G&gclid=Cj0KCQjwoNzABhDbARIsALfY8VNQXeZ8CfyynZYoraIqPiCi_K8VVpM6T_Ze39jhwEhyWmgW9Du51bMaAoRLEALw_wcB"
+        "label": "Mochila de Viagem",
+        "price": 142.90,
+        "tags": ["mochila", "viagem"],
+        "image_url": "https://a-static.mlcdn.com.br/800x560/mochila-bolsa-masculina-feminina-notebook-bolso-antifurto-cadeado-na-lateral-alto-padrao-e-com-saida-usb-trabalho-faculdade-escolar-viagem-dia-a-dia-aco/criscompany/2104cadeadopreto/aa0ff3527a75844b059172d4ccac74e8.jpeg",
+        "url": "https://www.magazineluiza.com.br/mochila-bolsa-masculina-feminina-notebook-bolso-antifurto-cadeado-na-lateral-alto-padrao-e-com-saida-usb-trabalho-faculdade-escolar-viagem-dia-a-dia-aco/p/ja572168b4/pa/pmch/"
     },
     {
-        "label": "Camisa branca",
-        "price": 24.99,
-        "tags": ["camisa"],
-        "image_url": "https://m.media-amazon.com/images/I/41DFxwp33oL._AC_SX679_.jpg",
-        "url": "https://www.amazon.com.br/Camiseta-Masculina-Algod%C3%A3o-Premium-B%C3%A1sicas/dp/B0D4C7ZFRH/ref=asc_df_B0D4C7ZFRH?mcid=1182b206e35b331a983042552070e2ac&tag=googleshopp00-20&linkCode=df0&hvadid=713646718495&hvpos=&hvnetw=g&hvrand=543478321415565368&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9101180&hvtargid=pla-2387960975994&language=pt_BR&gad_source=4&th=1&psc=1"
+        "label": "Mochila Nike",
+        "price": 208.99,
+        "tags": ["mochila", "nike"],
+        "image_url": "https://static.netshoes.com.br/produtos/mochila-nike-elemental/26/2IC-3596-026/2IC-3596-026_zoom1.jpg?ts=1625684414&ims=1088x",
+        "url": "https://www.netshoes.com.br/p/mochila-nike-elemental-preto+branco-2IC-3596-026?campaign=gglepqpla,afil_rakuten&selected=2IC-3596-026-01&af_sub1=43984&pid=rakuten_int&af_channel=Affiliates&af_media_type=web&af_adset_id=43984&af_sub_siteID=PqGoi0DnEyQ-Dy9LF30lp5BeUGzNhRzKMw&af_click_lookback=7d&clickid=PqGoi0DnEyQ-Dy9LF30lp5BeUGzNhRzKMw&is_retargeting=true&utm_source=me-s_pgit__&utm_medium=post&utm_campaign=me-s_pgit-_-tnfild__tca___-_-post-_-_var_me_pgit_%3A%3AN3T%3AAF-PG-00-00-00-TD-00-MAS-00%3AN3T%3A%3A_siteplug_&utm_term=PqGoi0DnEyQ-Dy9LF30lp5BeUGzNhRzKMw&utm_content=PqGoi0DnEyQ-Dy9LF30lp5BeUGzNhRzKMw&ranMID=43984&ranU1=b7e8a7799c5e366642266c7ac74c34b1%40bing.com%2Fshop&ranEAID=PqGoi0DnEyQ-Dy9LF30lp5BeUGzNhRzKMw&ranSiteID=PqGoi0DnEyQ-Dy9LF30lp5BeUGzNhRzKMw"
     },
     {
-        "label": "Camisa tanquinho",
-        "price": 54.99,
-        "tags": ["camisa"],
-        "image_url": "https://http2.mlstatic.com/D_NQ_NP_2X_684378-MLB72036744356_102023-F-camisa-camiseta-barriguinha-tanquinho-corpo-sarado-musculo.webp",
-        "url": "https://produto.mercadolivre.com.br/MLB-4097067710-camisa-camiseta-barriguinha-tanquinho-corpo-sarado-musculo-_JM?matt_tool=18956390&utm_source=google_shopping&utm_medium=organic&attributes=COLOR_SECONDARY_COLOR%3AMDAx%2CSIZE%3AR0c%3D"
+        "label": "Mochila Adidas",
+        "price": 123.49,
+        "tags": ["mochila", "adidas"],
+        "image_url": "https://a-static.mlcdn.com.br/1500x1500/mochila-adidas-linear-backpack-18-5l/netshoes/fba-3795-026-01/2bbaa1c19c51ee1d643860187a8bc9f2.jpeg",
+        "url": "https://www.magazineluiza.com.br/mochila-adidas-linear-backpack-18-5l/p/def3k195g9/md/mhcl/"
     },
     {
-        "label": "Galaxy A06",
-        "price": 656.10,
-        "tags": ["smartphone", "samsung"],
-        "image_url": "https://a-static.mlcdn.com.br/800x560/smartphone-samsung-galaxy-a06-128gb-4gb-ram-azul-escuro-67-cam-dupla-selfie-8mp/magazineluiza/238657700/fca7f701abc03293954ba82835473323.jpg",
-        "url": "https://www.magazineluiza.com.br/smartphone-samsung-galaxy-a06-128gb-4gb-ram-azul-escuro-67-cam-dupla-selfie-8mp/p/238657700/te/ga06/?&seller_id=magazineluiza&utm_source=google&utm_medium=cpc&utm_term=78979&utm_campaign=google_eco_per_ven_pla_mob_sor_1p_te-top-marcas&utm_content=&partner_id=78979&gclsrc=aw.ds&gad_source=4&gad_campaignid=22228607269&gbraid=0AAAAAD4zZmQ7GZQ_51VsQQNwXm9S_tD7W&gclid=Cj0KCQjwoNzABhDbARIsALfY8VPJMVqxfs3cvksxcrgjjmVwQpTjyBT6p7JbCXkubRgRXxItadUVGNEaAoXJEALw_wcB"
+        "label": "Camiseta Mizuno",
+        "price": 49.99,
+        "tags": ["camisa", "camiseta", "mizuno"],
+        "image_url": "https://static.netshoes.com.br/produtos/camiseta-mizuno-energy-masculina/06/2FU-7757-006/2FU-7757-006_zoom1.jpg?ts=1695612829&ims=1088x",
+        "url": "https://www.netshoes.com.br/p/camiseta-mizuno-energy-masculina-2FU-7757-006?originList=camisa%20mizuno"
     },
     {
-        "label": "Moto G84",
-        "price": 1349.10,
-        "tags": ["smartphone", "motorola"],
-        "image_url": "https://m.media-amazon.com/images/I/51vjQLRYFzL._AC_SX679_.jpg",
-        "url": "https://www.amazon.com.br/Smartphone-Moto-G84-256GB-Grafite/dp/B0CGVYYF4K/ref=asc_df_B0CGVYYF4K?mcid=abf8f8898a6e37d09619ac0aaa8acdfe&tag=googleshopp00-20&linkCode=df0&hvadid=709964503151&hvpos=&hvnetw=g&hvrand=9424224616633003917&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9101180&hvtargid=pla-2248457612097&language=pt_BR&gad_source=4&th=1"
+        "label": "Calça Jeans Hering",
+        "price": 199.99,
+        "tags": ["calça", "hering", "jeans"],
+        "image_url": "https://static.netshoes.com.br/produtos/calca-jeans-hering-slim-masculina/42/9NC-4407-342/9NC-4407-342_zoom2.jpg?ts=1728926908&ims=1088x",
+        "url": "https://www.netshoes.com.br/p/calca-jeans-hering-slim-masculina-9NC-4407-342?originList=cal%C3%A7a%20jeans%20hering"
     },
     {
-        "label": "Iphone 12",
-        "price": 2690.00,
-        "tags": ["smartphone", "apple"],
-        "image_url": "https://http2.mlstatic.com/D_NQ_NP_2X_760492-MLU69496071589_052023-F.webp",
-        "url": "https://www.mercadolivre.com.br/apple-iphone-12-128-gb-branco/p/MLB16163652?pdp_filters=item_id%3AMLB5369127780&from=gshop&matt_tool=53984452&matt_internal_campaign_id=&matt_word=&matt_source=google&matt_campaign_id=22117557774&matt_ad_group_id=168627997570&matt_match_type=&matt_network=g&matt_device=c&matt_creative=728942948127&matt_keyword=&matt_ad_position=&matt_ad_type=pla&matt_merchant_id=735098660&matt_product_id=MLB16163652-product&matt_product_partition_id=2387499719747&matt_target_id=pla-2387499719747&cq_src=google_ads&cq_cmp=22117557774&cq_net=g&cq_plt=gp&cq_med=pla&gad_source=4&gad_campaignid=22117557774&gbraid=0AAAAAD93qcCrIGZ8b4rmfV2wMW4vxse-F&gclid=Cj0KCQjwoNzABhDbARIsALfY8VPJDhVYbrfhkc_zceXNHJcQm7FzbS56lokK7x3dnopkikxtPiqLdkAaAjJ0EALw_wcB"
-    },
-    {
-        "label": "Galaxy S24 FE",
-        "price": 2699.00,
-        "tags": ["smartphone", "samsung"],
-        "image_url": "https://imgs.casasbahia.com.br/55068809/1g.jpg",
-        "url": "https://www.casasbahia.com.br/smartphone-samsung-galaxy-s24-fe-5g-grafite-128gb-8gb-ram-galaxy-ai-camera-traseira-50mp-tela-6-7-60-120hz-ip68-e-processador-exynos-2400e/p/55068809?utm_medium=Cpc&utm_source=google_freelisting&IdSku=55068809&idLojista=10037&tipoLojista=1P&srsltid=AfmBOor1NVNm2lp05zgXHVjs7-50o4G_7eAv7HEFs6nVAlZhGFXz5gSg8no"
+        "label": "Kit Moletom e Calça Free Fire",
+        "price": 149.90,
+        "tags": ["moletom", "calça", "freefire"],
+        "image_url": "https://m.media-amazon.com/images/I/5186H0UeD+L._AC_SX569_.jpg",
+        "url": "https://www.amazon.com.br/Moletom-Canguru-Unissex-Freefire-Cal%C3%A7a/dp/B08WJKTSFH/ref=sr_1_1?adgrpid=1147890797869978&dib=eyJ2IjoiMSJ9.uWU4UWRQmljLirMhSmyx3ywM3wSbsPmErk5NjfilZcIcGtFZYgHZRnbzzoRwKeWlGwZQMgekXBk9gmIZACFAO0gEEzpPeC_ssR2hwLC-1LbF9bVztgKi4Bxb8hOw7nDfuayl2coTGVLcFPKH8xEJMzREEaqVAsM0-7PBUFwMzsOqvyBsFgwNtxHsKAZSGT8_sv4kwI86b60zoQVxAU2Y1-eNmrdvVACNza4x09YSDCe-ChZK4gt0SvP2Azqi3ipVUvo0q0ioaq_uaY7lpzdfLGaC8V306B8gvJzU8b_5sdw.IBlkKVNBaUY1qIm2DKbO3qNNAJaj1ZxJjDaG9tn59U0&dib_tag=se&hvadid=71743340877711&hvbmt=be&hvdev=c&hvlocphy=147632&hvnetw=o&hvqmt=e&hvtargid=kwd-71743690262456%3Aloc-20&hydadcr=5627_13210340&keywords=moletom+free+fire&mcid=552ba79a38d2337e9ae7409237187b7f&qid=1745360688&sr=8-1&ufe=app_do%3Aamzn1.fos.6d798eae-cadf-45de-946a-f477d47705b9"
     }
-])
-);
+]));
 
 
-document.addEventListener("DOMContentLoaded", function () {
-    const mainTags = ["notebook", "smartphone", "camisa"];
-    const productsContainer = document.querySelector("main .products");
+document.addEventListener('DOMContentLoaded', function() {
+    // Elementos do DOM
+    const priceSortSelect = document.getElementById('price-sort');
+    const filterFavoritesBtn = document.getElementById('filter-favorites');
+    const resetFiltersBtn = document.getElementById('reset-filters');
+    const categorySections = document.querySelectorAll('.category-section');
+    const container = document.querySelector('.container');
+    
+    // Guardar a estrutura original dos produtos
+    const originalProductPositions = new Map();
+    categorySections.forEach(section => {
+        const sectionId = section.querySelector('.category-title').textContent;
+        const products = Array.from(section.querySelectorAll('.product-card'));
+        originalProductPositions.set(sectionId, products);
+    });
+    
+    // Estado dos filtros
+    let filters = {
+        sortBy: '',
+        showFavorites: false
+    };
+    
+    // Inicializar botões de favorito e descrição
+    setupFavoriteButtons();
+    setupDescriptionButtons();
 
-    if (!productsContainer) return;
+    // Controle do menu de filtros
+    const filterToggle = document.querySelector('.filter-toggle');
+    const filtersOverlay = document.querySelector('.filters-overlay');
+    const closeFilters = document.querySelector('.close-filters');
 
-    const products = JSON.parse(localStorage.getItem("products")) || [];
-
-    function createProductBox(product) {
-        const productBox = document.createElement("div");
-        productBox.classList.add("product-box");
-        productBox.innerHTML = `
-            <img src="${product.image_url}" draggable="false" alt="${product.label}">
-            <h3>${product.label}</h3>
-            <div class="actions">
-                <a href="${product.url}" target="_blank">R$ ${product.price.toFixed(2).replace(".", ",")}</a>
-                <p><i class="fi fi-sr-star"></i></p>
-            </div>
-        `;
-        return productBox;
-    }
-
-    mainTags.forEach(tag => {
-        const filteredProducts = products.filter(product => product.tags.includes(tag));
-        if (filteredProducts.length === 0) return;
-
-        const section = document.createElement("div");
-        section.classList.add("section");
-
-        const sectionTitle = document.createElement("h2");
-        sectionTitle.textContent = tag.charAt(0).toUpperCase() + tag.slice(1) + "s";
-        section.appendChild(sectionTitle);
-
-        const boxContainer = document.createElement("div");
-        boxContainer.classList.add("box-container");
-
-        filteredProducts.forEach(product => {
-            const productBox = createProductBox(product);
-            boxContainer.appendChild(productBox);
-        });
-
-        section.appendChild(boxContainer);
-        productsContainer.appendChild(section);
+    filterToggle.addEventListener('click', function() {
+        filtersOverlay.classList.add('active');
     });
 
-   function showProductsByTag(tag) {
-        productsContainer.innerHTML = "";
+    closeFilters.addEventListener('click', function() {
+        filtersOverlay.classList.remove('active');
+    });
 
-        const filteredProducts = products.filter(product =>
-            product.tags.includes(tag.toLowerCase()) ||
-            product.label.toLowerCase().includes(tag.toLowerCase())
-        );
-
-        if (filteredProducts.length === 0) {
-            productsContainer.textContent = `Nenhum produto encontrado para "${tag}"`;
+    filtersOverlay.addEventListener('click', function(e) {
+        if (e.target === this) {
+            this.classList.remove('active');
+        }
+    });
+    
+    // Função para resetar completamente os filtros
+    function resetAllFilters() {
+        // Resetar estado
+        filters.sortBy = '';
+        filters.showFavorites = false;
+        
+        // Resetar UI
+        priceSortSelect.value = '';
+        filterFavoritesBtn.classList.remove('active');
+        
+        // Remover seção temporária se existir
+        const tempSection = document.querySelector('.temp-filter-section');
+        if (tempSection) {
+            tempSection.remove();
+        }
+        
+        // Restaurar produtos para suas posições originais
+        originalProductPositions.forEach((products, sectionId) => {
+            const section = Array.from(categorySections).find(s => 
+                s.querySelector('.category-title').textContent === sectionId
+            );
+            
+            if (section) {
+                const productsGrid = section.querySelector('.products-grid');
+                productsGrid.innerHTML = ''; // Limpar o grid
+                
+                // Adicionar cada produto de volta na sua seção original
+                products.forEach(product => {
+                    product.style.display = 'block'; // Garantir que está visível
+                    productsGrid.appendChild(product);
+                });
+            }
+        });
+        
+        // Mostrar todas as seções
+        categorySections.forEach(section => {
+            section.style.display = 'block';
+        });
+    }
+    
+    // Event listeners para filtros
+    priceSortSelect.addEventListener('change', function() {
+        filters.sortBy = this.value === 'Selecionar' ? '' : this.value;
+        applyFilters();
+    });
+    
+    filterFavoritesBtn.addEventListener('click', function() {
+        filters.showFavorites = !filters.showFavorites;
+        this.classList.toggle('active', filters.showFavorites);
+        applyFilters();
+    });
+    
+    resetFiltersBtn.addEventListener('click', resetAllFilters);
+    
+    // Função principal para aplicar filtros
+    function applyFilters() {
+        // Se não há filtros ativos, resetar
+        if (!filters.sortBy && !filters.showFavorites) {
+            resetAllFilters();
             return;
         }
 
-        const section = document.createElement("div");
-        section.classList.add("section");
-
-        const sectionTitle = document.createElement("h2");
-        sectionTitle.textContent = tag.charAt(0).toUpperCase() + tag.slice(1) + "s";
-        section.appendChild(sectionTitle);
-
-        const boxContainer = document.createElement("div");
-        boxContainer.classList.add("box-container");
-
-        filteredProducts.forEach(product => {
-            const productBox = createProductBox(product);
-            boxContainer.appendChild(productBox);
+        let allProducts = Array.from(document.querySelectorAll('.product-card'));
+        
+        // Filtrar favoritos se necessário
+        if (filters.showFavorites) {
+            allProducts = allProducts.filter(card => card.dataset.favorite === 'true');
+        }
+        
+        // Ordenar por preço se necessário
+        if (filters.sortBy) {
+            allProducts.sort((a, b) => {
+                const priceA = parsePrice(a.querySelector('.product-price').textContent);
+                const priceB = parsePrice(b.querySelector('.product-price').textContent);
+                return filters.sortBy === 'low-to-high' ? priceA - priceB : priceB - priceA;
+            });
+        }
+        
+        // Criar/atualizar seção temporária
+        let tempSection = document.querySelector('.temp-filter-section');
+        if (!tempSection) {
+            tempSection = document.createElement('section');
+            tempSection.className = 'category-section temp-filter-section';
+            const title = filters.showFavorites ? 'Favoritos' : 'Resultados da Busca';
+            tempSection.innerHTML = `<h2 class="category-title">${title}</h2><div class="products-grid"></div>`;
+            container.insertBefore(tempSection, container.firstChild);
+        }
+        
+        const tempGrid = tempSection.querySelector('.products-grid');
+        tempGrid.innerHTML = '';
+        
+        // Mover produtos filtrados para a seção temporária
+        allProducts.forEach(product => {
+            tempGrid.appendChild(product);
+            product.style.display = 'block';
         });
-
-        section.appendChild(boxContainer);
-        productsContainer.appendChild(section);
+        
+        // Esconder seções originais
+        categorySections.forEach(section => {
+            section.style.display = 'none';
+        });
+    }
+    
+    // Função auxiliar para converter preço para número
+    function parsePrice(priceString) {
+        return parseFloat(priceString.replace('R$', '').replace(/\./g, '').replace(',', '.'));
     }
 
-    const searchInput = document.getElementById("searchInput");
-    if (searchInput) {
-        searchInput.addEventListener("keydown", function (event) {
-            if (event.key === "Enter") {
-                event.preventDefault();
-                const tag = searchInput.value.trim();
-                if (tag) {
-                    showProductsByTag(tag);
-                }
+    // Configurar botões de favorito
+    function setupFavoriteButtons() {
+        document.querySelectorAll('.favorite-btn').forEach(btn => {
+            // Verificar se já está favoritado
+            const productCard = btn.closest('.product-card');
+            const isFavorite = productCard.dataset.favorite === 'true';
+            
+            // Atualizar ícone inicial
+            const icon = btn.querySelector('i');
+            if (isFavorite) {
+                icon.classList.remove('far');
+                icon.classList.add('fas');
+            } else {
+                icon.classList.remove('fas');
+                icon.classList.add('far');
             }
+
+            // Adicionar evento de clique
+            btn.addEventListener('click', function() {
+                const icon = this.querySelector('i');
+                const productCard = this.closest('.product-card');
+                
+                if (icon.classList.contains('far')) {
+                    // Tornar favorito
+                    icon.classList.remove('far');
+                    icon.classList.add('fas');
+                    productCard.dataset.favorite = 'true';
+                } else {
+                    // Remover favorito
+                    icon.classList.remove('fas');
+                    icon.classList.add('far');
+                    productCard.dataset.favorite = 'false';
+                }
+                
+                // Se o filtro de favoritos estiver ativo, atualizar a exibição
+                if (filters.showFavorites) {
+                    applyFilters();
+                }
+            });
         });
     }
-});
 
-function searchProducts(query) {
-    const products = JSON.parse(localStorage.getItem("products")) || [];
-    query = query.toLowerCase().trim();
-
-    if (!query) return products;
-
-    return products.filter(product =>
-        product.label.toLowerCase().includes(query) ||
-        product.tags.some(tag => tag.toLowerCase().includes(query))
-    );
+    // Configurar botões de descrição expandida
+function setupDescriptionButtons() {
+    document.querySelectorAll('.read-more-btn').forEach(button => {
+        button.addEventListener('click', function() {
+            const productCard = this.closest('.product-card');
+            let expandedText = productCard.querySelector('.description-expanded');
+            
+            // Se não existir, cria o elemento
+            if (!expandedText) {
+                expandedText = document.createElement('div');
+                expandedText.className = 'description-expanded';
+                
+                // Determinar a empresa baseada no produto
+                let empresa = '';
+                const productName = productCard.querySelector('.product-name').textContent;
+                
+                if (productName.includes('HP')) empresa = 'Amazon';
+                else if (productName.includes('Lenovo')) empresa = 'Amazon';
+                else if (productName.includes('Acer')) empresa = 'Amazon';
+                else if (productName.includes('Nike')) empresa = 'Nike';
+                else if (productName.includes('Adidas')) empresa = 'Magazine Luiza';
+                else if (productName.includes('Mizuno')) empresa = 'Netshoes';
+                else if (productName.includes('Hering')) empresa = 'Netshoes';
+                else if (productName.includes('Free Fire')) empresa = 'Amazon';
+                else empresa = 'Magazine Luiza';
+                
+                expandedText.innerHTML = `
+                    <div class="company-info">
+                        <span>Produto por ${empresa}</span>
+                        <i class="fas fa-check-circle verified-icon"></i>
+                    </div>
+                `;
+                
+                productCard.insertBefore(expandedText, productCard.querySelector('.product-price'));
+            }
+            
+            // Alternar visibilidade
+            expandedText.style.display = expandedText.style.display === 'flex' ? 'none' : 'flex';
+            this.classList.toggle('expanded');
+        });
+    });
 }
-
-const results = searchProducts("acer");
-console.log(results);
+});
