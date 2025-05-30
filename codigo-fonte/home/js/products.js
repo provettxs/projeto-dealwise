@@ -1,5 +1,3 @@
-localStorage.removeItem("users");
-
 localStorage.setItem("products", JSON.stringify([
 
     {
@@ -89,81 +87,109 @@ localStorage.setItem("products", JSON.stringify([
 ])
 );
 
+
 document.addEventListener("DOMContentLoaded", function () {
-
     const mainTags = ["notebook", "smartphone", "camisa"];
-    const selectedTags = [];
-
     const productsContainer = document.querySelector("main .products");
 
-    for (let i = 0; i < mainTags.length;) {
-
-        let randomTag = mainTags[Math.floor(Math.random() * mainTags.length)];
-
-        if (!selectedTags.includes(randomTag)) {
-            selectedTags.push(randomTag);
-            i++;
-        }
-
-    }
+    if (!productsContainer) return;
 
     const products = JSON.parse(localStorage.getItem("products")) || [];
 
-    selectedTags.forEach(tag => {
+    function createProductBox(product) {
+        const productBox = document.createElement("div");
+        productBox.classList.add("product-box");
+        productBox.innerHTML = `
+            <img src="${product.image_url}" draggable="false" alt="${product.label}">
+            <h3>${product.label}</h3>
+            <div class="actions">
+                <a href="${product.url}" target="_blank">R$ ${product.price.toFixed(2).replace(".", ",")}</a>
+                <p><i class="fi fi-sr-star"></i></p>
+            </div>
+        `;
+        return productBox;
+    }
 
-        let filteredProducts = products.filter(product =>
-            product.tags.includes(tag)
-        );
+    mainTags.forEach(tag => {
+        const filteredProducts = products.filter(product => product.tags.includes(tag));
+        if (filteredProducts.length === 0) return;
 
-        let section = document.createElement("div");
+        const section = document.createElement("div");
         section.classList.add("section");
 
-        productsContainer.appendChild(section);
-    
-        let sectionTitle = document.createElement("h2");
-        sectionTitle.textContent = tag.charAt(0).toUpperCase() + tag.slice(1).toLowerCase() + "s";
-        section.appendChild(sectionTitle);       
+        const sectionTitle = document.createElement("h2");
+        sectionTitle.textContent = tag.charAt(0).toUpperCase() + tag.slice(1) + "s";
+        section.appendChild(sectionTitle);
 
-        let boxContainer = document.createElement("div");
+        const boxContainer = document.createElement("div");
         boxContainer.classList.add("box-container");
-        section.appendChild(boxContainer);
 
         filteredProducts.forEach(product => {
-
-            let productBox = document.createElement("div");
-            productBox.classList.add("product-box");
-
-            productBox.innerHTML = `
-                <img src="${product.image_url}" draggable="false">
-                <h3>${product.label}</h3>
-                <div class="actions">
-                    <a href="${product.url}" target="_blank">R$ ${product.price.toFixed(2).replace(".", ",")}</a>
-                    <p><i class="fi fi-sr-star"></i></p>
-                </div>
-                `;
-
+            const productBox = createProductBox(product);
             boxContainer.appendChild(productBox);
+        });
 
-        })
+        section.appendChild(boxContainer);
+        productsContainer.appendChild(section);
+    });
 
-    })
+   function showProductsByTag(tag) {
+        productsContainer.innerHTML = "";
 
+        const filteredProducts = products.filter(product =>
+            product.tags.includes(tag.toLowerCase()) ||
+            product.label.toLowerCase().includes(tag.toLowerCase())
+        );
+
+        if (filteredProducts.length === 0) {
+            productsContainer.textContent = `Nenhum produto encontrado para "${tag}"`;
+            return;
+        }
+
+        const section = document.createElement("div");
+        section.classList.add("section");
+
+        const sectionTitle = document.createElement("h2");
+        sectionTitle.textContent = tag.charAt(0).toUpperCase() + tag.slice(1) + "s";
+        section.appendChild(sectionTitle);
+
+        const boxContainer = document.createElement("div");
+        boxContainer.classList.add("box-container");
+
+        filteredProducts.forEach(product => {
+            const productBox = createProductBox(product);
+            boxContainer.appendChild(productBox);
+        });
+
+        section.appendChild(boxContainer);
+        productsContainer.appendChild(section);
+    }
+
+    const searchInput = document.getElementById("searchInput");
+    if (searchInput) {
+        searchInput.addEventListener("keydown", function (event) {
+            if (event.key === "Enter") {
+                event.preventDefault();
+                const tag = searchInput.value.trim();
+                if (tag) {
+                    showProductsByTag(tag);
+                }
+            }
+        });
+    }
 });
 
-function appendProduct(label, price, tags, image_url, url) {
+function searchProducts(query) {
+    const products = JSON.parse(localStorage.getItem("products")) || [];
+    query = query.toLowerCase().trim();
 
-    let products = JSON.parse(localStorage.getItem("products")) || [];
+    if (!query) return products;
 
-    const newProduct = {
-        label: label,
-        price: price,
-        tags: tags,
-        image_url: image_url,
-        url: url
-    };
-
-    products.push(newProduct);
-
-    localStorage.setItem("products", JSON.stringify(products));
-
+    return products.filter(product =>
+        product.label.toLowerCase().includes(query) ||
+        product.tags.some(tag => tag.toLowerCase().includes(query))
+    );
 }
+
+const results = searchProducts("acer");
+console.log(results);
