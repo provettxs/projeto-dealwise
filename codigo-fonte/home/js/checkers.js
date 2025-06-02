@@ -37,6 +37,7 @@ accessButton.addEventListener("click", () => {
 
     displayMessage("success", `Seja bem-vindo(a) ${nameInput.value}!`);
     setCurrentUser(nameInput.value);
+    window.location.href = "https://icei-puc-minas-pmv-ads.github.io/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/codigo-fonte/home/index.html";
 
 });
 
@@ -87,7 +88,6 @@ registerButton.addEventListener("click", () => {
         displayMessage("error", "Ocorreu um erro inesperado.");
         return;
     }
-
     const registerMenu = document.getElementById("register-menu");
 
     registerMenu.classList.remove("show");
@@ -95,5 +95,4 @@ registerButton.addEventListener("click", () => {
 
     displayMessage("success", `Seja bem-vindo(a) ${nameInput.value}`);
     setCurrentUser(nameInput.value);
-
 });

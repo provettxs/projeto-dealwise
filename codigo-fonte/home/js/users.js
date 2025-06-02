@@ -47,7 +47,7 @@ function registerUser(name, password) {
 
     users.push({
         user: name,
-        password: password, 
+        password: password,
         favorites: []
     });
 
@@ -57,14 +57,33 @@ function registerUser(name, password) {
 
 function setCurrentUser(name) {
 
-  const users = fetchUsers();
-  const user = users.find(u => u.user === name);
-  
-  if (user) {
-    localStorage.setItem("current_user", JSON.stringify(user));
-  }
+    const users = fetchUsers();
+    const user = users.find(u => u.user === name);
+
+    if (user) {
+        localStorage.setItem("current_user", JSON.stringify(user));
+    }
 
 }
+
+function atualizarSaudacao() {
+    const userString = localStorage.getItem("current_user");
+
+    if (userString) {
+        try {
+            const user = JSON.parse(userString);
+            const nome = user.user || "usuário";
+            document.getElementById("greeting").textContent = `Olá, ${nome}`;
+        } catch (e) {
+            console.error("Erro ao ler o usuário:", e);
+            document.getElementById("greeting").textContent = "Olá";
+        }
+    } else {
+        document.getElementById("greeting").textContent = "Olá";
+    }
+}
+
+atualizarSaudacao();
 
 localStorage.removeItem("users");
 
