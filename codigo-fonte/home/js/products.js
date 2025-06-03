@@ -74,7 +74,6 @@ localStorage.setItem("products", JSON.stringify([
     }
 ]));
 
-
 document.addEventListener('DOMContentLoaded', function() {
     // Elementos do DOM
     const priceSortSelect = document.getElementById('price-sort');
@@ -82,6 +81,9 @@ document.addEventListener('DOMContentLoaded', function() {
     const resetFiltersBtn = document.getElementById('reset-filters');
     const categorySections = document.querySelectorAll('.category-section');
     const container = document.querySelector('.container');
+    
+    // Carregar produtos do localStorage
+    const products = JSON.parse(localStorage.getItem("products")) || [];
     
     // Guardar a estrutura original dos produtos
     const originalProductPositions = new Map();
@@ -100,6 +102,7 @@ document.addEventListener('DOMContentLoaded', function() {
     // Inicializar botões de favorito e descrição
     setupFavoriteButtons();
     setupDescriptionButtons();
+    setupProductLinks();
 
     // Controle do menu de filtros
     const filterToggle = document.querySelector('.filter-toggle');
@@ -119,6 +122,20 @@ document.addEventListener('DOMContentLoaded', function() {
             this.classList.remove('active');
         }
     });
+    
+    // Função para configurar os links dos produtos
+    function setupProductLinks() {
+        document.querySelectorAll('.product-card').forEach((card, index) => {
+            const product = products[index];
+            if (product) {
+                const verProdutoBtn = card.querySelector('.add-to-cart');
+                verProdutoBtn.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    window.open(product.url, '_blank');
+                });
+            }
+        });
+    }
     
     // Função para resetar completamente os filtros
     function resetAllFilters() {
@@ -144,11 +161,11 @@ document.addEventListener('DOMContentLoaded', function() {
             
             if (section) {
                 const productsGrid = section.querySelector('.products-grid');
-                productsGrid.innerHTML = ''; // Limpar o grid
+                productsGrid.innerHTML = '';
                 
                 // Adicionar cada produto de volta na sua seção original
                 products.forEach(product => {
-                    product.style.display = 'block'; // Garantir que está visível
+                    product.style.display = 'block';
                     productsGrid.appendChild(product);
                 });
             }
@@ -271,45 +288,45 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     // Configurar botões de descrição expandida
-function setupDescriptionButtons() {
-    document.querySelectorAll('.read-more-btn').forEach(button => {
-        button.addEventListener('click', function() {
-            const productCard = this.closest('.product-card');
-            let expandedText = productCard.querySelector('.description-expanded');
-            
-            // Se não existir, cria o elemento
-            if (!expandedText) {
-                expandedText = document.createElement('div');
-                expandedText.className = 'description-expanded';
+    function setupDescriptionButtons() {
+        document.querySelectorAll('.read-more-btn').forEach(button => {
+            button.addEventListener('click', function() {
+                const productCard = this.closest('.product-card');
+                let expandedText = productCard.querySelector('.description-expanded');
                 
-                // Determinar a empresa baseada no produto
-                let empresa = '';
-                const productName = productCard.querySelector('.product-name').textContent;
+                // Se não existir, cria o elemento
+                if (!expandedText) {
+                    expandedText = document.createElement('div');
+                    expandedText.className = 'description-expanded';
+                    
+                    // Determinar a empresa baseada no produto
+                    let empresa = '';
+                    const productName = productCard.querySelector('.product-name').textContent;
+                    
+                    if (productName.includes('HP')) empresa = 'Amazon';
+                    else if (productName.includes('Lenovo')) empresa = 'Amazon';
+                    else if (productName.includes('Acer')) empresa = 'Amazon';
+                    else if (productName.includes('Nike')) empresa = 'Nike';
+                    else if (productName.includes('Adidas')) empresa = 'Magazine Luiza';
+                    else if (productName.includes('Mizuno')) empresa = 'Netshoes';
+                    else if (productName.includes('Hering')) empresa = 'Netshoes';
+                    else if (productName.includes('Free Fire')) empresa = 'Amazon';
+                    else empresa = 'Magazine Luiza';
+                    
+                    expandedText.innerHTML = `
+                        <div class="company-info">
+                            <span>Produto por ${empresa}</span>
+                            <i class="fas fa-check-circle verified-icon"></i>
+                        </div>
+                    `;
+                    
+                    productCard.insertBefore(expandedText, productCard.querySelector('.product-price'));
+                }
                 
-                if (productName.includes('HP')) empresa = 'Amazon';
-                else if (productName.includes('Lenovo')) empresa = 'Amazon';
-                else if (productName.includes('Acer')) empresa = 'Amazon';
-                else if (productName.includes('Nike')) empresa = 'Nike';
-                else if (productName.includes('Adidas')) empresa = 'Magazine Luiza';
-                else if (productName.includes('Mizuno')) empresa = 'Netshoes';
-                else if (productName.includes('Hering')) empresa = 'Netshoes';
-                else if (productName.includes('Free Fire')) empresa = 'Amazon';
-                else empresa = 'Magazine Luiza';
-                
-                expandedText.innerHTML = `
-                    <div class="company-info">
-                        <span>Produto por ${empresa}</span>
-                        <i class="fas fa-check-circle verified-icon"></i>
-                    </div>
-                `;
-                
-                productCard.insertBefore(expandedText, productCard.querySelector('.product-price'));
-            }
-            
-            // Alternar visibilidade
-            expandedText.style.display = expandedText.style.display === 'flex' ? 'none' : 'flex';
-            this.classList.toggle('expanded');
+                // Alternar visibilidade
+                expandedText.style.display = expandedText.style.display === 'flex' ? 'none' : 'flex';
+                this.classList.toggle('expanded');
+            });
         });
-    });
-}
+    }
 });
