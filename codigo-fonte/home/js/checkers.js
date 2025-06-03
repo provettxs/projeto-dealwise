@@ -1,7 +1,7 @@
 const accessButton = document.getElementById("access-btn");
 const registerButton = document.getElementById("register-btn");
 
-accessButton.addEventListener("click", async function () {
+accessButton.addEventListener("click", () => {
 
     const nameInput = document.querySelector("#login-menu form .name-input");
     const passwordInput = document.querySelector("#login-menu form .password-input");
@@ -30,12 +30,19 @@ accessButton.addEventListener("click", async function () {
         return;
     }
 
-    displayMessage("success", `Bem-vindo(a) ${nameInput.value}!`);
+    const loginMenu = document.getElementById("login-menu");
+
+    loginMenu.classList.remove("show");
+    overlay.classList.remove("show");
+
+    displayMessage("success", `Seja bem-vindo(a) ${nameInput.value}!`);
+    setCurrentUser(nameInput.value);
+    window.location.href = '../home/index.html';
 
 });
 
 
-registerButton.addEventListener("click", async function () {
+registerButton.addEventListener("click", () => {
 
     const nameInput = document.querySelector("#register-menu form .name-input");
     const passwordInput = document.querySelector("#register-menu form .password-input");
@@ -81,7 +88,11 @@ registerButton.addEventListener("click", async function () {
         displayMessage("error", "Ocorreu um erro inesperado.");
         return;
     }
+    const registerMenu = document.getElementById("register-menu");
+
+    registerMenu.classList.remove("show");
+    overlay.classList.remove("show");
 
     displayMessage("success", `Seja bem-vindo(a) ${nameInput.value}`);
-
+    setCurrentUser(nameInput.value);
 });

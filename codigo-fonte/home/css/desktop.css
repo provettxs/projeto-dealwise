@@ -22,11 +22,20 @@
     height: 500px;
 }
 
-#login-menu h1, #register-menu h1 {
+#business-menu {
+    width: 600px;
+    height: 450px;
+}
+
+#login-menu h1,
+#register-menu h1,
+#business-menu h1 {
     margin: 4rem 0;
 }
 
-#login-menu form, #register-menu form {
+#login-menu form,
+#register-menu form,
+#business-menu form {
     margin-bottom: 4rem;
 }
 

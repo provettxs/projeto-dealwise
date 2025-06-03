@@ -11,6 +11,7 @@
     <link rel="stylesheet" media="(min-width: 601px) and (max-width: 1024px)" href="./css/tablet.css">
     <link rel="stylesheet" media="(min-width: 1025px)" href="./css/desktop.css">
     <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-solid-rounded/css/uicons-solid-rounded.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-brands/css/uicons-brands.css">
     <script src="./js/checkers.js" defer></script>
     <script src="./js/cursor.js" defer></script>
@@ -22,6 +23,9 @@
     <script src="./js/sidebar.js" defer></script>
     <script src="./js/theme.js" defer></script>
     <script src="./js/users.js" defer></script>
+    <script src="./js/emprise.js" defer></script>
+    <script src="./js/logout.js" defer></script>
+    
 </head>
 
 <body>
@@ -29,16 +33,17 @@
     <div id="message-box"></div>
 
     <div id="sidebar-menu">
-        <h1>Olá usuário</h1>
+        <h1 id="greeting">Olá </h1>
         <hr>
         <button id="theme-btn"><i class="fi fi-sr-sun"></i>Tema claro</button>
         <button><i class="fi fi-sr-user"></i>Minha conta</button>
         <button><i class="fi fi-sr-star"></i>Favoritos</button>
         <button><i class="fi fi-sr-comment-alt"></i>Suporte</button>
         <hr>
-        <a href="../cadastro-empresas/index.html" target="_blank"><i class="fi fi-sr-building"></i>Cadastrar empresa</a>
+        <button id="business-btn"><i class="fi fi-sr-building"></i>Área de anunciante</button>
         <hr>
         <button id="login-btn"><i class="fi fi-sr-sign-in-alt"></i>Entrar</button>
+       <button onclick="logout()">Sair</button>
     </div>
 
     <div id="login-menu">
@@ -46,7 +51,7 @@
         <form action="">
             <div class="icons">
                 <i class="fi fi-sr-user"></i>
-                <i id="show-password" class="fi fi-sr-lock"></i>
+                <i class="show-password fi fi-sr-lock"></i>
             </div>
             <input class="name-input" placeholder="Nome de usuário" maxlength="15" type="text">
             <input class="password-input" placeholder="Senha" maxlength="15" type="password">
@@ -62,8 +67,8 @@
         <form action="">
             <div class="icons">
                 <i class="fi fi-sr-user"></i>
-                <i class="fi fi-sr-lock"></i>
-                <i class="fi fi-sr-lock"></i>
+                <i class="show-password fi-sr-lock"></i>
+                <i class="show-password fi-sr-lock"></i>
             </div>
             <input class="name-input" placeholder="Nome de usuário" maxlength="15" type="text">
             <input class="password-input" placeholder="Senha" maxlength="15" type="password">
@@ -75,10 +80,27 @@
         </div>
     </div>
 
+    <div id="business-menu">
+        <h1>Entrar</h1>
+        <form action="">
+            <div class="icons">
+                <i class="fi fi-sr-user"></i>
+                <i class="show-password fi fi-sr-lock"></i>
+            </div>
+            <input class="name-input" placeholder="CNPJ" maxlength="15" type="text">
+            <input class="password-input" placeholder="Senha" maxlength="15" type="password">
+        </form>
+        <div class="buttons">
+            <button id="access-btn">Acessar</button>
+            <button id="register-redirect">Não tem uma conta?</button>
+        </div>
+    </div>
+
     <div id="overlay"></div>
 
     <header>
-        <button onclick="location.reload();"><img class="logo" src="./img/standard_logo.png" alt="logo" draggable="false"></button>
+        <button onclick="location.reload();"><img class="logo" src="./img/standard_logo.png" alt="logo"
+                draggable="false"></button>
         <button class="scroll-btn" onclick="scrollToElement('.search')">Buscar</button>
         <button class="scroll-btn" onclick="scrollToElement('.products')">Produtos</button>
         <button class="scroll-btn" onclick="scrollToElement('.about')">Sobre</button>
@@ -89,7 +111,8 @@
         <section class="hero">
             <div class="text">
                 <h1>Encontre produtos pelos melhores preços</h1>
-                <p>Estamos comprometidos em ajudar nossos usuários a encontrar produtos com os melhores preços em sites credenciados.</p>
+                <p>Estamos comprometidos em ajudar nossos usuários a encontrar produtos com os melhores preços em sites
+                    credenciados.</p>
                 <button onclick="scrollToElement('.search')">Buscar agora</button>
             </div>
             <div class="image">
@@ -101,46 +124,255 @@
             <h1>Nos diga o que você procura</h1>
             <form>
                 <i class="fi fi-sr-search"></i>
-                <input class="search-bar" type="text" placeholder="Camisa do vasco">
+                <input class="search-bar" type="text" id="searchInput" placeholder="Camisa do vasco">
             </form>
+            </div>
+            <div id="productsContainer" class="search-results-container"></div>
         </section>
 
         <section class="products">
-        </section>
+            <button class="filter-toggle">
+                <i class="fas fa-sliders-h"></i>
+            </button>
 
-    </main>
-
-    <footer>
-        <div class="about">
-            <h2>Sobre</h2>
-            <p>Somos a solução para quem busca os melhores preços, oferecendo uma plataforma moderna que conecta o usuário a sites credenciados com praticidade, economia e segurança.</p>
-            <div class="socials">
-                <a href="https://www.youtube.com" target="_blank"><i class="fi fi-brands-youtube"></i></a>
-                <a href="https://www.instagram.com" target="_blank"><i class="fi fi-brands-instagram"></i></a>
-                <a href="https://www.facebook.com" target="_blank"><i class="fi fi-brands-facebook"></i></a>
+            <div class="filters-overlay">
+                <section class="filters-section">
+                    <button class="close-filters">&times;</button>
+                    <h2>Filtrar Produtos</h2>
+                    <div class="filter-options">
+                        <div class="filter-group">
+                            <label for="price-sort">Ordenar por preço:</label>
+                            <select id="price-sort" class="filter-select">
+                                <option value="">Selecionar</option>
+                                <option value="low-to-high">Menor preço</option>
+                                <option value="high-to-low">Maior preço</option>
+                            </select>
+                        </div>
+                        <div class="filter-buttons">
+                            <button id="filter-favorites" class="filter-btn">
+                                <i class="fas fa-heart"></i> Mostrar Favoritos
+                            </button>
+                            <button id="reset-filters" class="filter-btn">
+                                <i class="fas fa-times"></i> Limpar Filtros
+                            </button>
+                        </div>
+                    </div>
+                </section>
             </div>
-        </div>
-        <div class="support">
-            <h2>Suporte</h2>
-            <a href="#" target="_blank">Como funciona</a>
-            <a href="#" target="_blank">Perguntas frequentes</a>
-            <a href="#" target="_blank">Central de ajuda</a>
-        </div>
-        <div class="institutional">
-            <h2>Institucional</h2>
-            <a href="../politicas/terms.html" target="_blank">Termos de uso</a>
-            <a href="../politicas/privacy.html" target="_blank">Política de privacidade</a>
-            <a href="../politicas/rewards.html" target="_blank">Programa de recompensa</a>
-            <a href="../politicas/partnership.html" target="_blank">Trabalhe conosco</a>
-        </div>
-        <div class="label">
-            <hr>
-            <p>Deal Wise - Todos os direitos reservados ©</p>
-            <p>CNPJ: 00.000.000/0000-00</p>
-        </div>
-    </footer>
 
-    <div class="cursor"></div>
+            <main class="container">
+                <section class="category-section">
+                    <h2 class="category-title">Notebooks</h2>
+                    <div class="products-grid">
+                        <!-- Produto 1 -->
+                        <div class="product-card">
+                            <div class="product-header">
+                                <div class="product-image-container">
+                                    <img src="img/notebook1.png" alt="Notebook HP G9" class="product-image">
+                                </div>
+                                <button class="favorite-btn"><i class="far fa-heart"></i></button>
+                            </div>
+                            <h3 class="product-name">Notebook HP G9</h3>
+                            <div class="product-description">
+                                <p class="description-text">Notebook HP com processador Intel Core i5, 8GB RAM e SSD
+                                    256GB.</p>
+                                <button class="read-more-btn"><i class="fas fa-chevron-down"></i></button>
+                            </div>
+                            <p class="product-price">R$2.799,00</p>
+                            <button class="add-to-cart">Ver Produto</button>
+                        </div>
+
+                        <!-- Produto 2 -->
+                        <div class="product-card">
+                            <div class="product-header">
+                                <div class="product-image-container">
+                                    <img src="img/notebook2.png" alt="Lenovo IdeaPod II" class="product-image">
+                                </div>
+                                <button class="favorite-btn"><i class="far fa-heart"></i></button>
+                            </div>
+                            <h3 class="product-name">Lenovo IdeaPad 1i</h3>
+                            <div class="product-description">
+                                <p class="description-text">Notebook Lenovo com tela Full HD, 12GB RAM e armazenamento
+                                    de 512GB SSD.</p>
+                                <button class="read-more-btn"><i class="fas fa-chevron-down"></i></button>
+                            </div>
+                            <p class="product-price">R$3.198,00</p>
+                            <button class="add-to-cart">Ver Produto</button>
+                        </div>
+
+                        <!-- Produto 3 -->
+                        <div class="product-card">
+                            <div class="product-header">
+                                <div class="product-image-container">
+                                    <img src="img/notebook3.png" alt="Acer Aspire 5" class="product-image">
+                                </div>
+                                <button class="favorite-btn"><i class="far fa-heart"></i></button>
+                            </div>
+                            <h3 class="product-name">Acer Aspire 5</h3>
+                            <div class="product-description">
+                                <p class="description-text">Notebook Acer com placa de vídeo dedicada, 16GB RAM e SSD
+                                    1TB.</p>
+                                <button class="read-more-btn"><i class="fas fa-chevron-down"></i></button>
+                            </div>
+                            <p class="product-price">R$3.499,00</p>
+                            <button class="add-to-cart">Ver Produto</button>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="category-section">
+                    <h2 class="category-title">Mochilas</h2>
+                    <div class="products-grid">
+                        <!-- Produto 1 -->
+                        <div class="product-card">
+                            <div class="product-header">
+                                <div class="product-image-container">
+                                    <img src="img/mochila1.png" alt="Mochila de Viagem" class="product-image">
+                                </div>
+                                <button class="favorite-btn"><i class="far fa-heart"></i></button>
+                            </div>
+                            <h3 class="product-name">Mochila de Viagem</h3>
+                            <div class="product-description">
+                                <p class="description-text">Mochila resistente com múltiplos compartimentos e alças
+                                    acolchoadas.</p>
+                                <button class="read-more-btn"><i class="fas fa-chevron-down"></i></button>
+                            </div>
+                            <p class="product-price">R$142,90</p>
+                            <button class="add-to-cart">Ver Produto</button>
+                        </div>
+
+                        <!-- Produto 2 -->
+                        <div class="product-card">
+                            <div class="product-header">
+                                <div class="product-image-container">
+                                    <img src="img/mochila2.png" alt="Mochila Nike" class="product-image">
+                                </div>
+                                <button class="favorite-btn"><i class="far fa-heart"></i></button>
+                            </div>
+                            <h3 class="product-name">Mochila Nike</h3>
+                            <div class="product-description">
+                                <p class="description-text">Mochila esportiva com bolso para laptop até 15 polegadas e
+                                    design ergonômico.</p>
+                                <button class="read-more-btn"><i class="fas fa-chevron-down"></i></button>
+                            </div>
+                            <p class="product-price">R$208,99</p>
+                            <button class="add-to-cart">Ver Produto</button>
+                        </div>
+
+                        <!-- Produto 3 -->
+                        <div class="product-card">
+                            <div class="product-header">
+                                <div class="product-image-container">
+                                    <img src="img/mochila3.png" alt="Mochila Adidas" class="product-image">
+                                </div>
+                                <button class="favorite-btn"><i class="far fa-heart"></i></button>
+                            </div>
+                            <h3 class="product-name">Mochila Adidas</h3>
+                            <div class="product-description">
+                                <p class="description-text">Mochila compacta com compartimento principal espaçoso e
+                                    bolso lateral para garrafa.</p>
+                                <button class="read-more-btn"><i class="fas fa-chevron-down"></i></button>
+                            </div>
+                            <p class="product-price">R$123,49</p>
+                            <button class="add-to-cart">Ver Produto</button>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="category-section">
+                    <h2 class="category-title">Roupas</h2>
+                    <div class="products-grid">
+                        <!-- Produto 1 -->
+                        <div class="product-card">
+                            <div class="product-header">
+                                <div class="product-image-container">
+                                    <img src="img/roupa1.png" alt="Camiseta Mizuno" class="product-image">
+                                </div>
+                                <button class="favorite-btn"><i class="far fa-heart"></i></button>
+                            </div>
+                            <h3 class="product-name">Camiseta Mizuno</h3>
+                            <div class="product-description">
+                                <p class="description-text">Camiseta dry-fit para atividades esportivas, disponível em
+                                    vários tamanhos.</p>
+                                <button class="read-more-btn"><i class="fas fa-chevron-down"></i></button>
+                            </div>
+                            <p class="product-price">R$49,99</p>
+                            <button class="add-to-cart">Ver Produto</button>
+                        </div>
+
+                        <!-- Produto 2 -->
+                        <div class="product-card">
+                            <div class="product-header">
+                                <div class="product-image-container">
+                                    <img src="img/roupa2.png" alt="Calça Jeans Hering" class="product-image">
+                                </div>
+                                <button class="favorite-btn"><i class="far fa-heart"></i></button>
+                            </div>
+                            <h3 class="product-name">Calça Jeans Hering</h3>
+                            <div class="product-description">
+                                <p class="description-text">Calça jeans masculina com corte moderno e tecido de alta
+                                    durabilidade.</p>
+                                <button class="read-more-btn"><i class="fas fa-chevron-down"></i></button>
+                            </div>
+                            <p class="product-price">R$199,99</p>
+                            <button class="add-to-cart">Ver Produto</button>
+                        </div>
+
+                        <!-- Produto 3 -->
+                        <div class="product-card">
+                            <div class="product-header">
+                                <div class="product-image-container">
+                                    <img src="img/roupa3.png" alt="Moletom Free Fire" class="product-image">
+                                </div>
+                                <button class="favorite-btn"><i class="far fa-heart"></i></button>
+                            </div>
+                            <h3 class="product-name">Kit Moletom e Calça Free Fire</h3>
+                            <div class="product-description">
+                                <p class="description-text">Conjunto completo de moletom e calça com estampa exclusiva
+                                    Free Fire.</p>
+                                <button class="read-more-btn"><i class="fas fa-chevron-down"></i></button>
+                            </div>
+                            <p class="product-price">R$149,90</p>
+                            <button class="add-to-cart">Ver Produto</button>
+                        </div>
+                    </div>
+                </section>
+
+            </main>
+
+            <footer>
+                <div class="about">
+                    <h2>Sobre</h2>
+                    <p>Somos a solução para quem busca os melhores preços, oferecendo uma plataforma moderna que conecta
+                        o
+                        usuário a sites credenciados com praticidade, economia e segurança.</p>
+                    <div class="socials">
+                        <a href="https://www.youtube.com" target="_blank"><i class="fi fi-brands-youtube"></i></a>
+                        <a href="https://www.instagram.com" target="_blank"><i class="fi fi-brands-instagram"></i></a>
+                        <a href="https://www.facebook.com" target="_blank"><i class="fi fi-brands-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="support">
+                    <h2>Suporte</h2>
+                    <a href="#" target="_blank">Como funciona</a>
+                    <a href="#" target="_blank">Perguntas frequentes</a>
+                    <a href="#" target="_blank">Central de ajuda</a>
+                </div>
+                <div class="institutional">
+                    <h2>Institucional</h2>
+                    <a href="../politicas/terms.html" target="_blank">Termos de uso</a>
+                    <a href="../politicas/privacy.html" target="_blank">Política de privacidade</a>
+                    <a href="../politicas/rewards.html" target="_blank">Programa de recompensa</a>
+                    <a href="../politicas/partnership.html" target="_blank">Trabalhe conosco</a>
+                </div>
+                <div class="label">
+                    <hr>
+                    <p>Deal Wise - Todos os direitos reservados ©</p>
+                    <p>CNPJ: 00.000.000/0000-00</p>
+                </div>
+            </footer>
+
+            <div class="cursor"></div>
 
 </body>
 

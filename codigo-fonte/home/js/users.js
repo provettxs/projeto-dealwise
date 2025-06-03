@@ -32,18 +32,14 @@ function validatePassword(name, password) {
     for (let i = 0; i < users.length; i++) {
 
         if (users[i].user.toLowerCase() === name.toLowerCase()) {
+            return users[i].password === password;
 
-            if (users[i].password === password) {
-                return true;
-            } else {
-                return false;
-            }
         }
     }
 
     return false;
-
 }
+
 
 function registerUser(name, password) {
 
@@ -51,7 +47,7 @@ function registerUser(name, password) {
 
     users.push({
         user: name,
-        password: password, 
+        password: password,
         favorites: []
     });
 
@@ -59,28 +55,37 @@ function registerUser(name, password) {
 
 }
 
-function setCurrentUser() {
-
-    const user = {
-        "user": undefined,
-        "password": undefined,
-        "favorites": []
-    }
-
-    localStorage.setItem("current_user", JSON.stringify(user));
-
-}
-
 function setCurrentUser(name) {
 
-  const users = fetchUsers();
-  const user = users.find(u => u.user === name);
-  
-  if (user) {
-    localStorage.setItem("current_user", JSON.stringify(user));
-  }
+    const users = fetchUsers();
+    const user = users.find(u => u.user === name);
+
+    if (user) {
+        localStorage.setItem("current_user", JSON.stringify(user));
+    }
 
 }
+
+function atualizarSaudacao() {
+    const userString = localStorage.getItem("current_user");
+
+    if (userString) {
+        try {
+            const user = JSON.parse(userString);
+            const nome = user.user || "usuário";
+            document.getElementById("greeting").textContent = `Olá, ${nome}`;
+        } catch (e) {
+            console.error("Erro ao ler o usuário:", e);
+            document.getElementById("greeting").textContent = "Olá";
+        }
+    } else {
+        document.getElementById("greeting").textContent = "Olá";
+    }
+}
+
+atualizarSaudacao();
+
+localStorage.removeItem("users");
 
 registerUser("Gabriel", "paocomovo");
 registerUser("Diogo", "granola123");
@@ -88,5 +93,3 @@ registerUser("Leandro", "!bolacha");
 registerUser("Enzo", "batatinhafrita");
 registerUser("Paulo", "acerola567");
 registerUser("Tayna", "pipoquinhadoce");
-
-setCurrentUser();

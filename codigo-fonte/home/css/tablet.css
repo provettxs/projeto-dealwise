@@ -13,11 +13,20 @@
     height: 425px;
 }
 
-#login-menu h1, #register-menu h1 {
+#business-menu {
+    width: 525px;
+    height: 375px;
+}
+
+#login-menu h1,
+#register-menu h1,
+#business-menu h1 {
     margin: 3rem 0;
 }
 
-#login-menu form, #register-menu form {
+#login-menu form,
+#register-menu form,
+#business-menu form {
     margin-bottom: 2rem;
 }
 
