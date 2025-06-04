@@ -25,6 +25,7 @@
     <script src="./js/users.js" defer></script>
     <script src="./js/emprise.js" defer></script>
     <script src="./js/logout.js" defer></script>
+    <script src="./js/business.js"></script>
     
 </head>
 
@@ -87,12 +88,12 @@
                 <i class="fi fi-sr-user"></i>
                 <i class="show-password fi fi-sr-lock"></i>
             </div>
-            <input class="name-input" placeholder="CNPJ" maxlength="15" type="text">
-            <input class="password-input" placeholder="Senha" maxlength="15" type="password">
+            <input class="name-input" id="CNPJBusiness" placeholder="CNPJ" maxlength="20" type="text">
+            <input class="password-input" id="senhaBusiness" placeholder="Senha" maxlength="15" type="password">
         </form>
         <div class="buttons">
-            <button id="access-btn">Acessar</button>
-            <button id="register-redirect">Não tem uma conta?</button>
+            <button id="CNPJ" onclick="logBusinesss()">Acessar</button>
+            <button id="business-redirect">Não tem uma conta?</button>
         </div>
     </div>
 

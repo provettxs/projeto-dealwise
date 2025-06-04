@@ -719,8 +719,18 @@ body.search-active .category-section {
 }
 
 #login-menu .buttons #access-btn,
-#register-menu .buttons #register-btn {
+#register-menu .buttons #register-btn
+{
     color: #FFFFFF;
+    font-weight: 500;
+    padding: 0.75rem 1.5rem;
+    font-size: 1.5rem;
+    display: inline-block;
+    background-color: var(--default-purple);
+    border-radius: 30px;
+}
+#CNPJ{
+     color: #FFFFFF;
     font-weight: 500;
     padding: 0.75rem 1.5rem;
     font-size: 1.5rem;
@@ -733,19 +743,27 @@ body.search-active .category-section {
 #register-menu .buttons #register-btn:hover {
     background-color: var(--dark-purple);
 }
-
+#CNPJ:hover{
+     background-color: var(--dark-purple);
+}
 #login-menu .buttons #register-redirect,
 #register-menu .buttons #login-redirect {
     color: var(--default-purple);
     font-size: 1rem;
     background-color: transparent;
 }
-
+#business-redirect{
+    color: var(--default-purple);
+    font-size: 1rem;
+    background-color: transparent;
+}
 #login-menu .buttons #register-redirect:hover,
 #register-menu .buttons #login-redirect:hover {
     color: var(--dark-purple);
 }
-
+#business-redirect:hover{
+    color: var(--dark-purple);
+}
 /* ====== Overlay ====== */
 #overlay {
     position: fixed;
