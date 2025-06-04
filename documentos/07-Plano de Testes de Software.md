@@ -20,10 +20,11 @@ Os requisitos para realização dos testes de software são:
   <td>CT-01: Verificar o funcionamento dos links da página Home</td>
   <td>
    <ul>
-    <li>RF-001:	O site deve permitir ao usuário cadastrar uma conta.</li>
-   <li>RF-002:	O site deve permitir ao usuário fazer o login da sua conta.</li>
-   <li>RF-005:	O site deve permitir ao usuário disponibilizar informações das disciplinas de tutoria e suas informações para contato.</li>
-    <li>RF-007:	O site deve permitir ao usuário visualizar os detalhes do livro.</li>
+    <li>RF-001:	O website deve permitir que os seus usuários realizem o cadastro de suas contas.</li>
+   <li>RF-002:	O website deve permitir que os seus usuários acessem contas previamente cadastradas</li>
+   <li>RF-003:	O website deve permitir que os seus usuários enviem uma requisição composta por palavras-chave para localizar os itens de interesse.</li>
+    <li>RF-005:	O website deve permitir com que os seus usuários apliquem filtros de busca.</li>
+    <li>RF-006: O website deve permitir que os seus usuários visitem a página da loja anunciante para que possam prosseguir com a compra.</li>
    </ul>
   </td>
   <td>Verificar se os links da página Home estão encaminhando para as respectivas páginas corretamente</td>
@@ -39,6 +40,26 @@ Os requisitos para realização dos testes de software são:
   <td>Maria</td>
  </tr>
 </table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Os testes funcionais a serem realizados na aplicação são descritos a seguir.
 
