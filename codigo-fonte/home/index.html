@@ -67,7 +67,7 @@
         <h1>Registrar</h1>
         <form action="">
             <div class="icons">
-                <i class="fi fi-sr-user"></i>
+                 <i class="fi fi-sr-user"></i>
                 <i class="show-password fi-sr-lock"></i>
                 <i class="show-password fi-sr-lock"></i>
             </div>
@@ -94,9 +94,22 @@
         <div class="buttons">
             <button id="CNPJ" onclick="logBusinesss()">Acessar</button>
             <button id="business-redirect">Não tem uma conta?</button>
+           
         </div>
     </div>
-
+    <div id="business-register">
+        <h1>Registrar Empresa</h1>
+         <form action="">
+            <input class="name-input" placeholder="nome da empresa" maxlength="15" type="text">
+            <input class="password-input"  placeholder="CNPJ" maxlength="20" type="password">
+            <input class="password-input" placeholder="Senha" maxlength="15" type="password">
+            <input class="password-input" id="senhaBusiness" placeholder="confirme sua senha" maxlength="15" type="password">
+        </form>
+        <div class="buttons">
+            <button id="buss-register-btn">Registrar</button>
+            <button id="login-business-redirect">Já tem uma conta?</button>
+        </div>
+    </div>
     <div id="overlay"></div>
 
     <header>

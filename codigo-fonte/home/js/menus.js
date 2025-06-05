@@ -1,6 +1,7 @@
 const loginMenu = document.getElementById("login-menu");
 const registerMenu = document.getElementById("register-menu");
 const businessMenu = document.getElementById("business-menu");
+const businessRegister = document.getElementById("business-register")
 
 const overlay = document.getElementById("overlay");
 
@@ -9,6 +10,8 @@ const businessButton = document.getElementById("business-btn");
 
 const loginRedirect = document.getElementById("login-redirect");
 const registerRedirect = document.getElementById("register-redirect");
+const businessRedirect = document.getElementById("business-redirect")
+const logBusinessRedirect = document.getElementById("login-business-redirect")
 
 const passwordButtons = document.querySelectorAll(".show-password");
 
@@ -23,7 +26,8 @@ overlay.addEventListener("click", () => {
   loginMenu.classList.remove("show");
   registerMenu.classList.remove("show");
   businessMenu.classList.remove("show");
-  overlay.classList.remove("show");
+  businessRegister.classList.remove("show");
+  overlay.classList.remove("show")
 
 });
 
@@ -94,5 +98,33 @@ businessButton.addEventListener("click", (event) => {
 
   const isOpen = businessMenu.classList.toggle("show");
   overlay.classList.toggle("show", isOpen);
+
+});
+
+
+businessRedirect.addEventListener("click", (event) => {
+
+  event.preventDefault();
+
+  businessMenu.classList.remove("show");
+
+  setTimeout(() => {
+    businessRegister.classList.add("show");
+    overlay.classList.add("show");
+  }, 500);
+
+});
+
+
+logBusinessRedirect.addEventListener("click", (event) => {
+
+  event.preventDefault();
+
+  businessRegister.classList.remove("show");
+
+  setTimeout(() => {
+    businessMenu.classList.add("show");
+    overlay.classList.add("show");
+  }, 500);
 
 });

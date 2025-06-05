@@ -638,7 +638,9 @@ body.search-active .category-section {
 /* ====== Modais ====== */
 #login-menu,
 #register-menu,
-#business-menu {
+#business-menu,
+#business-register
+{
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -655,20 +657,24 @@ body.search-active .category-section {
 
 #login-menu.show,
 #register-menu.show,
-#business-menu.show {
+#business-menu.show,
+#business-register.show{
     bottom: 50%;
     transform: translate(-50%, 50%);
 }
 
 #login-menu h1,
 #register-menu h1,
-#business-menu h1 {
+#business-menu h1,
+#business-register h1{
     font-size: 2.5rem;
 }
 
 #login-menu form,
 #register-menu form,
-#business-menu form {
+#business-menu form,
+#business-register form
+{
     display: flex;
     width: 80%;
     flex-direction: column;
@@ -677,7 +683,8 @@ body.search-active .category-section {
 
 #login-menu form .icons,
 #register-menu form .icons,
-#business-menu form .icons {
+#business-menu form .icons
+{
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
@@ -688,13 +695,15 @@ body.search-active .category-section {
 
 #login-menu form .icons .fi,
 #register-menu form .icons .fi,
-#business-menu form .icons .fi {
+#business-menu form .icons .fi
+{
     font-size: 1rem;
 }
 
 #login-menu form input,
 #register-menu form input,
-#business-menu form input {
+#business-menu form input,
+#business-register form input {
     height: 2rem;
     border-bottom: 2px solid var(--default-purple);
     font-size: 1.5rem;
@@ -704,13 +713,16 @@ body.search-active .category-section {
 
 #login-menu form input:focus,
 #register-menu form input:focus,
-#business-menu form input:focus {
+#business-menu form input:focus,
+#business-register form input:focus{
     outline: none;
 }
 
 #login-menu .buttons,
 #register-menu .buttons,
-#business-menu .buttons {
+#business-menu .buttons,
+#business-register .buttons
+ {
     display: flex;
     flex-direction: column;
     align-self: flex-start;
@@ -729,7 +741,8 @@ body.search-active .category-section {
     background-color: var(--default-purple);
     border-radius: 30px;
 }
-#CNPJ{
+#CNPJ,
+#buss-register-btn{
      color: #FFFFFF;
     font-weight: 500;
     padding: 0.75rem 1.5rem;
@@ -739,15 +752,19 @@ body.search-active .category-section {
     border-radius: 30px;
 }
 
+
 #login-menu .buttons #access-btn:hover,
-#register-menu .buttons #register-btn:hover {
+#register-menu .buttons #register-btn:hover,
+#buss-register-btn:hover{
+
     background-color: var(--dark-purple);
 }
 #CNPJ:hover{
      background-color: var(--dark-purple);
 }
 #login-menu .buttons #register-redirect,
-#register-menu .buttons #login-redirect {
+#register-menu .buttons #login-redirect,
+#business-register .buttons #login-business-redirect  {
     color: var(--default-purple);
     font-size: 1rem;
     background-color: transparent;
@@ -758,7 +775,8 @@ body.search-active .category-section {
     background-color: transparent;
 }
 #login-menu .buttons #register-redirect:hover,
-#register-menu .buttons #login-redirect:hover {
+#register-menu .buttons #login-redirect:hover,
+#login-business-redirect:hover {
     color: var(--dark-purple);
 }
 #business-redirect:hover{
