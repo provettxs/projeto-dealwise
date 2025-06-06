@@ -741,7 +741,7 @@ body.search-active .category-section {
     background-color: var(--default-purple);
     border-radius: 30px;
 }
-#CNPJ,
+#CNPJlog,
 #buss-register-btn{
      color: #FFFFFF;
     font-weight: 500;
@@ -759,7 +759,7 @@ body.search-active .category-section {
 
     background-color: var(--dark-purple);
 }
-#CNPJ:hover{
+#CNPJlog:hover{
      background-color: var(--dark-purple);
 }
 #login-menu .buttons #register-redirect,

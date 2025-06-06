@@ -92,7 +92,7 @@
             <input class="password-input" id="senhaBusiness" placeholder="Senha" maxlength="15" type="password">
         </form>
         <div class="buttons">
-            <button id="CNPJ" onclick="logBusinesss()">Acessar</button>
+            <button id="CNPJlog" onclick="logBusinesss()">Acessar</button>
             <button id="business-redirect">Não tem uma conta?</button>
            
         </div>
@@ -100,13 +100,13 @@
     <div id="business-register">
         <h1>Registrar Empresa</h1>
          <form action="">
-            <input class="name-input" placeholder="nome da empresa" maxlength="15" type="text">
-            <input class="password-input"  placeholder="CNPJ" maxlength="20" type="password">
-            <input class="password-input" placeholder="Senha" maxlength="15" type="password">
-            <input class="password-input" id="senhaBusiness" placeholder="confirme sua senha" maxlength="15" type="password">
+            <input class="name-input" placeholder="nome da empresa" maxlength="15" type="text" id="nomeEmpresa">
+            <input class="password-input"  placeholder="CNPJ" maxlength="20" type="text" id="cnpj">
+            <input class="password-input" placeholder="Senha" maxlength="15" type="password" id="senhaCadastro">
+            <input class="password-input" id="confirmaSenha" placeholder="confirme sua senha" maxlength="15" type="password">
         </form>
         <div class="buttons">
-            <button id="buss-register-btn">Registrar</button>
+            <button id="buss-register-btn" onclick="registroBusiness()">Registrar</button>
             <button id="login-business-redirect">Já tem uma conta?</button>
         </div>
     </div>
