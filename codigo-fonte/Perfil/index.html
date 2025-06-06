@@ -13,29 +13,38 @@
     <h1>Minha Conta</h1>
     <form id="perfilForm">
         <div class="avatar-container">
-            <img id="avatarPreview" src="img/Avatar 2.jpg" alt="Avatar">
+            <img id="avatarPreview" src="img/Avatar.jpg" alt="Avatar">
             <label for="avatarInput" class="edit-icon">
                 <i class="fi fi-sr-pencil"></i>
             </label>
             <input type="file" id="avatarInput" accept="image/*" style="display: none;">
         </div><br>
-        <label>Nome completo:</label>
-        <input type="text" name="nome" id="nome completo"><br>
-        <label>Endereço:</label>
-        <input type="text" name="Endereço" id="endereco"><br>
-        <label>E-mail:</label>
-        <input type="email" placeholder="Digite seu e-mail!" id="email"><br>
-        <label>Telefone:</label>
-        <input type="number" placeholder="XX XXXXX XXXX" id="Telefone"><br>
-        <label for="sexo">Sexo:</label>
-        <select id="sexo" name="sexo">
-            <option value="Masculino">Masculino</option>
-            <option value="Feminino">Feminino</option>
-            <option value="Outro">Outros</option>
-            <option value="Prefiro não informar">Prefiro não informar</option>
-        </select><br>
+        <div class="container">
+            <label for="nome-completo">Nome completo:</label>
+            <input type="text" name="nome" id="nome-completo" autocomplete="name" required><br>
 
-        <button type="button" id="salvarBtn">Salvar</button>
+            <label for="endereco">Endereço:</label>
+            <input type="text" name="endereco" id="endereco" autocomplete="street-address" required><br>
+
+            <label for="email">E-mail:</label>
+            <input type="email" name="email" id="email" placeholder="Digite seu e-mail!" autocomplete="email"
+                required><br>
+
+            <label for="telefone">Telefone:</label>
+            <input type="tel" name="telefone" id="telefone" placeholder="XX XXXXX XXXX" autocomplete="tel" required><br>
+
+            <label for="sexo">Sexo:</label>
+            <select id="sexo" name="sexo" required>
+                <option value="">Selecione</option>
+                <option value="Masculino">Masculino</option>
+                <option value="Feminino">Feminino</option>
+                <option value="Outro">Outro</option>
+                <option value="Prefiro não informar">Prefiro não informar</option>
+            </select><br>
+
+            <button type="button" id="salvarBtn">Salvar</button>
+        </div>
+
     </form>
     <div id="perfilExibicao"></div>
 </body>

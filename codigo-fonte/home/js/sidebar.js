@@ -25,3 +25,8 @@ document.addEventListener("click", (event) => {
   }
 
 });
+
+
+document.getElementById('.fi.fi-sr-user').addEventListener('click', function () {
+            window.location.href = '../Perfil/index.html';
+        });
