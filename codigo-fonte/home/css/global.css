@@ -654,7 +654,6 @@ body.search-active .category-section {
     color: var(--white);
     border-radius: 30px;
 }
-
 #login-menu.show,
 #register-menu.show,
 #business-menu.show,
@@ -680,7 +679,6 @@ body.search-active .category-section {
     flex-direction: column;
     gap: 10px;
 }
-
 #login-menu form .icons,
 #register-menu form .icons,
 #business-menu form .icons
