@@ -15,3 +15,12 @@ window.onload = function() {
         document.getElementById("avatarPreview").src = savedAvatar;
     }
 };
+
+document.getElementsById("nameInput").addEventListener("change" , function(event) {
+    let reader = new Text.getElementById("nameInput").src = e.target.result;
+    reader.onload = function(e) {
+        document.getElementsById(nameInput).src = e.target.result;
+    };
+    reader.text;
+
+}
