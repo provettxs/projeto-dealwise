@@ -27,6 +27,6 @@ document.addEventListener("click", (event) => {
 });
 
 
-document.getElementById('.fi.fi-sr-user').addEventListener('click', function () {
+document.getElementById('conta-btn').addEventListener('click', function () {
             window.location.href = '../Perfil/index.html';
         });
