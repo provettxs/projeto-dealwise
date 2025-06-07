@@ -477,6 +477,7 @@ body.search-active .category-section {
     position: relative;
     transform: translateY(20px);
     transition: transform 0.3s ease;
+    color: white;
 }
 
 .filters-overlay.active .filters-section {
@@ -502,6 +503,7 @@ body.search-active .category-section {
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
+    color: white;
 }
 
 .filter-group {
