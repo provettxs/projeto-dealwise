@@ -12,6 +12,7 @@ const loginRedirect = document.getElementById("login-redirect");
 const registerRedirect = document.getElementById("register-redirect");
 const businessRedirect = document.getElementById("business-redirect")
 const logBusinessRedirect = document.getElementById("login-business-redirect")
+const busRegister = document.getElementById("buss-register-btn")
 
 const passwordButtons = document.querySelectorAll(".show-password");
 
@@ -118,6 +119,18 @@ businessRedirect.addEventListener("click", (event) => {
 
 logBusinessRedirect.addEventListener("click", (event) => {
 
+  event.preventDefault();
+
+  businessMenu.classList.remove("show");
+
+  setTimeout(() => {
+    businessMenu.classList.add("show");
+    overlay.classList.add("show");
+  }, 500);
+
+});
+
+busRegister.addEventListener("click", (event) => {
   event.preventDefault();
 
   businessRegister.classList.remove("show");
