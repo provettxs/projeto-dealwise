@@ -36,8 +36,43 @@ Os requisitos para realização dos testes de software são:
     <li>Clicar nos links da página Home.</li>
    </ol>
    </td>
-  <td>Todos os links da página Home devem encaminhar os usuários para as páginas descritas.</td>
+    <td>Todos os links da página Home devem encaminhar os usuários para as páginas descritas.</td>
   <td>Maria</td>
+ </tr>
+</table>
+
+
+<table>
+ <tr>
+  <th>Caso de teste</th>
+  <th>Requisitos associados</th>
+  <th>Objetivo do teste</th>
+  <th>Passos</th>
+  <th>Critérios de êxito</th>
+  <th>Responsável</th>
+ </tr>
+ <tr>
+  <td>CT-02: Verificar se o usuário consegue registrar e logar na área de anunciante corretamente</td>
+  <td>
+   <ul>
+    <li>RF-007: O website deve disponibilizar o usuário cadastrar sua própria empresa para que seus produtos sejam divulgados.</li>
+   <li>RF-016: O website deverá permitir que os anunciantes faça login para divulgar seus produtos.</li>
+   </ul>
+  </td>
+  <td>Verificar se é possível registrar e logar uma empresa para que seja possível adicionar produtos ao site</td>
+  <td>
+   <ol>
+    <li>Acessar o navegador.</li>
+    <li>Informar o endereço do site.</li>
+    <li>Visualizar a página Home.</li>
+    <li>Clicar no menu "hambúrguer".</li>
+    <li>acessar a área de anunciante.</li>
+    <li>clicar em "não tem uma conta?" e fazer o cadastro.</li>
+    <li>fazer o login.</li>
+   </ol>
+   </td>
+      <td>Todos os usuários devem ser capazes de registrar uma conta para que seja posssível divulgar seus produtos.</td>
+  <td>Paulo Cezar Paz Rocha</td>
  </tr>
 </table>
 
