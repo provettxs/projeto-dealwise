@@ -72,6 +72,8 @@ function logBusinesss(){
 
     const dados = JSON.parse(localStorage.getItem(cnpj));
 
+    localStorage.setItem('empresaLogada', dados.empresa);
+    
     if (!dados){
         alert ('Usuário não encontrado!');
         return;
@@ -82,4 +84,9 @@ function logBusinesss(){
     }else{
         alert('Senha Incorreta')
     }
+
+  }
+    function olaEmpresa(){
+  var olaEmpresa = document.getElementById('empresa');
+  olaEmpresa.innerHTML = `<h1>Olá ${dados.empresa}`;
 }

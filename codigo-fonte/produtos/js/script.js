@@ -86,6 +86,14 @@ function limparCampos() {
   document.getElementById('precoProduto').value = '';
   document.getElementById('descricaoProduto').value = '';
 }
-
+window.onload = function () {
+  const empresa = localStorage.getItem('empresaLogada');
+  if (empresa) {
+    document.getElementById('empresa').innerHTML = `<h1>Olá, ${empresa}!</h1>`;
+  } else {
+    // Redireciona para login se não estiver logado
+    window.location.href = 'login.html';
+  }
+};
 // Inicializar
 exibirProdutos();
