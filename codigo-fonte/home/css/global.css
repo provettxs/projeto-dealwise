@@ -681,7 +681,8 @@ body.search-active .category-section {
 }
 #login-menu form .icons,
 #register-menu form .icons,
-#business-menu form .icons
+#business-menu form .icons,
+#business-register form .icons
 {
     display: flex;
     flex-direction: column;
@@ -693,7 +694,8 @@ body.search-active .category-section {
 
 #login-menu form .icons .fi,
 #register-menu form .icons .fi,
-#business-menu form .icons .fi
+#business-menu form .icons .fi,
+#business-register form .icons .fi
 {
     font-size: 1rem;
 }

@@ -27,15 +27,27 @@
     height: 450px;
 }
 
+#business-menu {
+    width: 600px;
+    height: 450px;
+}
+
+#business-register {
+    width: 600px;
+    height: 525px;
+}
+
 #login-menu h1,
 #register-menu h1,
-#business-menu h1 {
+#business-menu h1,
+#business-register h1 {
     margin: 4rem 0;
 }
 
 #login-menu form,
 #register-menu form,
-#business-menu form {
+#business-menu form,
+#business-register form {
     margin-bottom: 4rem;
 }
 
