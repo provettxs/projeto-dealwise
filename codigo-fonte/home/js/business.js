@@ -16,7 +16,7 @@ function checkBusinessExistence(cnpj) {
 
     for (let i = 0; i < businesses.length; i++) {
 
-        if (businesses[i].cnpj === cnpj) {
+        if (businesses[i].cnpj == cnpj) {
             return true;
         }
     }

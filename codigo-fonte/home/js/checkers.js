@@ -183,6 +183,18 @@ businessRegisterButton.addEventListener("click", (event) => {
         return;
     }
 
+    const formattedCnpj = cnpjInput.value.replace(/[^\d]/g, "");
+
+    if (formattedCnpj.length !== 14) {
+        displayMessage("error", "O CNPJ deve conter 14 dígitos.");
+        return;
+    }
+
+    if (!/^\d+$/.test(formattedCnpj)) {
+        displayMessage("error", "O CNPJ deve conter apenas números.");
+        return;
+    }
+
     if (passwordInput.value.length < 8) {
         displayMessage("error", "Senha muito curta.");
         return;
@@ -198,14 +210,14 @@ businessRegisterButton.addEventListener("click", (event) => {
         return;
     }
 
-    if (checkBusinessExistence(cnpjInput.value)) {
+    if (checkBusinessExistence(formattedCnpj)) {
         displayMessage("error", "Este CNPJ já está cadastrado.");
         return;
     }
 
-    registerBusiness(nameInput.value, cnpjInput.value, passwordInput.value);
+    registerBusiness(nameInput.value, formattedCnpj, passwordInput.value);
 
-    const check = checkBusinessExistence(cnpjInput.value);
+    const check = checkBusinessExistence(formattedCnpj);
 
     if (!check) {
         displayMessage("error", "Ocorreu um erro inesperado.");
@@ -218,7 +230,7 @@ businessRegisterButton.addEventListener("click", (event) => {
     overlay.classList.remove("show");
 
     displayMessage("success", `Empresa ${nameInput.value} registrada com sucesso!`);
-    setCurrentBusiness(cnpjInput.value);
+    setCurrentBusiness(formattedCnpj);
     updateGreeting();
 
     const loginButton = document.getElementById("login-btn");
