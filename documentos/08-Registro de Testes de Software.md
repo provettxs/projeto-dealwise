@@ -30,6 +30,7 @@ Responsável: Leandro Amélio Da Silva.
 ![Senhas não coincidem](<img/Senhas não coincidem.png>)
   
   <p>Verificar se o usuário foi cadastrado.</p>
+  ![Cadastro Realizado](<Cadastro realizado.png>)
 
     
   <p> Informações armazenadas no LocalStorage após usuário se cadastrar.</p>
