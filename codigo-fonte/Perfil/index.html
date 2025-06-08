@@ -3,7 +3,7 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=!, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
     <title>Perfil</title>
     <script src="perfil.js" defer></script>
@@ -13,25 +13,25 @@
     <h1>Minha Conta</h1>
     <form id="perfilForm">
         <div class="avatar-container">
-            <img id="avatarPreview" src="img/Avatar.jpg" alt="Avatar">
+            <img id="avatarPreview" src="img/avatar.jpg" alt="Avatar">
             <label for="avatarInput" class="edit-icon">
                 <i class="fi fi-sr-pencil"></i>
             </label>
             <input type="file" id="avatarInput" accept="image/*" style="display: none;">
-        </div><br>
+        </div>
         <div class="container">
             <label for="nome-completo">Nome completo:</label>
-            <input type="text" name="nome" id="nome-completo" autocomplete="name" required><br>
+            <input type="text" name="nome" id="nome-completo" autocomplete="name" required>
 
             <label for="endereco">Endereço:</label>
-            <input type="text" name="endereco" id="endereco" autocomplete="street-address" required><br>
+            <input type="text" name="endereco" id="endereco" autocomplete="street-address" required>
 
             <label for="email">E-mail:</label>
             <input type="email" name="email" id="email" placeholder="Digite seu e-mail!" autocomplete="email"
-                required><br>
+                required>
 
             <label for="telefone">Telefone:</label>
-            <input type="tel" name="telefone" id="telefone" placeholder="XX XXXXX XXXX" autocomplete="tel" required><br>
+            <input type="tel" name="telefone" id="telefone" placeholder="XX XXXXX XXXX" autocomplete="tel" required>
 
             <label for="sexo">Sexo:</label>
             <select id="sexo" name="sexo" required>
@@ -40,9 +40,10 @@
                 <option value="Feminino">Feminino</option>
                 <option value="Outro">Outro</option>
                 <option value="Prefiro não informar">Prefiro não informar</option>
-            </select><br>
+            </select>
 
-            <button type="button" id="salvarBtn">Salvar</button>
+            <button type="submit" id="salvarBtn">Salvar</button>
+            <button id="btnVoltar">Voltar</button>
         </div>
 
     </form>
