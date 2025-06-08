@@ -37,8 +37,9 @@ accessButton.addEventListener("click", () => {
 
     displayMessage("success", `Seja bem-vindo(a) ${nameInput.value}!`);
     setCurrentUser(nameInput.value);
-    window.location.href = '../home/index.html';
-
+    setTimeout(() => {
+        window.location.href = '../home/index.html';
+    }, 2000);
 });
 
 
