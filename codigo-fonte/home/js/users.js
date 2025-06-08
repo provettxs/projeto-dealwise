@@ -45,6 +45,10 @@ function registerUser(name, password) {
 
     const users = fetchUsers();
 
+    if (users.some(u => u.user.toLowerCase() === name.toLowerCase())) {
+        return;
+    }
+
     users.push({
         user: name,
         password: password,
@@ -66,30 +70,23 @@ function setCurrentUser(name) {
 
 }
 
-function atualizarSaudacao() {
-    const userString = localStorage.getItem("current_user");
+function getCurrentUser() {
 
-    if (userString) {
-        try {
-            const user = JSON.parse(userString);
-            const nome = user.user || "usuário";
-            document.getElementById("greeting").textContent = `Olá, ${nome}`;
-        } catch (e) {
-            console.error("Erro ao ler o usuário:", e);
-            document.getElementById("greeting").textContent = "Olá";
-        }
-    } else {
-        document.getElementById("greeting").textContent = "Olá";
+    const data = localStorage.getItem("current_user");
+
+    if (data) {
+        return JSON.parse(data);
     }
+
+    return null;
+
 }
 
-atualizarSaudacao();
-
-localStorage.removeItem("users");
-
-registerUser("Gabriel", "paocomovo");
-registerUser("Diogo", "granola123");
-registerUser("Leandro", "!bolacha");
-registerUser("Enzo", "batatinhafrita");
-registerUser("Paulo", "acerola567");
-registerUser("Tayna", "pipoquinhadoce");
+document.addEventListener("DOMContentLoaded", () => {
+    registerUser("Gabriel", "paocomovo");
+    registerUser("Diogo", "granola123");
+    registerUser("Leandro", "!bolacha");
+    registerUser("Enzo", "batatinhafrita");
+    registerUser("Paulo", "acerola567");
+    registerUser("Tayna", "pipoquinhadoce");
+});

@@ -1,8 +1,6 @@
-/* ====== Variáveis e Imports ====== */
 @import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
 
 :root {
-    /* Cores */
     --black: #000000;
     --dark-purple: #6800CF;
     --default-purple: #7E00FF;
@@ -14,7 +12,6 @@
     --darker-black: #0D0D0D;
 }
 
-/* ====== Animações ====== */
 @keyframes fadeIn {
     0% { opacity: 0; transform: translateY(-20px); }
     100% { opacity: 1; transform: translateY(0); }
@@ -26,7 +23,6 @@
     100% { transform: translateY(0); }
 }
 
-/* ====== Reset e Base ====== */
 * {
     border: 0;
     margin: 0;
@@ -46,8 +42,6 @@ body {
     background-color: var(--light-purple);
 }
 
-/* ====== Componentes Principais ====== */
-/* ----- Header ----- */
 header {
     display: flex;
     align-items: center;
@@ -637,7 +631,6 @@ body.search-active .category-section {
     opacity: 1;
 }
 
-/* ====== Modais ====== */
 #login-menu,
 #register-menu,
 #business-menu,
@@ -656,6 +649,7 @@ body.search-active .category-section {
     color: var(--white);
     border-radius: 30px;
 }
+
 #login-menu.show,
 #register-menu.show,
 #business-menu.show,
@@ -674,18 +668,17 @@ body.search-active .category-section {
 #login-menu form,
 #register-menu form,
 #business-menu form,
-#business-register form
-{
+#business-register form {
     display: flex;
     width: 80%;
     flex-direction: column;
     gap: 10px;
 }
+
 #login-menu form .icons,
 #register-menu form .icons,
 #business-menu form .icons,
-#business-register form .icons
-{
+#business-register form .icons {
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
@@ -697,8 +690,7 @@ body.search-active .category-section {
 #login-menu form .icons .fi,
 #register-menu form .icons .fi,
 #business-menu form .icons .fi,
-#business-register form .icons .fi
-{
+#business-register form .icons .fi {
     font-size: 1rem;
 }
 
@@ -716,15 +708,14 @@ body.search-active .category-section {
 #login-menu form input:focus,
 #register-menu form input:focus,
 #business-menu form input:focus,
-#business-register form input:focus{
+#business-register form input:focus {
     outline: none;
 }
 
 #login-menu .buttons,
 #register-menu .buttons,
 #business-menu .buttons,
-#business-register .buttons
- {
+#business-register .buttons {
     display: flex;
     flex-direction: column;
     align-self: flex-start;
@@ -733,19 +724,10 @@ body.search-active .category-section {
 }
 
 #login-menu .buttons #access-btn,
-#register-menu .buttons #register-btn
-{
+#register-menu .buttons #register-btn,
+#business-menu .buttons #business-access-btn,
+#business-register .buttons #business-register-btn {
     color: #FFFFFF;
-    font-weight: 500;
-    padding: 0.75rem 1.5rem;
-    font-size: 1.5rem;
-    display: inline-block;
-    background-color: var(--default-purple);
-    border-radius: 30px;
-}
-#CNPJlog,
-#buss-register-btn{
-     color: #FFFFFF;
     font-weight: 500;
     padding: 0.75rem 1.5rem;
     font-size: 1.5rem;
@@ -757,34 +739,27 @@ body.search-active .category-section {
 
 #login-menu .buttons #access-btn:hover,
 #register-menu .buttons #register-btn:hover,
-#buss-register-btn:hover{
-
+#business-menu .buttons #business-access-btn:hover,
+#business-register .buttons #business-register-btn:hover {
     background-color: var(--dark-purple);
 }
-#CNPJlog:hover{
-     background-color: var(--dark-purple);
-}
+
 #login-menu .buttons #register-redirect,
 #register-menu .buttons #login-redirect,
-#business-register .buttons #login-business-redirect  {
+#business-menu .buttons #register-business-redirect,
+#business-register .buttons #login-business-redirect {
     color: var(--default-purple);
     font-size: 1rem;
     background-color: transparent;
 }
-#business-redirect{
-    color: var(--default-purple);
-    font-size: 1rem;
-    background-color: transparent;
-}
+
 #login-menu .buttons #register-redirect:hover,
 #register-menu .buttons #login-redirect:hover,
-#login-business-redirect:hover {
+#business-menu .buttons #register-business-redirect:hover,
+#business-register .buttons #login-business-redirect:hover {
     color: var(--dark-purple);
 }
-#business-redirect:hover{
-    color: var(--dark-purple);
-}
-/* ====== Overlay ====== */
+
 #overlay {
     position: fixed;
     z-index: 1;
@@ -803,7 +778,6 @@ body.search-active .category-section {
     pointer-events: all;
 }
 
-/* ====== Mensagens ====== */
 #message-box {
     width: 450px;
     height: 75px;
@@ -836,7 +810,6 @@ body.search-active .category-section {
     margin-right: 10px;
 }
 
-/* ====== Footer ====== */
 footer {
     display: grid;
     grid-template-columns: 2fr 1fr 1fr;

@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Deal Wise - Home</title>
     <link rel="icon" href="./img/icon.png" type="image/png">
+    <meta name="description" content="Compare preços de produtos com a Deal Wise e economize nas suas compras online.">
     <link rel="stylesheet" href="./css/global.css">
     <link rel="stylesheet" media="(max-width: 600px)" href="./css/mobile.css">
     <link rel="stylesheet" media="(min-width: 601px) and (max-width: 1024px)" href="./css/tablet.css">
@@ -13,6 +14,7 @@
     <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-solid-rounded/css/uicons-solid-rounded.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-brands/css/uicons-brands.css">
+    <script src="./js/business.js" defer></script>
     <script src="./js/checkers.js" defer></script>
     <script src="./js/cursor.js" defer></script>
     <script src="./js/menus.js" defer></script>
@@ -24,9 +26,6 @@
     <script src="./js/theme.js" defer></script>
     <script src="./js/users.js" defer></script>
     <script src="./js/emprise.js" defer></script>
-    <script src="./js/logout.js" defer></script>
-    <script src="./js/business.js"></script>
-    
 </head>
 
 <body>
@@ -34,7 +33,7 @@
     <div id="message-box"></div>
 
     <div id="sidebar-menu">
-        <h1 id="greeting">Olá </h1>
+        <h1 id="greeting"></h1>
         <hr>
         <button id="theme-btn"><i class="fi fi-sr-sun"></i>Tema claro</button>
         <button id="conta-btn"><i class="fi fi-sr-user"></i>Minha conta</button>
@@ -44,7 +43,7 @@
         <button id="business-btn"><i class="fi fi-sr-building"></i>Área de anunciante</button>
         <hr>
         <button id="login-btn"><i class="fi fi-sr-sign-in-alt"></i>Entrar</button>
-       <button id="left-btn" onclick="logout()"><i class="fi fi-sr-sign-in-alt"></i>Sair</button>
+        <button id="leave-btn"><i class="fi fi-sr-sign-in-alt"></i>Sair</button>
     </div>
 
     <div id="login-menu">
@@ -67,7 +66,7 @@
         <h1>Registrar</h1>
         <form action="">
             <div class="icons">
-                 <i class="fi fi-sr-user"></i>
+                <i class="fi fi-sr-user"></i>
                 <i class="show-password fi-sr-lock"></i>
                 <i class="show-password fi-sr-lock"></i>
             </div>
@@ -88,18 +87,18 @@
                 <i class="fi fi-sr-user"></i>
                 <i class="show-password fi fi-sr-lock"></i>
             </div>
-            <input class="name-input" id="CNPJBusiness" placeholder="CNPJ" maxlength="20" type="text">
-            <input class="password-input" id="senhaBusiness" placeholder="Senha" maxlength="15" type="password">
+            <input class="cnpj-input" placeholder="CNPJ" maxlength="20" type="text">
+            <input class="password-input" placeholder="Senha" maxlength="15" type="password">
         </form>
         <div class="buttons">
-            <button id="CNPJlog" onclick="logBusinesss()">Acessar</button>
-            <button id="business-redirect">Não tem uma conta?</button>
-           
+            <button id="business-access-btn">Acessar</button>
+            <button id="register-business-redirect">Não tem uma conta?</button>
         </div>
     </div>
+
     <div id="business-register">
         <h1>Registrar</h1>
-         <form action="">
+        <form action="">
             <div class="icons">
                 <i class="fi fi-sr-building"></i>
                 <i class="fi fi-sr-user"></i>
@@ -107,15 +106,17 @@
                 <i class="fi fi-sr-lock"></i>
             </div>
             <input class="name-input" placeholder="Nome da empresa" maxlength="15" type="text" id="nomeEmpresa">
-            <input class="password-input"  placeholder="CNPJ" maxlength="20" type="text" id="cnpj">
+            <input class="cnpj-input" placeholder="CNPJ" maxlength="20" type="text" id="cnpj">
             <input class="password-input" placeholder="Senha" maxlength="15" type="password" id="senhaCadastro">
-            <input class="password-input" id="confirmaSenha" placeholder="Confirmar senha" maxlength="15" type="password">
+            <input class="confirmation-input" id="confirmaSenha" placeholder="Confirmar senha" maxlength="15"
+                type="password">
         </form>
         <div class="buttons">
-            <button id="buss-register-btn" onclick="registroBusiness()">Registrar</button>
+            <button id="business-register-btn">Registrar</button>
             <button id="login-business-redirect">Já tem uma conta?</button>
         </div>
     </div>
+
     <div id="overlay"></div>
 
     <header>
@@ -146,7 +147,6 @@
                 <i class="fi fi-sr-search"></i>
                 <input class="search-bar" type="text" id="searchInput" placeholder="Camisa do vasco">
             </form>
-            </div>
             <div id="productsContainer" class="search-results-container"></div>
         </section>
 

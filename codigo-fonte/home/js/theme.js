@@ -1,6 +1,5 @@
 const themeButton = document.getElementById("theme-btn");
 const logo = document.querySelector(".logo");
-
 let currentTheme = "dark";
 
 themeButton.addEventListener("click", () => {
@@ -36,4 +35,5 @@ themeButton.addEventListener("click", () => {
         document.documentElement.style.setProperty("--light-purple", "#A357F0");
 
     }
+
 });

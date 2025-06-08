@@ -2,24 +2,19 @@ const loginMenu = document.getElementById("login-menu");
 const registerMenu = document.getElementById("register-menu");
 const businessMenu = document.getElementById("business-menu");
 const businessRegister = document.getElementById("business-register")
-
 const overlay = document.getElementById("overlay");
-
 const loginButton = document.getElementById("login-btn");
+const leaveButton = document.getElementById("leave-btn");
 const businessButton = document.getElementById("business-btn");
-
 const loginRedirect = document.getElementById("login-redirect");
 const registerRedirect = document.getElementById("register-redirect");
-const businessRedirect = document.getElementById("business-redirect")
-const logBusinessRedirect = document.getElementById("login-business-redirect")
-
+const businessRegisterRedirect = document.getElementById("register-business-redirect")
+const businessLoginRedirect = document.getElementById("login-business-redirect")
 const passwordButtons = document.querySelectorAll(".show-password");
-
 
 function isMenuOpen() {
   return loginMenu.classList.contains("show") || registerMenu.classList.contains("show") || businessMenu.classList.contains("show");
 }
-
 
 overlay.addEventListener("click", () => {
 
@@ -41,6 +36,19 @@ loginButton.addEventListener("click", (event) => {
 
 });
 
+leaveButton.addEventListener("click", (event) => {
+
+    event.stopPropagation();
+
+    localStorage.removeItem("current_user");
+    localStorage.removeItem("current_business")
+
+    loginButton.style.display = "flex";
+    leaveButton.style.display = "none";
+
+    location.reload();
+
+})
 
 loginRedirect.addEventListener("click", (event) => {
 
@@ -102,7 +110,7 @@ businessButton.addEventListener("click", (event) => {
 });
 
 
-businessRedirect.addEventListener("click", (event) => {
+businessRegisterRedirect.addEventListener("click", (event) => {
 
   event.preventDefault();
 
@@ -116,7 +124,7 @@ businessRedirect.addEventListener("click", (event) => {
 });
 
 
-logBusinessRedirect.addEventListener("click", (event) => {
+businessLoginRedirect.addEventListener("click", (event) => {
 
   event.preventDefault();
 

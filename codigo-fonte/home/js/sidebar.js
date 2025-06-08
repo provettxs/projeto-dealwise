@@ -27,7 +27,6 @@ document.addEventListener("click", (event) => {
 
 });
 
-
 document.getElementById('conta-btn').addEventListener('click', function () {
     window.location.href = '../Perfil/index.html';
 });

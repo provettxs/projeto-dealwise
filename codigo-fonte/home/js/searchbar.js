@@ -1,18 +1,20 @@
+const productsContainer = document.getElementById("productsContainer");
+const products = JSON.parse(localStorage.getItem("products")) || [];
+const searchInput = document.getElementById("searchInput");
+const mainContainer = document.querySelector(".container");
+
+
 document.addEventListener("DOMContentLoaded", function () {
-    const productsContainer = document.getElementById("productsContainer");
-    const products = JSON.parse(localStorage.getItem("products")) || [];
-    const searchInput = document.getElementById("searchInput");
-    const mainContainer = document.querySelector(".container");
 
     function displaySearchResults(results, query) {
-        // Adiciona classe ao body para indicar que há uma pesquisa ativa
+
         document.body.classList.add("search-active");
         
         const resultsContainer = document.getElementById("productsContainer");
         resultsContainer.innerHTML = "";
 
         if (results.length === 0) {
-            resultsContainer.innerHTML = `<p class="no-results">Nenhum produto encontrado para "${query}"</p>`;
+            displayMessage("error", "Nenhum produto foi encontrado.");
             return;
         }
 
@@ -30,7 +32,7 @@ document.addEventListener("DOMContentLoaded", function () {
         results.forEach(product => {
             let productCard = document.createElement("div");
             productCard.classList.add("product-card");
-            productCard.dataset.favorite = "false"; // Inicializa como não favoritado
+            productCard.dataset.favorite = "false";
             
             productCard.innerHTML = `
                 <div class="product-header">
@@ -63,10 +65,10 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
     function searchProducts(query) {
+
         query = query.toLowerCase().trim();
         
         if (!query) {
-            // Remove a classe de pesquisa ativa e esconde os resultados
             document.body.classList.remove("search-active");
             document.getElementById("productsContainer").innerHTML = "";
             return [];
@@ -146,15 +148,16 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
     searchInput.addEventListener("keydown", function (event) {
+
         if (event.key === "Enter") {
             event.preventDefault();
             const query = searchInput.value.trim();
             const results = searchProducts(query);
             displaySearchResults(results, query);
         }
+
     });
 
-    // Limpar pesquisa quando clicar no logo
     document.querySelector(".logo").addEventListener("click", function() {
         searchInput.value = "";
         document.body.classList.remove("search-active");

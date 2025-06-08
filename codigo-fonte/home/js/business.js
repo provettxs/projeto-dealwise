@@ -1,85 +1,86 @@
-function validarCNPJ(cnpj) {
-  cnpj = cnpj.replace(/[^\d]+/g, '');
+function fetchBusinesses() {
 
-  if (cnpj.length !== 14) return false;
+    const data = localStorage.getItem("businesses");
 
-  
-  if (/^(\d)\1+$/.test(cnpj)) return false;
+    if (data) {
+        return JSON.parse(data);
+    }
 
-  let tamanho = cnpj.length - 2;
-  let numeros = cnpj.substring(0, tamanho);
-  let digitos = cnpj.substring(tamanho);
-  let soma = 0;
-  let pos = tamanho - 7;
-  for (let i = tamanho; i >= 1; i--) {
-    soma += parseInt(numeros.charAt(tamanho - i)) * pos--;
-    if (pos < 2) pos = 9;
-  }
-  let resultado = soma % 11 < 2 ? 0 : 11 - (soma % 11);
-  if (resultado !== parseInt(digitos.charAt(0))) return false;
+    return [];
 
-  tamanho = tamanho + 1;
-  numeros = cnpj.substring(0, tamanho);
-  soma = 0;
-  pos = tamanho - 7;
-  for (let i = tamanho; i >= 1; i--) {
-    soma += parseInt(numeros.charAt(tamanho - i)) * pos--;
-    if (pos < 2) pos = 9;
-  }
-  resultado = soma % 11 < 2 ? 0 : 11 - (soma % 11);
-  if (resultado !== parseInt(digitos.charAt(1))) return false;
-
-  return true;
 }
 
+function checkBusinessExistence(cnpj) {
 
-function registroBusiness(){
-  const empresa = document.getElementById('nomeEmpresa').value;
-  const cnpj = document.getElementById('cnpj').value;
-  const senha = document.getElementById('senhaCadastro').value;
-  const confirmaSenha = document.getElementById('confirmaSenha').value;
+    const businesses = fetchBusinesses();
 
-  if (empresa === '' || cnpj === '' || senha === '' || confirmaSenha === '') {
-    alert('Preencha todos os campos!');
-    return;
-  }
+    for (let i = 0; i < businesses.length; i++) {
 
-  if (senha !== confirmaSenha) {
-    alert('As senhas não coincidem!');
-    return;
-  }
-  if (!validarCNPJ(cnpj)) {
-  alert('CNPJ inválido! Digite um CNPJ válido.');
-  return;
-}
-  const dados = {
-    empresa: empresa,
-    cnpj: cnpj,
-    senha: senha
-  };
+        if (businesses[i].cnpj === cnpj) {
+            return true;
+        }
+    }
 
-  localStorage.setItem(cnpj, JSON.stringify(dados));
+    return false;
 
-  alert('Cadastro realizado com sucesso!');
 }
 
+function validateBusinessPassword(cnpj, password) {
 
+    const businesses = fetchBusinesses();
 
+    for (let i = 0; i < businesses.length; i++) {
 
-function logBusinesss(){
-    const cnpj = document.getElementById ('CNPJBusiness').value;
-    const senha = document.getElementById ('senhaBusiness').value;
+        if (businesses[i].cnpj === cnpj) {
+            return businesses[i].senha === password;
+        }
+    }
 
-    const dados = JSON.parse(localStorage.getItem(cnpj));
+    return false;
 
-    if (!dados){
-        alert ('Usuário não encontrado!');
+}
+
+function registerBusiness(name, cnpj, password) {
+
+    const businesses = fetchBusinesses();
+
+    if (checkBusinessExistence(cnpj)) {
         return;
     }
-    if(senha === dados.senha){
-        alert(`Bem Vindo ${dados.empresa}!`);
-        location.href = '../produtos/index.html'
-    }else{
-        alert('Senha Incorreta')
-    }
+
+    businesses.push({
+        name: name,
+        cnpj: cnpj,
+        password: password
+    });
+
+    localStorage.setItem("businesses", JSON.stringify(businesses));
+
 }
+
+function setCurrentBusiness(cnpj) {
+
+    const businesses = fetchBusinesses();
+    const business = businesses.find(b => b.cnpj === cnpj);
+
+    if (business) {
+        localStorage.setItem("current_business", JSON.stringify(business));
+    }
+
+}
+
+function getCurrentBusiness() {
+
+    const data = localStorage.getItem("current_business");
+
+    if (data) {
+        return JSON.parse(data);
+    }
+
+    return null;
+
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  registerBusiness("Flávio Pneus", "12345678901234", "flaviopneus10");
+})
