@@ -477,6 +477,7 @@ body.search-active .category-section {
     position: relative;
     transform: translateY(20px);
     transition: transform 0.3s ease;
+    color: white;
 }
 
 .filters-overlay.active .filters-section {
@@ -502,6 +503,7 @@ body.search-active .category-section {
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
+    color: white;
 }
 
 .filter-group {
@@ -654,7 +656,6 @@ body.search-active .category-section {
     color: var(--white);
     border-radius: 30px;
 }
-
 #login-menu.show,
 #register-menu.show,
 #business-menu.show,
@@ -680,10 +681,10 @@ body.search-active .category-section {
     flex-direction: column;
     gap: 10px;
 }
-
 #login-menu form .icons,
 #register-menu form .icons,
-#business-menu form .icons
+#business-menu form .icons,
+#business-register form .icons
 {
     display: flex;
     flex-direction: column;
@@ -695,7 +696,8 @@ body.search-active .category-section {
 
 #login-menu form .icons .fi,
 #register-menu form .icons .fi,
-#business-menu form .icons .fi
+#business-menu form .icons .fi,
+#business-register form .icons .fi
 {
     font-size: 1rem;
 }
