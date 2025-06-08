@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deal Wise - Notícias</title>
+    <link rel="icon" href="img/icon.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="./js/cursor.js" defer></script>
+    <script src="./js/script.js" defer></script>
+</head>
+
+<body>
+
+    <h1>O impacto do mercado digital e tráfego em lojas online</h1>
+
+    <section style="max-width: 900px; margin: 1rem auto; color: var(--white); font-size: 1rem; line-height: 1.6;">
+        <p>
+            O mercado digital tem crescido exponencialmente nos últimos anos, transformando a maneira como as pessoas
+            compram e vendem produtos.
+            O tráfego nas lojas online é um dos principais indicadores do sucesso dessas plataformas, pois quanto maior
+            o número de visitantes,
+            maior a chance de conversão em vendas. Investir em estratégias para atrair e reter clientes no ambiente
+            digital é essencial para
+            o crescimento sustentável dos negócios.
+        </p>
+        <br>
+        <p>
+            Além disso, o uso de dados e análises por meio de gráficos ajuda os empreendedores a entenderem o
+            comportamento dos consumidores,
+            identificar tendências e ajustar suas estratégias em tempo real, garantindo assim vantagem competitiva no
+            mercado.
+        </p>
+    </section>
+
+    <div style="width: 60%; margin: 2rem auto;">
+        <h2 style="color: var(--white); margin-bottom: 0.5rem;">Vendas nos últimos meses (R$)</h2>
+        <canvas id="graficoVendas"></canvas>
+    </div>
+
+    <div style="width: 60%; margin: 2rem auto;">
+        <h2 style="color: var(--white); margin-bottom: 0.5rem;">Quantidade vendida por categoria</h2>
+        <canvas id="graficoCategorias"></canvas>
+    </div>
+
+    <div class="cursor"></div>
+
+</body>
