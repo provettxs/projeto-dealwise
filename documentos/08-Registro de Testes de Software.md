@@ -17,11 +17,11 @@ Os testes funcionais realizados na aplicação web são descritos a seguir.
   
   <p>Verificar se o usuário foi cadastrado.</p>
     
- !
+ !<video controls src="img/Deal Wise - Home - Google Chrome 2025-06-07 23-57-12.mp4" title="Cadastro realizado"></video>
     
   <p> Informações armazenadas no LocalStorage após usuário se cadastrar.</p>
     
-  !
+![Local storage](Localstorage.png)
   </li>
   <hr>
   
