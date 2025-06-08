@@ -12,12 +12,11 @@ Os testes funcionais realizados na aplicação web são descritos a seguir.
    
    <p>Usuário preenche os campos "Senha" e "Confirmaçāo de Senha" com valores diferentes.</p>
       
-  <video controls src="img/Deal Wise - Home - Google Chrome 2025-06-07 23-57-12.mp4" title="Cadastro realizado"></video>
-  </li>
+![Senhas não coincidem](<img/Senhas não coincidem.png>)
   
   <p>Verificar se o usuário foi cadastrado.</p>
     
- !<video controls src="img/Deal Wise - Home - Google Chrome 2025-06-07 23-57-12.mp4" title="Cadastro realizado"></video>
+ <video controls src="img/Deal Wise - Home - Google Chrome 2025-06-07 23-57-12.mp4" title="Cadastro realizado"></video>
     
   <p> Informações armazenadas no LocalStorage após usuário se cadastrar.</p>
     
