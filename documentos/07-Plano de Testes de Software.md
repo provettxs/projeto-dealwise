@@ -17,10 +17,43 @@ Os requisitos para realização dos testes de software são:
   <th>Responsável</th>
  </tr>
  <tr>
-  <td>CT-04: Verificar o cadastro de usuários</td>
+  <td>CT-01: Verificar o funcionamento dos links da página Home</td>
   <td>
    <ul>
-    <li>RF-001:	 O site deve permitir ao usuário cadastrar uma conta.</li>
+    <li>RF-001:	O website deverá permitir que os seus usuários realizem o cadastro de suas contas.</li>
+   <li>RF-002:	O website deverá permitir que os seus usuários acessem contas previamente cadastradas.</li>
+   <li>RF-006:	O website deverá permitir que os seus usuários visitem a página da loja anunciante para que possam prosseguir com a compra.</li>
+    <li>RF-014:	O website deverá permitir aos usuários acessarem um descritivo dos termos de serviço e da política de privacidade.</li>
+   </ul>
+  </td>
+  <td>Verificar se os links da página Home estão encaminhando para as respectivas páginas corretamente</td>
+  <td>
+   <ol>
+    <li>Acessar o navegador.</li>
+    <li>Informar o endereço do site.</li>
+    <li>Visualizar a página Home.</li>
+    <li>Clicar nos links da página Home.</li>
+   </ol>
+   </td>
+  <td>Todos os links da página Home devem encaminhar os usuários para as páginas descritas.</td>
+  <td>Gabriel</td>
+ </tr>
+</table>
+
+<table>
+ <tr>
+  <th>Caso de teste</th>
+  <th>Requisitos associados</th>
+  <th>Objetivo do teste</th>
+  <th>Passos</th>
+  <th>Critérios de êxito</th>
+  <th>Responsável</th>
+ </tr>
+ <tr>
+  <td>CT-02: Verificar o cadastro de usuários</td>
+  <td>
+   <ul>
+    <li>RF-001: O website deverá permitir que os seus usuários realizem o cadastro de suas contas.</li>
    </ul>
   </td>
   <td>Verificar se o cadastro está sendo feito corretamente.</td>
@@ -48,10 +81,10 @@ Os requisitos para realização dos testes de software são:
   <th>Responsável</th>
  </tr>
  <tr>
-  <td>CT-05: Verificar o login de usuários</td>
+  <td>CT-03: Verificar o login de usuários</td>
   <td>
    <ul>
-   <li>RF-002: O site deve permitir ao usuário fazer o login da sua conta.</li>
+   <li>RF-002: O website deverá permitir que os seus usuários acessem contas previamente cadastradas.</li>
    </ul>
   </td>
   <td>Verificar se o login está sendo feito corretamente. </td>
@@ -78,7 +111,7 @@ Os requisitos para realização dos testes de software são:
   <th>Responsável</th>
  </tr>
  <tr>
-  <td>CT-02: Verificar se o usuário consegue registrar e logar na área de anunciante corretamente</td>
+  <td>CT-04: Verificar se o usuário consegue registrar e logar na área de anunciante corretamente</td>
   <td>
    <ul>
     <li>RF-007: O website deve disponibilizar o usuário cadastrar sua própria empresa para que seus produtos sejam divulgados.</li>
@@ -112,7 +145,7 @@ Os requisitos para realização dos testes de software são:
   <th>Responsável</th>
  </tr>
  <tr>
-  <td>CT-03: Verificar se o usuário consegue encontrar, pesquisar e interagir de forma dinâmica com os produtos do website.</td>
+  <td>CT-05: Verificar se o usuário consegue encontrar, pesquisar e interagir de forma dinâmica com os produtos do website.</td>
   <td>
    <ul>
     <li>RF-03: O website deverá permitir que os seus usuários enviem uma requisição composta por palavras-chave para localizar os itens de interesse.</li>
@@ -148,7 +181,7 @@ Os requisitos para realização dos testes de software são:
   <th>Responsável</th>
  </tr>
   <tr>
-  <td>CT-09: Verificar a página de perfil de usuários cadastrados</td>
+  <td>CT-06: Verificar a página de perfil de usuários cadastrados</td>
   <td>
    <ul>
    <li>RF-009	O site deve permitir ao usuário verificar as informações registradas no cadastro na página Perfil, após fazer seu login.</li>
