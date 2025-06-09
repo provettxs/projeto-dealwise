@@ -39,4 +39,11 @@ Responsável: Leandro Amélio Da Silva.
     
   </li>
   <hr>
+  <li>CT-03: Verificar se é possível cadastrar e logar a empresa no site.
+
+  Responsável: Paulo Cezar Paz Rocha
+
+   <video width="640" height="360" controls>
+        <source src="./img/teste de empresa.mp4" type="video/mp4">
+    </video>
   
