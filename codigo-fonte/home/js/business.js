@@ -12,7 +12,7 @@ function fetchBusinesses() {
 
 function checkBusinessExistence(cnpj) {
 
-    const businesses = fetchBusinesses();
+    let businesses = fetchBusinesses();
 
     for (let i = 0; i < businesses.length; i++) {
 
@@ -42,12 +42,8 @@ function validateBusinessPassword(cnpj, password) {
 
 function registerBusiness(name, cnpj, password) {
 
-    const businesses = fetchBusinesses();
-
-    if (checkBusinessExistence(cnpj)) {
-        return;
-    }
-
+    let businesses = fetchBusinesses();
+    
     businesses.push({
         name: name,
         cnpj: cnpj,
@@ -60,8 +56,8 @@ function registerBusiness(name, cnpj, password) {
 
 function setCurrentBusiness(cnpj) {
 
-    const businesses = fetchBusinesses();
-    const business = businesses.find(b => b.cnpj === cnpj);
+    let businesses = fetchBusinesses();
+    let business = businesses.find(b => b.cnpj === cnpj);
 
     if (business) {
         localStorage.setItem("current_business", JSON.stringify(business));
@@ -71,7 +67,7 @@ function setCurrentBusiness(cnpj) {
 
 function getCurrentBusiness() {
 
-    const data = localStorage.getItem("current_business");
+    let data = localStorage.getItem("current_business");
 
     if (data) {
         return JSON.parse(data);
@@ -81,6 +77,6 @@ function getCurrentBusiness() {
 
 }
 
-document.addEventListener("DOMContentLoaded", () => {
+if (!localStorage.getItem("businesses")) {
   registerBusiness("Flávio Pneus", "12345678901234", "flaviopneus10");
-})
+}
