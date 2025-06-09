@@ -41,6 +41,6 @@ Responsável: Leandro Amélio Da Silva.
 
   Responsável: Paulo Cezar Paz Rocha
 
-   <video width="640" height="360" controls>
+   <video  controls>
         <source src="../documentos/img/teste de empresa.mp4" type="video/mp4">
     </video>
