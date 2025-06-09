@@ -2,10 +2,18 @@
 
 <span style="color:red">Pré-requisitos: <a href="documentos/04-Projeto de Interface.md"> Projeto de Interface</a></span>, <a href="[documentos/07-Plano de Testes de Software.md]"> Plano de Testes de Software</a>
 
-Os testes funcionais realizados na aplicação web são descritos a seguir.
+Os testes funcionais realizados na aplicação web são descritos a seguir:
+
+</li>
+  <li>CT-01: Verificar o funcionamento dos links da página Home.
+
+  Responsável: Gabriel
+
+-> [Ver vídeo do overview da homepage](https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/issues/16#issue-3128936633)
+
+________________________________________________________________________________________________________________________________________________
 
  <li> CT-02: Verificar o cadastro de usuários.
-   
   Responsável: Tayna Santos. 
    
    <p>Usuário preenche os campos "Senha" e "Confirmaçāo de Senha" com valores diferentes.</p>
