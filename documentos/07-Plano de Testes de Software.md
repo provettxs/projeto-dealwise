@@ -1,6 +1,6 @@
 # Plano de Testes de Software
 
-Pré-requisitos: Especificação do Projeto, Projeto de Interface.
+<span style="color:red">Pré-requisitos: <a href="(<02-Especificação do Projeto.md>)"> Especificação do Projeto</a></span>, <a href="(<04-Projeto de Interface.md>)"> Projeto de Interface</a>
 
 Os requisitos para realização dos testes de software são:
 
@@ -111,7 +111,7 @@ Os requisitos para realização dos testes de software são:
   <th>Responsável</th>
  </tr>
  <tr>
-  <td>CT-04: Verificar se o usuário consegue registrar e logar na área de anunciante corretamente</td>
+  <td>CT-04: Verificar se o usuário consegue registrar e logar na área de anunciante corretamente.</td>
   <td>
    <ul>
     <li>RF-007: O website deve disponibilizar o usuário cadastrar sua própria empresa para que seus produtos sejam divulgados.</li>
@@ -180,28 +180,29 @@ Os requisitos para realização dos testes de software são:
   <th>Critérios de êxito</th>
   <th>Responsável</th>
  </tr>
-  <tr>
-  <td>CT-06: Verificar a página de perfil de usuários cadastrados</td>
+ <tr>
+  <td>CT-06: Verificar se o usuário consegue acessar o produto selecionado no site do anunciante.</td>
   <td>
    <ul>
-   <li>RF-009	O site deve permitir ao usuário verificar as informações registradas no cadastro na página Perfil, após fazer seu login.</li>
+    <li>RF-06: O website deverá permitir que os seus usuários visitem a página da loja anunciante para que possam prosseguir com a compra.</li>
+    </li>
    </ul>
   </td>
-  <td>Verificar se a página Perfil está apresentando as informações cadastradas pelo usuário corretamente. </td>
+  <td>Verificar se o usuário consegue acessa o site da loja anunciante e possa assim prosseguir com a compra.</td>
   <td>
    <ol>
     <li>Acessar o navegador.</li>
-    <li>Informar o endereço do site.</li>
+    <li>Informar o endereço URL do site.</li>
     <li>Visualizar a página Home.</li>
-    <li>Clicar em "Cadastre-se", no Menu.</li>
-    <li>Preencher o formulário e clicar em “Cadastrar”.</li>
-    <li>Visualizar a página Login.</li>
-    <li>Preencher seus dados e clicar em “Entrar”.</li>
-    <li>Visualizar a página Perfil.</li>
+    <li>Navegar até a área da parte de produtos.</li>
+    <li>Pesquisar nome de produto na Search Bar e/ou clicar em "Ver Produto" nos cards das opções de produtos.</li>
+    <li>Clicar no produto e ser redirecionado para o site do anunciante.</li>
    </ol>
    </td>
-  <td>As informações registradas pelo usuário no momento do cadastro devem estar disponibilizadas na página Perfil.</td>
-  <td>Diogo Ribeiro</td>
+      <td>O usuário deve ser redirecionado a página do anunciante.</td>
+  <td>Diogo</td>
  </tr>
 </table>
+
+
 
