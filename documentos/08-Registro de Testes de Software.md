@@ -37,7 +37,7 @@ Responsável: Leandro Amélio Da Silva.
 ![Captura de tela 2025-06-08 022740](https://github.com/user-attachments/assets/20d40081-d3e6-4154-9229-302b30974879)
 
 </li>
->>>>>>> ead0993a74e3f9d870b1d97fa1fd1092060bb47f
+
     </li>
   <hr>
   <li>CT-03: Verificar se é possível cadastrar e logar a empresa no site.
