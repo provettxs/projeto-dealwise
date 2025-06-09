@@ -224,12 +224,13 @@ businessRegisterButton.addEventListener("click", (event) => {
         return;
     }
 
-    const registerMenu = document.getElementById("business-register-menu");
+    displayMessage("success", `Empresa ${nameInput.value} registrada com sucesso!`);
+
+    const registerMenu = document.getElementById("business-register");
 
     registerMenu.classList.remove("show");
     overlay.classList.remove("show");
 
-    displayMessage("success", `Empresa ${nameInput.value} registrada com sucesso!`);
     setCurrentBusiness(formattedCnpj);
     updateGreeting();
 

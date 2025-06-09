@@ -16,7 +16,7 @@ function checkBusinessExistence(cnpj) {
 
     for (let i = 0; i < businesses.length; i++) {
 
-        if (businesses[i].cnpj == cnpj) {
+        if (businesses[i].cnpj === cnpj) {
             return true;
         }
     }
@@ -32,7 +32,7 @@ function validateBusinessPassword(cnpj, password) {
     for (let i = 0; i < businesses.length; i++) {
 
         if (businesses[i].cnpj === cnpj) {
-            return businesses[i].senha === password;
+            return businesses[i].password === password;
         }
     }
 
@@ -75,8 +75,4 @@ function getCurrentBusiness() {
 
     return null;
 
-}
-
-if (!localStorage.getItem("businesses")) {
-  registerBusiness("Flávio Pneus", "12345678901234", "flaviopneus10");
 }
