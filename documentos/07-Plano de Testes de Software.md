@@ -111,7 +111,7 @@ Os requisitos para realização dos testes de software são:
   <th>Responsável</th>
  </tr>
  <tr>
-  <td>CT-04: Verificar se o usuário consegue registrar e logar na área de anunciante corretamente</td>
+  <td>CT-04: Verificar se o usuário consegue registrar e logar na área de anunciante corretamente.</td>
   <td>
    <ul>
     <li>RF-007: O website deve disponibilizar o usuário cadastrar sua própria empresa para que seus produtos sejam divulgados.</li>
@@ -170,5 +170,39 @@ Os requisitos para realização dos testes de software são:
   <td>Enzo Moreira Provetti</td>
  </tr>
 </table>
+
+<table>
+ <tr>
+  <th>Caso de teste</th>
+  <th>Requisitos associados</th>
+  <th>Objetivo do teste</th>
+  <th>Passos</th>
+  <th>Critérios de êxito</th>
+  <th>Responsável</th>
+ </tr>
+ <tr>
+  <td>CT-06: Verificar se o usuário consegue acessar o produto selecionado no site do anunciante.</td>
+  <td>
+   <ul>
+    <li>RF-06: O website deverá permitir que os seus usuários visitem a página da loja anunciante para que possam prosseguir com a compra.</li>
+    </li>
+   </ul>
+  </td>
+  <td>Verificar se o usuário consegue acessa o site da loja anunciante e possa assim prosseguir com a compra.</td>
+  <td>
+   <ol>
+    <li>Acessar o navegador.</li>
+    <li>Informar o endereço URL do site.</li>
+    <li>Visualizar a página Home.</li>
+    <li>Navegar até a área da parte de produtos.</li>
+    <li>Pesquisar nome de produto na Search Bar e/ou clicar em "Ver Produto" nos cards das opções de produtos.</li>
+    <li>Clicar no produto e ser redirecionado para o site do anunciante.</li>
+   </ol>
+   </td>
+      <td>O usuário deve ser redirecionado a página do anunciante.</td>
+  <td>Diogo</td>
+ </tr>
+</table>
+
 
 

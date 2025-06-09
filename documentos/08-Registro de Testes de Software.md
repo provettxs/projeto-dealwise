@@ -37,10 +37,20 @@ Responsável: Leandro Amélio Da Silva.
 
 </li>
   <hr>
-  <li>CT-03: Verificar se é possível cadastrar e logar a empresa no site.
+  <li>CT-04: Verificar se é possível cadastrar e logar a empresa no site.
 
   Responsável: Paulo Cezar Paz Rocha
 
    <video  controls>
         <source src="../documentos/img/teste de empresa.mp4" type="video/mp4">
     </video>
+
+________________________________________________________________________________________________________________________________________________
+
+<li> CT-06: Verificar se o usuário consegue acessar o produto selecionado no site do anunciante.
+
+Responsável: Diogo.
+
+<p>Redirecionamento para o site do produto escolhido.</p>
+
+<video controls src="Redirecionamento site anunciante.mp4" title="Redirecionamento para site anunciante."></video>
