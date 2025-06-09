@@ -19,7 +19,6 @@ Os testes funcionais realizados na aplicação web são descritos a seguir.
   <p> Informações armazenadas no LocalStorage após usuário se cadastrar.</p>
 
   ![Localstorage](img/Localstorage.png)
-<<<<<<< HEAD
 =======
  </li>
 ______________________________________________________________________________________________________________________________________________
