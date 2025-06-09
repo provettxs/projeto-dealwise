@@ -41,12 +41,16 @@ Responsável: Leandro Amélio Da Silva.
 
   Responsável: Paulo Cezar Paz Rocha
 
-   <video  controls>
-        <source src="../documentos/img/teste de empresa.mp4" type="video/mp4">
-    </video>
+-> [Ver vídeo do teste da empresa](https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/issues/14#issue-3128892147)
 
+</li>
+  <hr>
+  <li>CT-05: Verificar se o usuário consegue encontrar, pesquisar e interagir de forma dinâmica com os produtos do website.
+
+  Responsável: Enzo Moreira Provetti
+
+-> [Ver vídeo do teste de produtos](https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/issues/15#issue-3128918428)
 ________________________________________________________________________________________________________________________________________________
-
 <li> CT-06: Verificar se o usuário consegue acessar o produto selecionado no site do anunciante.
 
 Responsável: Diogo.
