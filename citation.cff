@@ -1,22 +1,22 @@
 message: Please cite this software using these metadata.
-title:
+title: DealWise
 authors:
-  - family-names: 
-    given-names: 
-  - family-names: 
-    given-names: 
-  - family-names: 
-    given-names: 
-  - family-names: 
-    given-names: 
-  - family-names: 
-    given-names: 
-  - family-names: 
-    given-names: 
+  - family-names: da Costa Ribeiro
+    given-names: Diogo Henrique
+  - family-names: Moreira Provetti
+    given-names: Enzo
+  - family-names: Domingues Monteiro
+    given-names: Gabriel
+  - family-names: Amélio da Silva
+    given-names: Leandro
+  - family-names: Cezar Paz Rocha
+    given-names: Paulo
+  - family-names: de Castro Santos
+    given-names: Tayná Letícia
   - name-suffix: Professor
     affiliation: PUC Minas
-    family-names: 
-    given-names: 
+    family-names: Soares Rodrigues
+    given-names: Edwaldo
   - name-suffix: Professor
     affiliation: PUC Minas
     family-names: 
@@ -26,4 +26,4 @@ keywords:
   - 
 repository-code: 
 version: 1.0.0
-date-released: 2023-10-31
+date-released: 2025-06-08
