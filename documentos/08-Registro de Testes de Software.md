@@ -65,4 +65,6 @@ Responsável: Diogo.
 
 <p>Redirecionamento para o site do produto escolhido.</p>
 
-<video controls src="Redirecionamento site anunciante.mp4" title="Redirecionamento para site anunciante."></video>
+
+https://github.com/user-attachments/assets/53d4f036-0291-4f62-a475-5a7d9331e2fc
+
