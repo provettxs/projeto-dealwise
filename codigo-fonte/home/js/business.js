@@ -1,3 +1,16 @@
+document.getElementById("business-access-btn").addEventListener("click", () => {
+    const cnpj = document.querySelector(".cnpj-input").value.trim();
+    const password = document.querySelector(".password-input").value.trim();
+
+    if (!checkBusinessExistence(cnpj)) {
+        alert("CNPJ não encontrado.");
+        return;
+    }
+
+   
+    window.location.href = "../produtos/produto.html";
+});
+
 function fetchBusinesses() {
 
     const data = localStorage.getItem("businesses");

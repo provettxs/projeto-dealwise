@@ -92,7 +92,7 @@ window.onload = function () {
     document.getElementById('empresa').innerHTML = `<h1>Olá, ${empresa}!</h1>`;
   } else {
     // Redireciona para login se não estiver logado
-    window.location.href = 'login.html';
+     document.getElementById('login-menu').style.display = 'flex';
   }
 };
 // Inicializar
