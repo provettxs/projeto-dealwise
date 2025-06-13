@@ -40,6 +40,8 @@ leaveButton.addEventListener("click", (event) => {
 
     event.stopPropagation();
 
+    localStorage.removeItem("perfilUsuario");
+    localStorage.removeItem("perfilImagem");
     localStorage.removeItem("current_user");
     localStorage.removeItem("current_business")
 
