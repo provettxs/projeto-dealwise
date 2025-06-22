@@ -1,16 +1,15 @@
-# Apresentação do Projeto
+# Apresentação da Solução
 
-## Apresentação de Slides
+## 1. Apresentação de Slides
+[Apresentação - Deal Wise](<../documentos/Deal Wise - Apresentação.pdf>)
 
-[Apresentação- DealWise.pptx](https://github.com/user-attachments/files/20854005/Apresentacao-.DealWise.pptx)
-
-## Vídeo de apresentação
-
-https://github.com/user-attachments/assets/be2b2654-ffc0-4f7f-a061-3bca580810c6
-
-Vídeo de apresentação das funcionalidades.
+## 2. Vídeo de apresentação das funcionalidades
 
 https://github.com/user-attachments/assets/f1a0dee1-bbd6-4cfe-9142-229c0f090968
+
+## 3. Vídeo de apresentação do projeto
+
+
 
 ## Hospedagem
 
