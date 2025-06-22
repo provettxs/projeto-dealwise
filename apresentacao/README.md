@@ -1,14 +1,15 @@
 # Apresentação da Solução
 
-## 1. Apresentação de Slides
+### 1. Apresentação de Slides
 [Apresentação - Deal Wise](<../documentos/Deal Wise - Apresentação.pdf>)
 
-## 2. Vídeo de apresentação das funcionalidades
+### 2. Vídeo de apresentação das funcionalidades
 
 https://github.com/user-attachments/assets/f1a0dee1-bbd6-4cfe-9142-229c0f090968
 
-## 3. Vídeo de apresentação do projeto
+### 3. Vídeo de apresentação do projeto
 
+https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/issues/new
 
 
 ## Hospedagem
