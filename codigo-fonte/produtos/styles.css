@@ -193,11 +193,6 @@ header {
     margin: 5px 0;
 }
 
-
-
-
-
-
 .modal {
     display: none;
     position: fixed;
@@ -314,4 +309,24 @@ a:hover {
     /* centraliza o elemento no cursor */
     transition: all 0.05s ease;
     /* suaviza a movimentação do elemento */
+}
+
+#btnVoltarProdutos {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  padding: 10px 16px;
+  background-color:#7E00FF;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  z-index: 1000; 
+  transition: background-color 0.3s ease;
+}
+
+#btnVoltarProdutos:hover {
+  background-color: #0056b3;
 }

@@ -334,3 +334,40 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }
 });
+
+  document.addEventListener('DOMContentLoaded', function () {
+    const produtos = JSON.parse(localStorage.getItem('produtos')) || [];
+    const sectionNovosProdutos = document.getElementById('novosProdutosSection');
+    const produtosDinamicos = document.getElementById('produtosDinamicos');
+
+    if (produtos.length === 0) {
+      sectionNovosProdutos.style.display = 'none';
+      return;
+    }
+
+    // Exibir a seção
+    sectionNovosProdutos.style.display = 'block';
+
+    produtos.slice().reverse().forEach(produto => {
+      const div = document.createElement('div');
+      div.className = 'product-card';
+
+      div.innerHTML = `
+        <div class="product-header">
+          <div class="product-image-container">
+            <img src="${produto.imagem}" alt="${produto.nome}" class="product-image">
+          </div>
+          <button class="favorite-btn"><i class="far fa-heart"></i></button>
+        </div>
+        <h3 class="product-name">${produto.nome}</h3>
+        <div class="product-description">
+          <p class="description-text">${produto.descricao}</p>
+          <button class="read-more-btn"><i class="fas fa-chevron-down"></i></button>
+        </div>
+        <p class="product-price">R$ ${produto.preco.toFixed(2)}</p>
+        <button class="add-to-cart">Ver Produto</button>
+      `;
+
+      produtosDinamicos.appendChild(div);
+    });
+  });

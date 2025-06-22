@@ -97,3 +97,7 @@ window.onload = function () {
 };
 // Inicializar
 exibirProdutos();
+
+document.getElementById('btnVoltarProdutos').addEventListener('click', () => {
+  window.location.href = '../home/index.html';
+});
