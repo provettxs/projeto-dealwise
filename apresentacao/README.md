@@ -8,7 +8,7 @@
 https://github.com/user-attachments/assets/f1a0dee1-bbd6-4cfe-9142-229c0f090968
 
 ### 3. Vídeo de apresentação do projeto
-[Apresentação do projeto](https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/issues/17)
+[Vídeo de apresentação do projeto](https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t9-pmv-ads-2025-1-e1-proj-dealwise/issues/17)
 
 
 ## Hospedagem
